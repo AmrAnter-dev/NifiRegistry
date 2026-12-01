@@ -1,4 +1,4 @@
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (112076, 'PREMIER #ع# NOVALUCIA SUN SPF50 CRE75GM', 350.00, 350.00, 'COSMO-MI', 'بريمير للصناعات الدوائية'),
 (30755, 'PREMIER #ع# PREM CLEAR FACIAL CLEANSER150ML', 300.00, 300.00, 'COSMO-MI', 'بريمير للصناعات الدوائية'),
 (6614, 'PREMIER #ع# PREM CRYSTAL HAIR MASK400GM EXTRA MOI', 350.00, 350.00, 'COSMO-MI', 'بريمير للصناعات الدوائية'),
@@ -17,10 +17,10 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (136277, 'PREMIER PRESWEET 50 GM 50 SACHETS', 80.00, 80.00, 'GRANULES', 'شركة بريمير انترناشيونال'),
 (145561, 'PREMIER TRANEXAMIC&NIACIN SERUM30M (01)REPAIR', 400.00, 400.00, 'COSMO-MI', 'بريمير للصناعات الدوائية'),
 (136282, 'PREMIER#ع# CO- VITAMIN B 1000 MG15 SACHETS', 110.00, 110.00, 'GRANULES', 'شركة بريمير انترناشيونال');
-```[span_0](start_span)[span_0](end_span)
 
-### 2. من الصورة الثانية (`IMG_7583.heic`):
-```sql
+
+
+
 INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
 (111513, 'PREMIER #ع# LACTOFERRIN + VITAMIN C 14 SACHETS~', 175.00, 175.00, 'GRANULES', 'شركة بريمير انترناشيونال'),
 (122414, 'PREMIER #ع# SOFT HANDS & NAIL CREAM100GM #C#', 240.00, 240.00, 'COSMO-MI', 'بريمير للصناعات الدوائية'),
@@ -40,24 +40,22 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (136386, 'PREMIER #ع# MARAGO FOODVANILLA FLAVOR 10 SACHETS', 240.00, 240.00, 'GRANULES', 'شركة بريمير انترناشيونال'),
 (72308, 'PREMIER #ع# NOVALUCIA EYE CONTOUR CREAM 30GM', 350.00, 350.00, 'COSMO-MI', 'بريمير للصناعات الدوائية'),
 (72306, 'PREMIER #ع# NOVALUCIA SERUM VITAMIN.C(20) 50ML', 550.00, 550.00, 'COSMO-MI', 'بريمير للصناعات الدوائية');
-```[span_1](start_span)[span_1](end_span)
 
-جاهز للدفعة التالية فور إرسالها!
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
+
 (118117, 'VEEXIA TRICHO GROW VEE SOLUTION6X10ML AMPOULE', 790.00, 790.00, 'COSMO-MI', 'VEEXIA COSMO'),
 (27069, 'VEEXIA TRICHO GROW VEE SPRAY HAIR LOSS 150ML #C#', 540.00, 540.00, 'COSMO-MI', 'VEEXIA COSMO');
-```[span_4](start_span)[span_4](end_span)
 
-### 2. من الصورة الثانية (`IMG_7576.heic`):
-```sql
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
+
+
+
 (129640, 'VEEXIA#ع# VEE ALLURE CLEANSR FOAM SENSITIVE SKIN 2', 340.00, 340.00, 'COSMO-MI', 'VEEXIA COSMO'),
 (115183, 'VEEXIA#ع# VEE ALLURE MOIST CREAM 150 GM 14 كود جديد', 340.00, 340.00, 'COSMO-MI', 'VEEXIA COSMO');
-```[span_5](start_span)[span_5](end_span)
 
-جاهز للدفعة التالية فور إرسالها!
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
+
 (113341, 'VEEXIA #ع# TRICHO GROW VEE LOTION ANTI DANDRUFF 20', 425.00, 425.00, 'COSMO-MI', 'VEEXIA COSMO'),
 (113344, 'VEEXIA #ع# VEE ALLURE CLEANSER FOAM ACNE PRONE 20', 320.00, 320.00, 'COSMO-MI', 'VEEXIA COSMO'),
 (113343, 'VEEXIA #ع# VEE ALLURE EYE CONTOUR CREAM 30ML', 480.00, 480.00, 'COSMO-MI', 'VEEXIA COSMO'),
@@ -75,7 +73,7 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (113346, 'VEEXIA#ع# VEE ALLURE WHIT CRE SENSITIVE AREA 50ML', 540.00, 540.00, 'COSMO-MI', 'VEEXIA COSMO'),
 (139659, 'VEEXIA#ع# VEE ALLURE CICA CALM CREAM50GMانبوبة', 235.00, 235.00, 'COSMO-MI', 'VEEXIA COSMO');
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (99724, 'ANIVAGENE COND PANTHENOL&JOJOBA 125ML', 465.00, 465.00, 'COSMO-MI', 'اي تو فارما'),
 (102713, 'ANIVAGENE EYE LASH SERUM CAPIXYL PANTHENOL10ML', 749.00, 749.00, 'COSMO-MI', 'اي تو فارما'),
 (102712, 'ANIVAGENE HAIR MASK REPAIRING125ML', 719.00, 719.00, 'COSMO-MI', 'اي تو فارما'),
@@ -95,7 +93,7 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (106865, 'ANIVAGENE WOMAN AMP+ WOMEN SHAMPOO 200 ML(?###', 499.00, 499.00, 'COSMO-MI', 'اي تو فارما'),
 (99723, 'ANIVAGENE WOMAN SHAM PANTHNOL&KAPLARNTHIN200M', 465.00, 465.00, 'COSMO-MI', 'اي تو فارما');
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (107065, 'ANIVAGENE LOTION HAIR TONIC MAN125ML', 749.00, 749.00, 'COSMO-MI', 'اي تو فارما'),
 (141914, 'ANIVAGENE (AC-PRO)ACNE-PRONE SKIN100ML', 779.00, 779.00, 'COSMO-MI', 'اي تو فارما'),
 (141913, 'ANIVAGENE (AT-SOOTH)100ML SKIN BARRIER BALANCE', 779.00, 779.00, 'COSMO-MI', 'اي تو فارما'),
@@ -104,7 +102,7 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (139759, 'ANIVAGENE CLARI-SPOT ANTI-PIGMENT50ML', 829.00, 829.00, 'COSMO-MI', 'اي تو فارما');
 
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (88991, 'PHARMACERIS (T)BODY SEBOSTATIC GEL #B#', 130.00, 130.00, 'COSMO-MEI', 'مالتي تريد للتجارة'),
 (88992, 'PHARMACERIS (T)PURI-SEBOSTATIC-FOAM150ML غسول', 210.00, 210.00, 'COSMO-MEI', 'مالتي تريد للتجارة'),
 (88990, 'PHARMACERIS (T)SEBO ALMOND(10%)MANDELIC ACID50ML', 299.00, 299.00, 'COSMO-MEI', 'مالتي تريد للتجارة'),
@@ -125,7 +123,7 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (8891, 'PHARMACERIS(S)HYDRO SPF50 BODY LOTION150M(1+1)FREE', 300.00, 300.00, 'COSMO-MEI', 'مالتي تريد للتجارة');
 
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (99670, 'PHARMACERIS (H) PURIN SHAMP DRY ANTIDAND #C#ليدي', 160.00, 160.00, 'COSMO-MEI', 'مالتي تريد للتجارة'),
 (98640, 'PHARMACERIS (H) STIMULINUM COND HAIRGRWTH150ML', 279.00, 279.00, 'COSMO-MEI', 'مالتي تريد للتجارة'),
 (103854, 'PHARMACERIS (H)KERATIN SHAM HAIR&SCALP250MLاحمر', 225.00, 225.00, 'COSMO-MEI', 'مالتي تريد للتجارة'),
@@ -146,7 +144,7 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (88994, 'PHARMACERIS (T) T-ZONE SEBO ALMOND CLARIS3 190ML', 320.00, 320.00, 'COSMO-MEI', 'مالتي تريد للتجارة');
 
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (105169, 'PHARMACERIS ## (F) MATTIFYING TANNED (03) SPF25 30', 299.00, 299.00, 'COSMO-MEI', 'مالتي تريد للتجارة'),
 (105170, 'PHARMACERIS ## (S) DRY OIL SPF 50 200ML', 325.00, 325.00, 'COSMO-MEI', 'مالتي تريد للتجارة'),
 (93866, 'PHARMACERIS ## (W) WHITINING SERUM MELA 30ML', 379.00, 379.00, 'COSMO-MEI', 'مالتي تريد للتجارة'),
@@ -166,7 +164,7 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (98638, 'PHARMACERIS (H) NUTRIMELIN SHAM HONEY DRY اصفر', 180.00, 180.00, 'COSMO-MEI', 'مالتي تريد للتجارة'),
 (97821, 'PHARMACERIS (H) PURIN SHAM OIL HAIR DAND ازرق #B#', 160.00, 160.00, 'COSMO-MEI', 'مالتي تريد للتجارة');
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (76668, 'MAYBELLINE(70)SUPER STAY MATTE INK تستر', 20.00, 20.00, 'Other Devi', 'MAYBELLINE'),
 (27469, 'MAYBELLINE(75)SUPER STAY INK CRAYON4423 تستر', 20.00, 20.00, 'Lip Stick0', 'MAYBELLINE'),
 (76665, 'MAYBELLINE(75)SUPER STAY MATTE INK تستر', 20.00, 20.00, 'Other Devi', 'MAYBELLINE'),
@@ -186,7 +184,7 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (89896, 'MAYBELLINE625MASCARA WATERPROOF VOLUM COLOSAI', 20.00, 20.00, 'Mascara0', 'MAYBELLINE'),
 (86474, 'MAYBELLINE932TATTOO LINER PENCIL INTENSE GREEN تستر', 20.00, 20.00, 'Other Devi', 'MAYBELLINE');
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (76883, 'MAYBELLINE(18)FIT ME CONCEALER تستر', 20.00, 20.00, 'Other Devi', 'MAYBELLINE'),
 (3000, 'MAYBELLINE(180)SUPER STAY MATTE INK821 تستر', 20.00, 20.00, 'Other Devi', 'MAYBELLINE'),
 (42651, 'MAYBELLINE(250)CITY BRONZE BRONZE &CONTOUR تستر', 20.00, 20.00, 'Compact P', 'MAYBELLINE'),
@@ -202,7 +200,7 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (138858, 'MAYBELLINE(65)SUPER STAY LIP MATTE INK', 685.00, 685.00, 'Lip Stick0', 'MAYBELLINE'),
 (141492, 'MAYBELLINE(70)SUPER STAY MATTE INK', 690.00, 690.00, 'Other Devi', 'MAYBELLINE');
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (84718, 'MAYBELLINE(01)LIGHT CONCEALER ANTI-AGEتستر', 1.00, 20.00, 'Mascara0', 'MAYBELLINE'),
 (47595, 'MAYBELLINE(02)NUDE CONCEALER AGEتستر', 20.00, 20.00, 'Other Devi', 'MAYBELLINE'),
 (46037, 'MAYBELLINE(02)XPRESS BROW(M)BROWN PENCILتستر', 20.00, 20.00, 'Facial Sup', 'MAYBELLINE'),
@@ -222,7 +220,7 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (104704, 'MAYBELLINE(170)SUPER STAY MATTE INK807 تستر', 20.00, 20.00, 'Other Devi', 'MAYBELLINE'),
 (105753, 'MAYBELLINE(175)SUPER STAYMATTE INK814 تستر', 20.00, 20.00, 'Other Devi', 'MAYBELLINE');
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (88880, 'MAYBELLINE FIT ME BLUSHER 320 DEEP PINK تستر', 20.00, 20.00, 'Bleacher0', 'MAYBELLINE'),
 (102583, 'MAYBELLINE FIT ME MATTE (105) FOUNDATION 30 ML', 555.00, 555.00, 'Bleacher0', 'MAYBELLINE'),
 (34392, 'MAYBELLINE FIT ME PRIMER SPF20 MATTE PORELESS 30ML', 485.00, 485.00, 'Other Body', 'MAYBELLINE'),
@@ -243,7 +241,7 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (105596, 'MAYBELLINE( 25)FIT ME CONCEALER تستر', 20.00, 20.00, 'Foundation', 'MAYBELLINE');
 
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (102879, 'MAYBELLINE FIT ME (10) CONCEALER LIGHT', 500.00, 500.00, 'Bleacher0', 'MAYBELLINE'),
 (104766, 'MAYBELLINE FIT ME (10)CONCEALERتستر', 20.00, 20.00, 'Bleacher0', 'MAYBELLINE'),
 (25521, 'MAYBELLINE FIT ME (115) POWDER IVORY', 550.00, 550.00, 'Compact P', 'MAYBELLINE'),
@@ -263,7 +261,7 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (105585, 'MAYBELLINE FIT ME 128 FOUNDATION WARM NUDE 30ML', 530.00, 530.00, 'Bleacher0', 'MAYBELLINE'),
 (101800, 'MAYBELLINE FIT ME 220 FOUNDATION NATURAL BEIGE30ML', 550.00, 550.00, 'Bleacher0', 'MAYBELLINE');
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (92606, 'MAYBELLINE 4373 BLACK MASCARA FALS VOLUM EXPRSتستر', 20.00, 20.00, 'Mascara0', 'MAYBELLINE'),
 (89871, 'MAYBELLINE 547 COLOR SENSATIONAL LIP STICK تستر', 20.00, 20.00, 'Lip Stick0', 'MAYBELLINE'),
 (135218, 'MAYBELLINE 55) SUPER STAY TEDDY TINT', 590.00, 590.00, 'Lip Stick0', 'MAYBELLINE'),
@@ -283,7 +281,7 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (120739, 'MAYBELLINE FALSIES SURREALEXTENSION MASCARA ماسكرا', 500.00, 500.00, 'Other Devi', 'MAYBELLINE'),
 (132288, 'MAYBELLINE FIREWORK WATERPROOF MASCARA10ML', 720.00, 720.00, 'Other Devi', 'MAYBELLINE');
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (96500, 'MAYBELLINE 1165 MASCARA BROW DRAMA DARK BROWN', 20.00, 20.00, 'Mascara0', 'MAYBELLINE'),
 (88664, 'MAYBELLINE 140 COLOR SENSATIONAL LIP STICK تستر', 20.00, 20.00, 'Lip Stick0', 'MAYBELLINE'),
 (104684, 'MAYBELLINE 140 CONCEALER AGE REWIND تستر', 20.00, 20.00, 'Lip Stick0', 'MAYBELLINE'),
@@ -304,7 +302,7 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (97143, 'MAYBELLINE 401 DARK BROWN BROW SATIN PENCIL تستر', 20.00, 20.00, 'Foundation', 'MAYBELLINE');
 
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (106396, 'MAYBELLINE (775 )COLOR SENSATIONAL-LIP LINERتستر', 20.00, 20.00, 'Lip Stick0', 'MAYBELLINE'),
 (76662, 'MAYBELLINE (80) SUPER STAY LIP MATTE INK', 690.00, 690.00, 'Other Devi', 'MAYBELLINE'),
 (118793, 'MAYBELLINE (880) TATTO STUDIO INK PEN BLACK', 430.00, 430.00, 'NA', 'MAYBELLINE'),
@@ -325,7 +323,7 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (101803, 'MAYBELLINE 115 FIT ME FOUNDATION تستر', 20.00, 20.00, 'Bleacher0', 'MAYBELLINE');
 
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (105568, 'MAYBELLINE (10) SENSATIONAL LIQUID MATTEتستر', 20.00, 20.00, 'Other Devi', 'MAYBELLINE'),
 (7569, 'MAYBELLINE (10) SUPER STAY LIP MATTE INK', 685.00, 685.00, 'NA', 'MAYBELLINE'),
 (135214, 'MAYBELLINE (10) SUPER STAY TEDDY TINT', 590.00, 590.00, 'Lip Stick0', 'MAYBELLINE'),
@@ -345,7 +343,7 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (106394, 'MAYBELLINE (540 )COLOR SENSATIONAL-LIP LINERتستر', 20.00, 20.00, 'Lip Stick0', 'MAYBELLINE'),
 (76661, 'MAYBELLINE (75) SUPER STAY LIP MATTE INK', 685.00, 685.00, 'Lip Gloss0', 'MAYBELLINE');
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (38471, 'MAYBELLINE (800) HYPER EASY LIQUID EYELINER PEN B', 495.00, 495.00, 'Other Devi', 'MAYBELLINE'),
 (101806, 'MAYBELLINE FIT ME 115 POWDERتستر IVORY', 20.00, 20.00, 'Bleacher0', 'MAYBELLINE'),
 (101808, 'MAYBELLINE FIT ME 120 POWDER FAIR IVORY تستر', 5.00, 5.00, 'Bleacher0', 'MAYBELLINE'),
@@ -365,7 +363,7 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (105567, 'MAYBELLINE (09) SENSATIONAL LIQUID INK MATTEتستر', 20.00, 20.00, 'Other Devi', 'MAYBELLINE'),
 (120710, 'MAYBELLINE (10) LIPPY SUPERSTAY VINYL INK LIPSTIC', 690.00, 690.00, 'Lip Stick0', 'MAYBELLINE');
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (136155, 'GRANZIA SIMPOFEED MANUAL BREAST PUMP شفاط يدوي', 550.00, 550.00, 'Other Mate', 'تكنولجي للمستلزمات الطبيه'),
 (35714, 'GRANZIA SOFT FEED MANUAL BREAST PUMPشفاط يدوي', 1080.00, 1080.00, 'Other Mate', 'تكنولجي للمستلزمات الطبيه'),
 (51166, 'GRANZIA SOLOFEED BREAST PUMPشفاط ثدي كهربائي', 3200.00, 3200.00, 'Other Mate', 'تكنولجي للمستلزمات الطبيه'),
@@ -385,7 +383,7 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (129280, 'GRANZIA XL(22-42)DACRON CUFF (AC2242-05) كف جهاز ض', 300.00, 300.00, 'Gloves0', 'مستلزمات الطبية (مستلزمات)'),
 (109431, 'GRANZIA(EXTREMO)COMPRESSOR NEBULIZER جهاز استنشاق ك', 1315.00, 1315.00, 'Nebulizer', 'مستلزمات الطبية (مستلزمات)');
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (52904, 'GRANZIA NEBULIZER MASK ADULT ماسك نيبولايزر كبار كو', 100.00, 100.00, 'dosage', 'مستلزمات الطبية (مستلزمات)'),
 (52903, 'GRANZIA NEBULIZER MASK CHILD ماسك نيبولايزر اطفال', 100.00, 100.00, 'dosage', 'مستلزمات الطبية (مستلزمات)'),
 (145310, 'GRANZIA NEXO MESH NEBULIZER جهاز نيبولايزر محمول', 1490.00, 1490.00, 'Nebulizer', 'مستلزمات الطبية (مستلزمات)'),
@@ -404,7 +402,6 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (116479, 'GRANZIA SEA &SHOPPING BAG هدية علي كل جهاز ضغط هـ', 0.50, 0.50, 'Chest Supp', 'تكنولجي للمستلزمات الطبيه'),
 (145993, 'GRANZIA SILICONE CHILD NEBULIZER MASK(MESHTASK-1)', 150.00, 150.00, 'Baby Feed', 'مستلزمات الطبية (مستلزمات)');
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
 (105730, 'GRANZIA MEJOZAR (HT721) مقياس طول', 1100.00, 1100.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)'),
 (130479, 'GRANZIA MINI PULSE OXIMETER (PULSOKI) جهاز قياس ا', 1250.00, 1250.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)'),
 (123481, 'GRANZIA MONITOR (GRANTITO) (TMB-1585-S) جهاز ضغط ب', 1750.00, 1750.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)'),
@@ -424,7 +421,7 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (136913, 'GRANZIA NEBULIZER COMPATTO (S) جهاز مضاد للصدمات', 1300.00, 1300.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)'),
 (46549, 'GRANZIA NEBULIZER COMPATTO جهاز مضاد للصدمات', 1500.00, 1500.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)');
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (127117, 'GRANZIA DIGITAL THERMOMETER (TMP-06) ترمومتر كود ب', 225.00, 225.00, 'NA', 'مستلزمات الطبية (مستلزمات)'),
 (136912, 'GRANZIA DIGITAL THERMOMETER( DT-03) ترمومتر', 80.00, 80.00, 'Temperatur', 'مستلزمات الطبية (مستلزمات)'),
 (141954, 'GRANZIA DISPOSABLE EAR THERMOMETER PROBE COVER', 65.00, 65.00, 'Temperatur', 'مستلزمات الطبية (مستلزمات)'),
@@ -444,7 +441,7 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (141953, 'GRANZIA INFRARED THERMOMETER (AURATEMP) ترمومتر اد', 900.00, 900.00, 'Temperatur', 'مستلزمات الطبية (مستلزمات)'),
 (145303, 'GRANZIA INVERSOREG NASAL IRRIGATOR شفاط مخاط', 290.00, 290.00, 'Other Devi', 'تكنولجي للمستلزمات الطبيه');
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (53108, 'GRANZIA AERO CHAMPER VENTO-3 ايروشامبر كبار', 290.00, 290.00, 'New Entry', 'مستلزمات الطبية (مستلزمات)'),
 (131739, 'GRANZIA ARMESTO ARM SWEAT PADS 30PCS #C# وسائد ام', 280.00, 280.00, 'Other Devi', 'تكنولجي للمستلزمات الطبيه'),
 (133670, 'GRANZIA (CILINDRICA) مرتبة هوائية', 2600.00, 2600.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)'),
