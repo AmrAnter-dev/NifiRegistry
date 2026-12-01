@@ -2319,10 +2319,10 @@ INSERT INTO cosmeceutical_product_classification_full (
     'CETAPHIL CLEANSER 200ML+LOTION 236ML (1+1) عرض خصم', 
     'سيتافيل مجموعة عرض غسول 200 مل + لوشن 236 مل', 
     365.00, 365.00, 'COSMO-ME', 'البادى للاستثمار',
-    'NEEDS_REVIEW', 
-    'NEEDS_REVIEW', 
-    'Promotional bundle set combining facial cleanser and body lotion across multiple domains.', 
-    TRUE
+    'Cosmeceuticals', 
+    'cleanser_lotion_bundle', 
+    'Promotional 1+1 bundle combining Cetaphil cleanser (200 ml) and lotion (236 ml) for skin cleansing and hydration.', 
+    FALSE
 ),
 (
     97660, 
@@ -3200,9 +3200,9 @@ INSERT INTO cosmeceutical_product_classification_full (
     'LOREAL PRODIGY (2.1) COLOR اسود رمادي', 
     'لوريال بروديجى صبغة شعر لون أسود رمادي', 
     450.00, 450.00, 'Hair Dyes', 'LOREAL',
-    'NEEDS_REVIEW', 
-    'NEEDS_REVIEW', 
-    'Cosmetic permanent hair dye product outside core cosmeceutical scope.', 
+    'Hair_Coloring_Care', 
+    'permanent_hair_dye', 
+    'Cosmetic permanent hair dye (shade 2.1, ash black) outside core cosmeceutical skincare scope.', 
     TRUE
 ),
 (
@@ -3210,9 +3210,9 @@ INSERT INTO cosmeceutical_product_classification_full (
     'LOREAL PRODIGY (3.0) COLOR بني غامق', 
     'لوريال بروديجى صبغة شعر لون بني غامق', 
     450.00, 450.00, 'Hair Dyes', 'LOREAL',
-    'NEEDS_REVIEW', 
-    'NEEDS_REVIEW', 
-    'Cosmetic permanent hair dye product outside core cosmeceutical scope.', 
+    'Hair_Coloring_Care', 
+    'permanent_hair_dye', 
+    'Cosmetic permanent hair dye (shade 3.0, dark brown) outside core cosmeceutical skincare scope.', 
     TRUE
 ),
 (
@@ -3220,9 +3220,9 @@ INSERT INTO cosmeceutical_product_classification_full (
     'LOREAL PRODIGY (4.0) COLOR مسبيا بني', 
     'لوريال بروديجى صبغة شعر لون بني طبيعي', 
     450.00, 450.00, 'Hair Dyes', 'LOREAL',
-    'NEEDS_REVIEW', 
-    'NEEDS_REVIEW', 
-    'Cosmetic permanent hair dye product outside core cosmeceutical scope.', 
+    'Hair_Coloring_Care', 
+    'permanent_hair_dye', 
+    'Cosmetic permanent hair dye (shade 4.0, natural brown) outside core cosmeceutical skincare scope.', 
     TRUE
 ),
 (
@@ -3230,9 +3230,9 @@ INSERT INTO cosmeceutical_product_classification_full (
     'LOREAL PRODIGY (4.15) COLOR بني بارد', 
     'لوريال بروديجى صبغة شعر لون بني بارد', 
     450.00, 450.00, 'Hair Dyes', 'LOREAL',
-    'NEEDS_REVIEW', 
-    'NEEDS_REVIEW', 
-    'Cosmetic permanent hair dye product outside core cosmeceutical scope.', 
+    'Hair_Coloring_Care', 
+    'permanent_hair_dye', 
+    'Cosmetic permanent hair dye (shade 4.15, cool/iced brown) outside core cosmeceutical skincare scope.', 
     TRUE
 ),
 (
@@ -3240,9 +3240,9 @@ INSERT INTO cosmeceutical_product_classification_full (
     'LOREAL PRODIGY (5.3) COLOR بني ذهبي فاتح', 
     'لوريال بروديجى صبغة شعر لون بني ذهبي فاتح', 
     450.00, 450.00, 'Hair Dyes', 'LOREAL',
-    'NEEDS_REVIEW', 
-    'NEEDS_REVIEW', 
-    'Cosmetic permanent hair dye product outside core cosmeceutical scope.', 
+    'Hair_Coloring_Care', 
+    'permanent_hair_dye', 
+    'Cosmetic permanent hair dye (shade 5.3, light golden brown) outside core cosmeceutical skincare scope.', 
     TRUE
 ),
 (
@@ -3250,9 +3250,9 @@ INSERT INTO cosmeceutical_product_classification_full (
     'LOREAL PRODIGY (6.0) COLOR اشقر غامق', 
     'لوريال بروديجى صبغة شعر لون أشقر غامق', 
     450.00, 450.00, 'Hair Dyes', 'LOREAL',
-    'NEEDS_REVIEW', 
-    'NEEDS_REVIEW', 
-    'Cosmetic permanent hair dye product outside core cosmeceutical scope.', 
+    'Hair_Coloring_Care', 
+    'permanent_hair_dye', 
+    'Cosmetic permanent hair dye (shade 6.0, dark blonde) outside core cosmeceutical skincare scope.', 
     TRUE
 ),
 (
@@ -3260,9 +3260,9 @@ INSERT INTO cosmeceutical_product_classification_full (
     'LOREAL PRODIGY (6.6) COLOR احمر غامق', 
     'لوريال بروديجى صبغة شعر لون أحمر غامق', 
     450.00, 450.00, 'Hair Dyes', 'LOREAL',
-    'NEEDS_REVIEW', 
-    'NEEDS_REVIEW', 
-    'Cosmetic permanent hair dye product outside core cosmeceutical scope.', 
+    'Hair_Coloring_Care', 
+    'permanent_hair_dye', 
+    'Cosmetic permanent hair dye (shade 6.6, dark red) outside core cosmeceutical skincare scope.', 
     TRUE
 ),
 (
@@ -3270,9 +3270,9 @@ INSERT INTO cosmeceutical_product_classification_full (
     'LOREAL PRODIGY (7.0) COLOR اشقر دافئ', 
     'لوريال بروديجى صبغة شعر لون أشقر دافئ', 
     450.00, 450.00, 'Hair Dyes', 'LOREAL',
-    'NEEDS_REVIEW', 
-    'NEEDS_REVIEW', 
-    'Cosmetic permanent hair dye product outside core cosmeceutical scope.', 
+    'Hair_Coloring_Care', 
+    'permanent_hair_dye', 
+    'Cosmetic permanent hair dye (shade 7.0, warm blonde) outside core cosmeceutical skincare scope.', 
     TRUE
 ),
 (
@@ -3280,9 +3280,9 @@ INSERT INTO cosmeceutical_product_classification_full (
     'LOREAL PRODIGY (7.1) COLOR اشقر رمادي', 
     'لوريال بروديجى صبغة شعر لون أشقر رمادي', 
     450.00, 450.00, 'Hair Dyes', 'LOREAL',
-    'NEEDS_REVIEW', 
-    'NEEDS_REVIEW', 
-    'Cosmetic permanent hair dye product outside core cosmeceutical scope.', 
+    'Hair_Coloring_Care', 
+    'permanent_hair_dye', 
+    'Cosmetic permanent hair dye (shade 7.1, ash blonde) outside core cosmeceutical skincare scope.', 
     TRUE
 ),
 (
@@ -3290,9 +3290,9 @@ INSERT INTO cosmeceutical_product_classification_full (
     'LOREAL PRODIGY (8.0) COLOR اشقر فاتح', 
     'لوريال بروديجى صبغة شعر لون أشقر فاتح', 
     450.00, 450.00, 'Hair Dyes', 'LOREAL',
-    'NEEDS_REVIEW', 
-    'NEEDS_REVIEW', 
-    'Cosmetic permanent hair dye product outside core cosmeceutical scope.', 
+    'Hair_Coloring_Care', 
+    'permanent_hair_dye', 
+    'Cosmetic permanent hair dye (shade 8.0, light blonde) outside core cosmeceutical skincare scope.', 
     TRUE
 ),
 (
@@ -3300,9 +3300,9 @@ INSERT INTO cosmeceutical_product_classification_full (
     'LOREAL PRODIGY (8.1) COLOR اشقر فتح رمادي', 
     'لوريال بروديجى صبغة شعر لون أشقر فاتح رمادي', 
     450.00, 450.00, 'Hair Dyes', 'LOREAL',
-    'NEEDS_REVIEW', 
-    'NEEDS_REVIEW', 
-    'Cosmetic permanent hair dye product outside core cosmeceutical scope.', 
+    'Hair_Coloring_Care', 
+    'permanent_hair_dye', 
+    'Cosmetic permanent hair dye (shade 8.1, light ash blonde) outside core cosmeceutical skincare scope.', 
     TRUE
 ),
 (
@@ -3310,9 +3310,9 @@ INSERT INTO cosmeceutical_product_classification_full (
     'LOREAL PRODIGY (5.0) COLOR LIGHT BROWN بني فتح', 
     'لوريال بروديجى صبغة شعر لون بني فاتح', 
     450.00, 450.00, 'Hair Dyes', 'LOREAL',
-    'NEEDS_REVIEW', 
-    'NEEDS_REVIEW', 
-    'Cosmetic permanent hair dye product outside core cosmeceutical scope.', 
+    'Hair_Coloring_Care', 
+    'permanent_hair_dye', 
+    'Cosmetic permanent hair dye (shade 5.0, light brown) outside core cosmeceutical skincare scope.', 
     TRUE
 ),
 (
@@ -3320,9 +3320,9 @@ INSERT INTO cosmeceutical_product_classification_full (
     'LOREAL PRODIGY(6.32)COLOR اشقر ذهبي غامق', 
     'لوريال بروديجى صبغة شعر لون أشقر ذهبي غامق', 
     450.00, 450.00, 'Hair Dyes', 'LOREAL',
-    'NEEDS_REVIEW', 
-    'NEEDS_REVIEW', 
-    'Cosmetic permanent hair dye product outside core cosmeceutical scope.', 
+    'Hair_Coloring_Care', 
+    'permanent_hair_dye', 
+    'Cosmetic permanent hair dye (shade 6.32, dark golden blonde) outside core cosmeceutical skincare scope.', 
     TRUE
 ),
 (
@@ -10978,7 +10978,7170 @@ INSERT INTO cosmeceutical_product_classification_full (
     (130354, 'DEAR #ع# MOIST CREAM (DRY SKIN) 60GM', 'دير كريم مرطب للبشرة الجافة 60 جرام', 230.00, 230.00, 'COSMO-MI', 'LEAP', 'Skin_Moisturization_Barrier', 'moisturizing_cream', 'Topical moisturizing cream for dry skin.', FALSE),
     (130356, 'DEAR #ع# BODY MILK (BLUE VANILLA) 300ML بامب', 'دير بلو فانيلا حليب مرطب للجسم بضخة 300 مل', 600.00, 600.00, 'COSMO-MI', 'LEAP', 'Specialized_Body_Care', 'body_lotion_milk', 'Topical body milk moisturizer blue vanilla scent.', FALSE),
     (136538, 'DEAR #ع# MICELLAR CLEANSING WATER 120ML', 'دير ماء ميسيلار منظف ومزيل للمكياج 120 مل', 350.00, 350.00, 'COSMO-MI', 'LEAP', 'Skin_Cleansing', 'micellar_water', 'Topical micellar cleansing water for face and makeup removal.', FALSE),
-    (129522, 'DEAR #ع# MOISTURIZING CREAM (DRY SKIN) 200GM', 'دير كريم مرطب للبشرة الجافة 200 جرام', 360.00, 360.00, 'COSMO-MI', 'LEAP', 'Skin_Moisturization_Barrier', 'moisturizing_cream', 'Topical moisturizing cream for dry skin.', FALSE);
+    (129522, 'DEAR #ع# MOISTURIZING CREAM (DRY SKIN) 200GM', 'دير كريم مرطب للبشرة الجافة 200 جرام', 360.00, 360.00, 'COSMO-MI', 'LEAP', 'Skin_Moisturization_Barrier', 'moisturizing_cream', 'Topical moisturizing cream for dry skin.', FALSE),
+INSERT INTO cosmeceutical_product_classification_full (
+    code, name_en, name_ar, price_1, price_2, category, supplier,
+    domain, subcategory, reason, review_required
+) VALUES
+(
+    146244, 
+    'SORALONE #ع# ACNE PRONE CREAM GEL60ML', 
+    'سورالون جل كريم للبشرة المعرضة لحب الشباب 60 مل', 
+    180.00, 180.00, 'COSMO-MI', 'MAJESTIC BIO PHA',
+    'Acne_Oil_Control', 
+    'acne_spot_treatment', 
+    'Cream-gel treatment formulated for acne-prone skin to control blemishes and excess sebum.', 
+    FALSE
+),
+(
+    145900, 
+    'SORALONE #ع# CICA LIP BALM 5ML', 
+    'سورالون سيكا مرطب ومرمم للشفاه 5 مل', 
+    160.00, 160.00, 'COSMO-MI', 'MAJESTIC BIO PHA',
+    'Lip_Care', 
+    'lip_repair_balm', 
+    'Soothing and repairing Cica lip balm formulated for chapped and dry lips.', 
+    FALSE
+),
+(
+    110013, 
+    'SORALONE SKIN CREAM MOISTURIZ 60ML', 
+    'سورالون كريم مرطب للبشرة 60 مل', 
+    200.00, 200.00, 'COSMO-MI', 'MAJESTIC BIO PHA',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Daily skin moisturizing cream designed to hydrate and protect the skin barrier.', 
+    FALSE
+),
+(
+    147500, 
+    'SORALONE #ع#HYDRA BODY MILK 250ML بامب', 
+    'سورالون هيدرا حليب مرطب للجسم ببمب 250 مل', 
+    275.00, 275.00, 'COSMO-MI', 'MAJESTIC BIO PHA',
+    'Specialized_Body_Care', 
+    'body_moisturizing_lotion', 
+    'Hydrating body milk lotion in a pump bottle for all-over body moisturization.', 
+    FALSE
+),
+(
+    147504, 
+    'SORALONE (MATCHA)FOAMING CLEANSER250ML(ACNE PR', 
+    'سورالون ماتشا غسول رغوي للبشرة المعرضة لحب الشباب 250 مل', 
+    275.00, 275.00, 'COSMO-MI', 'MAJESTIC BIO PHA',
+    'Acne_Oil_Control', 
+    'acne_cleansing_gel', 
+    'Matcha-infused foaming facial cleanser tailored for oily and acne-prone skin.', 
+    FALSE
+),
+(
+    147501, 
+    'SORALONE #ع# SHOWER GEL(UREA 5%) 250ML', 
+    'سورالون جل استحمام باليوريا 5% للبشرة 250 مل', 
+    275.00, 275.00, 'COSMO-MI', 'MAJESTIC BIO PHA',
+    'Skin_Cleansing', 
+    'lipid_replenishing_cleanser', 
+    'Gentle shower gel enriched with 5% Urea to cleanse and hydrate dry body skin.', 
+    FALSE
+),
+(
+    134256, 
+    'SORALONE #ع# (UREA 15%) CREAM GEL 60ML', 
+    'سورالون جل كريم باليوريا 15% للبشرة 60 مل', 
+    295.00, 295.00, 'COSMO-MI', 'MAJESTIC BIO PHA',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Keratolytic and intensely hydrating 15% Urea cream-gel for rough and very dry skin.', 
+    FALSE
+),
+(
+    145315, 
+    'SORALONE SENSE CICA ROLL ON50ML جميع انواع البشرة', 
+    'سورالون سينس سيكا مزيل عرق رول أون لجميع أنواع البشرة 50 مل', 
+    195.00, 195.00, 'COSMO-MI', 'MAJESTIC BIO PHA',
+    'Specialized_Body_Care', 
+    'antiperspirant_deodorant', 
+    'Soothing Cica roll-on deodorant formulated for all skin types including sensitive underarms.', 
+    FALSE
+),
+(
+    140804, 
+    'SORALONE #ع# CICA NANO SPRAY 100ML جميع انواع البشرة', 
+    'سورالون سيكا نانو بخاخ ملطف لجميع أنواع البشرة 100 مل', 
+    475.00, 475.00, 'COSMO-MI', 'MAJESTIC BIO PHA',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Soothing Cica nano-mist spray designed to calm irritated skin and support barrier repair.', 
+    FALSE
+),
+(
+    110014, 
+    'SORALONE #ع# HAIR SHAMP ANTI-DAND250ML ضد القشرة', 
+    'سورالون شامبو معالج ومضاد للقشرة للشعر 250 مل', 
+    295.00, 295.00, 'COSMO-MI', 'MAJESTIC BIO PHA',
+    'Hair_Scalp_Care', 
+    'anti_dandruff_shampoo', 
+    'Therapeutic anti-dandruff shampoo formulated to eliminate flakes and soothe the scalp.', 
+    FALSE
+),
+(
+    145929, 
+    'SORALONE #ع# (UREA 5%) HAND CREAM 60ML', 
+    'سورالون كريم مرطب لليدين باليوريا 5% بحجم 60 مل', 
+    180.00, 180.00, 'COSMO-MI', 'MAJESTIC BIO PHA',
+    'Specialized_Body_Care', 
+    'hand_repair_cream', 
+    'Moisturizing hand cream formulated with 5% Urea to soften and repair dry hands.', 
+    FALSE
+),
+(
+    135402, 
+    'SORALONE #ع# HYDRA CREAM GEL 100ML', 
+    'سورالون هيدرا جل كريم مرطب للبشرة 100 مل', 
+    275.00, 275.00, 'COSMO-MI', 'MAJESTIC BIO PHA',
+    'Skin_Moisturization_Barrier', 
+    'lightweight_barrier_moisturizer', 
+    'Lightweight hydrating cream-gel for daily facial moisture balance.', 
+    FALSE
+),
+(
+    134255, 
+    'SORALONE #ع# CICA CREAM GEL 60ML', 
+    'سورالون سيكا جل كريم مرطب ومرمم للبشرة 60 مل', 
+    295.00, 295.00, 'COSMO-MI', 'MAJESTIC BIO PHA',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Soothing Cica cream-gel designed to hydrate and accelerate skin barrier recovery.', 
+    FALSE
+),
+(
+    94702, 
+    'TETRA#ع# GLOW WHITE DAY CREAM SPF30 50GM', 
+    'تترا جلو وايت كريم نهاري مفتح وواقي شمس SPF30 بحجم 50 جرام', 
+    390.00, 390.00, 'COSMO-MI', 'MAQAM',
+    'Pigmentation_Skin_Tone', 
+    'pigmentation_day_cream', 
+    'Brightening day cream with SPF30 sun protection to even skin tone and prevent dark spots.', 
+    FALSE
+),
+(
+    142974, 
+    'TETRA#ع# GLOW WHITENING BODY LOTION200GM', 
+    'تترا جلو لوشن مفتح ومرطب للجسم 200 جرام', 
+    340.00, 340.00, 'COSMO-MI', 'MAQAM',
+    'Pigmentation_Skin_Tone', 
+    'anti_pigmentation_serum', 
+    'Moisturizing and skin-brightening body lotion for evening body complexion.', 
+    FALSE
+),
+(
+    132531, 
+    'TETRA#ع# HYDRO CERAMIDE CREAM CLEANSER250ML للوجه', 
+    'تترا هيدرو سيراميد غسول كريمي منظف للوجه 250 مل', 
+    285.00, 285.00, 'COSMO-MI', 'MAQAM',
+    'Skin_Cleansing', 
+    'lipid_replenishing_cleanser', 
+    'Ceramide-enriched creamy facial cleanser that gently cleanses while protecting the skin barrier.', 
+    FALSE
+),
+(
+    128070, 
+    'TETRA#ع# HYDRO DAILY GEL CLEANSER 200ML', 
+    'تترا هيدرو جل غسول يومي منظف للبشرة 200 مل', 
+    165.00, 165.00, 'COSMO-MI', 'MAQAM',
+    'Skin_Cleansing', 
+    'soothing_cleansing_gel', 
+    'Gentle daily facial gel cleanser for refreshing skin purification.', 
+    FALSE
+),
+(
+    142679, 
+    'TETRA#ع# HYDRO(POST-PROCEDURE CREAM)75GM', 
+    'تترا هيدرو كريم ملطف ومرمم بعد الإجراءات التجميلية 75 جرام', 
+    225.00, 225.00, 'COSMO-MI', 'MAQAM',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Soothing post-procedure recovery cream formulated to repair compromised skin.', 
+    FALSE
+),
+(
+    125553, 
+    'TETRA#ع#GLOW LOTION SUN SCREEN (SPF 50) 50GM', 
+    'تترا جلو لوشن واقي شمس SPF50 بحجم 50 جرام', 
+    225.00, 225.00, 'Lotion0', 'MAQAM',
+    'Sun_Protection', 
+    'facial_sunscreen_fluid', 
+    'Lightweight SPF50 sunscreen lotion offering high broad-spectrum UV protection.', 
+    FALSE
+),
+(
+    125554, 
+    'TETRA#ع#GLOW SUN CREAM (SPF 50) 50GM', 
+    'تترا جلو كريم واقي شمس SPF50 بحجم 50 جرام', 
+    295.00, 295.00, 'COSMO-MI', 'MAQAM',
+    'Sun_Protection', 
+    'facial_sunscreen_cream', 
+    'Moisturizing SPF50 facial sunscreen cream providing high broad-spectrum sun defense.', 
+    FALSE
+),
+(
+    132532, 
+    'TETRA#ع#HYDRO DRY OIL INTENSE MOIST 60ML للوجه والجسم', 
+    'تترا هيدرو زيت جاف مرطب مكثف للوجه والجسم 60 مل', 
+    460.00, 460.00, 'COSMO-MI', 'MAQAM',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Intensely moisturizing dry oil formulated for face and body skin nourishment.', 
+    FALSE
+),
+(
+    114009, 
+    'TETRACID 250 MG 16 CAP 103878 مثيل#B#', 
+    'تتراسيد كبسولات مضاد حيوي 250 مجم 16 كبسولة', 
+    11.00, 22.00, 'ORAL', 'سيد',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral tetracycline antibiotic capsules outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    118142, 
+    'TETRACONGYRA EYE DROPS 10 ML (TALENT PH) 1ج ت.ق#B#', 
+    'تتراكونجيرا قطرة مرطبة ومهدئة للعين 10 مل', 
+    36.00, 36.00, 'DROPS&SF', 'تالنت فارما جروب',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Ophthalmic lubricating eye drops outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    130212, 
+    'TETRACONGYRA EYE DROPS 10 ML (TALENT PH) 2ج ت.ق#B#', 
+    'تتراكونجيرا قطرة مرطبة ومهدئة للعين 10 مل', 
+    52.00, 52.00, 'DROPS&SF', 'تالنت فارما جروب',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Ophthalmic lubricating eye drops outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    144364, 
+    'TETRACYCLINE 250 MG 12 CAP 114009 ح ا ت.ج مثيل', 
+    'تتراسيكلين كبسولات مضاد حيوي 250 مجم 12 كبسولة', 
+    23.10, 23.10, 'ORAL', 'العربية للادوية',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral tetracycline antibiotic capsules outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    103878, 
+    'TETRACYCLINE 250 MG 12 CAP 114009 ح ا ت.ق مثيل', 
+    'تتراسيكلين كبسولات مضاد حيوي 250 مجم 12 كبسولة', 
+    16.50, 16.50, 'ORAL', 'العربية للادوية',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral tetracycline antibiotic capsules outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    110585, 
+    'TETRASOL - GEL 50 GM ت.ق#B#', 
+    'تتراسول جل موضعي للبشرة 50 جرام', 
+    350.00, 350.00, 'TOPICAL', 'شركة عاليا جروب',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical pharmaceutical gel requiring verification of active medical indication.', 
+    TRUE
+),
+(
+    130655, 
+    'TETRASOL - GEL 50 GM~ ت.ج#B#', 
+    'تتراسول جل موضعي للبشرة 50 جرام', 
+    495.00, 495.00, 'TOPICAL', 'شركة عاليا جروب',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical pharmaceutical gel requiring verification of active medical indication.', 
+    TRUE
+),
+(
+    131087, 
+    'TETRASOL SPRAY 60 ML~ ت.ج', 
+    'تتراسول بخاخ موضعي للبشرة 60 مل', 
+    495.00, 495.00, 'TOPICAL', 'شركة عاليا جروب',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical pharmaceutical spray requiring verification of active medical indication.', 
+    TRUE
+),
+(
+    124053, 
+    'TETRASOL SPRAY 60 ML~ ت.ق', 
+    'تتراسول بخاخ موضعي للبشرة 60 مل', 
+    350.00, 350.00, 'TOPICAL', 'شركة عاليا جروب',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical pharmaceutical spray requiring verification of active medical indication.', 
+    TRUE
+),
+(
+    140025, 
+    'TETRATOVAL INTENSIVE FOAM HAIR LOSS150Mفوم مركز لنمو', 
+    'تتراتوفال فوم مكثف مضاد لتساقط الشعر 150 مل', 
+    200.00, 200.00, 'COSMO-MI', 'شركة سبايرو فارما',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Concentrated anti-hair loss scalp foam formulated to stimulate hair growth.', 
+    FALSE
+),
+(
+    142975, 
+    'TETRA #ع#HYDRO UREA (5%) CREAM 75G المناطق الحساسة', 
+    'تترا هيدرو كريم باليوريا 5% للمناطق الحساسة 75 جرام', 
+    135.00, 135.00, 'COSMO-MI', 'MAQAM',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Gentle 5% Urea moisturizing cream tailored for hydrating sensitive skin areas.', 
+    FALSE
+),
+(
+    129614, 
+    'TETRA #ع#HYDRO(PANTHE CREAM)MOIST50G', 
+    'تترا هيدرو بانثينول كريم مرطب للبشرة 50 جرام', 
+    85.00, 85.00, 'COSMO-MI', 'MAQAM',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Panthenol-enriched soothing moisturizing cream for daily skin barrier support.', 
+    FALSE
+),
+(
+    129616, 
+    'TETRA HYDRO (MICELLAR WATER) OIL 150ML #C#', 
+    'تترا هيدرو ماء ميسلار مدعم بالزيت منظف ومزيل مكياج 150 مل', 
+    210.00, 210.00, 'COSMO-MI', 'MAQAM',
+    'Skin_Cleansing', 
+    'micellar_cleansing_water', 
+    'Bi-phase oil-infused micellar cleansing water for gentle makeup and impurity removal.', 
+    FALSE
+),
+(
+    129606, 
+    'TETRA #ع# GLOW DEODORANT (UNSCENTED) 50M بدون رائح', 
+    'تترا جلو مزيل عرق بدون رائحة 50 مل', 
+    275.00, 275.00, 'COSMO-MI', 'MAQAM',
+    'Specialized_Body_Care', 
+    'antiperspirant_deodorant', 
+    'Fragrance-free deodorant formulated for sensitive underarm skin care.', 
+    FALSE
+),
+(
+    129605, 
+    'TETRA #ع# GLOW DEODORANT (CRAZY LOVE) 50M', 
+    'تترا جلو مزيل عرق كريزي لاف 50 مل', 
+    275.00, 275.00, 'COSMO-MI', 'MAQAM',
+    'Specialized_Body_Care', 
+    'antiperspirant_deodorant', 
+    'Scented deodorant formulated for daily underarm freshness and skin care.', 
+    FALSE
+),
+(
+    132528, 
+    'TETRA #ع# HYDRO (HAND CREAM) INTENSE MOIST 75G', 
+    'تترا هيدرو كريم مرطب مكثف لليدين 75 جرام', 
+    150.00, 150.00, 'COSMO-MI', 'MAQAM',
+    'Specialized_Body_Care', 
+    'hand_repair_cream', 
+    'Intensively moisturizing hand cream formulated to soften and repair dry hands.', 
+    FALSE
+),
+(
+    129607, 
+    'TETRA #ع# GLOW DEODORANT (ESCAPE) 50M', 
+    'تترا جلو مزيل عرق إسكيب 50 مل', 
+    275.00, 275.00, 'COSMO-MI', 'MAQAM',
+    'Specialized_Body_Care', 
+    'antiperspirant_deodorant', 
+    'Scented deodorant formulated for daily odor protection and underarm care.', 
+    FALSE
+),
+(
+    129609, 
+    'TETRA #ع# GLOW DEODORANT (OXYGEN BUB) 50M', 
+    'تترا جلو مزيل عرق أوكسجين بابلز 50 مل', 
+    275.00, 275.00, 'COSMO-MI', 'MAQAM',
+    'Specialized_Body_Care', 
+    'antiperspirant_deodorant', 
+    'Fresh-scented deodorant formulated for daily underarm protection.', 
+    FALSE
+),
+(
+    142976, 
+    'TETRA #ع# HYDRO CERAMID(DARK KISS)BODY LOTION250M', 
+    'تترا هيدرو سيراميد لوشن مرطب للجسم دارك كيس 250 مل', 
+    295.00, 295.00, 'COSMO-MI', 'MAQAM',
+    'Specialized_Body_Care', 
+    'body_moisturizing_lotion', 
+    'Ceramide-enriched scented body moisturizing lotion for barrier hydration.', 
+    FALSE
+),
+(
+    130385, 
+    'TETRA #ع# HYDRO CERAMID(ESSENTIAL)BODY LOTION250M', 
+    'تترا هيدرو سيراميد لوشن مرطب للجسم إيسينشال 250 مل', 
+    295.00, 295.00, 'COSMO-MI', 'MAQAM',
+    'Specialized_Body_Care', 
+    'body_moisturizing_lotion', 
+    'Essential ceramide body lotion formulated to hydrate and strengthen dry body skin.', 
+    FALSE
+),
+(
+    132530, 
+    'TETRA #ع# HYDRO CERAMIDE GEL CLEANSER250ML عسول ال', 
+    'تترا هيدرو سيراميد جل غسول منظف للوجه 250 مل', 
+    265.00, 265.00, 'COSMO-MI', 'MAQAM',
+    'Skin_Cleansing', 
+    'soothing_cleansing_gel', 
+    'Ceramide-infused facial cleansing gel that purifies without stripping moisture.', 
+    FALSE
+),
+(
+    128071, 
+    'TETRA #ع# HYDRO DAILY CREAMY CLEANSER 200ML', 
+    'تترا هيدرو غسول كريمي يومي منظف للبشرة 200 مل', 
+    175.00, 175.00, 'COSMO-MI', 'MAQAM',
+    'Skin_Cleansing', 
+    'lipid_replenishing_cleanser', 
+    'Gentle daily creamy facial cleanser formulated for dry and sensitive skin.', 
+    FALSE
+),
+(
+    129612, 
+    'TETRA #ع# HYDRO UREA (15%) CREAM75G للجسم والقدمين', 
+    'تترا هيدرو كريم باليوريا 15% للجسم والقدمين 75 جرام', 
+    165.00, 165.00, 'COSMO-MI', 'MAQAM',
+    'Specialized_Body_Care', 
+    'foot_crack_repair_cream', 
+    '15% Urea keratolytic cream formulated for rough body skin and cracked feet.', 
+    FALSE
+),
+(
+    116707, 
+    'TETRA #ع#GLOW LOTION SUN SCREEN SPF50 100ML', 
+    'تترا جلو لوشن واقي شمس SPF50 بحجم 100 مل', 
+    400.00, 400.00, 'Lotion0', 'MAQAM',
+    'Sun_Protection', 
+    'body_sunscreen_lotion', 
+    'Broad-spectrum SPF50 sunscreen lotion for face and body sun defense.', 
+    FALSE
+),
+(
+    125555, 
+    'TETRA #ع#GLOW SUN GEL (SPF50) 50GM', 
+    'تترا جلو جل واقي شمس SPF50 بحجم 50 جرام', 
+    580.00, 580.00, 'COSMO-MI', 'MAQAM',
+    'Sun_Protection', 
+    'mattifying_facial_sunscreen', 
+    'Lightweight SPF50 sunscreen gel tailored for oily and combination facial skin.', 
+    FALSE
+),
+(
+    101856, 
+    'TETRA #ع#GLOW WHITE CLEANS FOAM SENSITIVE200ML', 
+    'تترا جلو وايت رغوة غسول منظف للبشرة الحساسة 200 مل', 
+    270.00, 270.00, 'COSMO-MI', 'MAQAM',
+    'Pigmentation_Skin_Tone', 
+    'brightening_cleansing_gel', 
+    'Gentle brightening facial cleansing foam formulated for sensitive skin tone evening.', 
+    FALSE
+),
+(
+    98231, 
+    'TETRA #ع#GLOW WHITE CLEANSER GEL 200ML', 
+    'تترا جلو وايت جل غسول منظف للبشرة 200 مل', 
+    260.00, 260.00, 'COSMO-MI', 'MAQAM',
+    'Pigmentation_Skin_Tone', 
+    'brightening_cleansing_gel', 
+    'Brightening facial cleansing gel formulated to purify and boost skin radiance.', 
+    FALSE
+),
+(
+    100693, 
+    'TETRA #ع#GLOW WHITE CREAM SENSTIVE 50G', 
+    'تترا جلو وايت كريم مفتح للبشرة الحساسة 50 جرام', 
+    385.00, 385.00, 'COSMO-MI', 'MAQAM',
+    'Pigmentation_Skin_Tone', 
+    'pigmentation_day_cream', 
+    'Skin-brightening cream formulated gently for sensitive skin and delicate areas.', 
+    FALSE
+),
+(
+    97829, 
+    'TETRA #ع#GLOW WHITE NIGHT CREAM 30GM', 
+    'تترا جلو وايت كريم ليلي مفتح للبشرة 30 جرام', 
+    375.00, 375.00, 'COSMO-MI', 'MAQAM',
+    'Pigmentation_Skin_Tone', 
+    'anti_pigmentation_serum', 
+    'Overnight skin-brightening and spot-correcting cream for even complexion.', 
+    FALSE
+),
+(
+    142977, 
+    'TETRA #ع#HYDRO CERAMID(VANILLA)BODY LOTION250ML', 
+    'تترا هيدرو سيراميد لوشن مرطب للجسم بالفانيليا 250 مل', 
+    295.00, 295.00, 'COSMO-MI', 'MAQAM',
+    'Specialized_Body_Care', 
+    'body_moisturizing_lotion', 
+    'Vanilla-scented ceramide body lotion for daily skin barrier hydration.', 
+    FALSE
+),
+(
+    130384, 
+    'TETRA #ع#HYDRO CERAMIDE CREAM DRY SKIN 50GM', 
+    'تترا هيدرو سيراميد كريم مرطب للبشرة الجافة 50 جرام', 
+    295.00, 295.00, 'COSMO-MI', 'MAQAM',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Rich ceramide facial moisturizing cream formulated for dry skin barrier repair.', 
+    FALSE
+),
+(
+    130383, 
+    'TETRA #ع#HYDRO CERAMIDE GEL OILY SKIN 50GM', 
+    'تترا هيدرو سيراميد جل مرطب للبشرة الدهنية 50 جرام', 
+    310.00, 310.00, 'COSMO-MI', 'MAQAM',
+    'Skin_Moisturization_Barrier', 
+    'lightweight_barrier_moisturizer', 
+    'Oil-free ceramide hydrating gel tailored for oily skin moisture balance.', 
+    FALSE
+),
+(
+    129723, 
+    'BIOLIQ 25+ (MOIST CREAM MIXED SKIN) 50ML', 
+    'بيوليك 25+ كريم مرطب للبشرة المختلطة 50 مل', 
+    550.00, 550.00, 'COSMO-MI', 'X FACTOR BIOLIQ',
+    'Skin_Moisturization_Barrier', 
+    'lightweight_barrier_moisturizer', 
+    'Daily moisturizing cream formulated for combination skin hydration.', 
+    FALSE
+),
+(
+    129713, 
+    'BIOLIQ DERMO (DAY CREAM) ACNE PRON 50ML', 
+    'بيوليك ديرمو كريم نهاري للبشرة المعرضة لحب الشباب 50 مل', 
+    499.00, 499.00, 'COSMO-MI', 'X FACTOR BIOLIQ',
+    'Acne_Oil_Control', 
+    'acne_spot_treatment', 
+    'Balancing day cream formulated for acne-prone skin to control shine and imperfections.', 
+    FALSE
+),
+(
+    129714, 
+    'BIOLIQ DERMO (NIGHT CREAM ) ACNE PRON 50ML', 
+    'بيوليك ديرمو كريم ليلي للبشرة المعرضة لحب الشباب 50 مل', 
+    499.00, 499.00, 'COSMO-MI', 'X FACTOR BIOLIQ',
+    'Acne_Oil_Control', 
+    'acne_spot_treatment', 
+    'Regenerating night cream designed to target blemishes on acne-prone skin.', 
+    FALSE
+),
+(
+    129712, 
+    'BIOLIQ DERMO (SERUM) ACNE PRONE SKIN 15ML', 
+    'بيوليك ديرمو سيروم للبشرة المعرضة لحب الشباب 15 مل', 
+    399.00, 399.00, 'COSMO-MI', 'X FACTOR BIOLIQ',
+    'Acne_Oil_Control', 
+    'acne_spot_treatment', 
+    'Concentrated blemish-targeting serum for acne-prone skin.', 
+    FALSE
+),
+(
+    129715, 
+    'BIOLIQ IMPER (DAY CREAM ) BALANCING 30ML', 
+    'بيوليك إمبير كريم نهاري موازن للبشرة 30 مل', 
+    499.00, 499.00, 'COSMO-MI', 'X FACTOR BIOLIQ',
+    'Acne_Oil_Control', 
+    'acne_spot_treatment', 
+    'Sebum-balancing day cream formulated to minimize imperfections and pores.', 
+    FALSE
+),
+(
+    129717, 
+    'BIOLIQ IMPER (EXFOLIATING FACE GEL) 125ML', 
+    'بيوليك إمبير جل مقشر للوجه 125 مل', 
+    495.00, 495.00, 'COSMO-MI', 'X FACTOR BIOLIQ',
+    'Acne_Oil_Control', 
+    'salicylic_acid_exfoliator', 
+    'Exfoliating facial cleansing gel formulated to unclog pores and smooth skin texture.', 
+    FALSE
+),
+(
+    129716, 
+    'BIOLIQ IMPER (MICELLAR WATER) 200ML', 
+    'بيوليك إمبير ماء ميسلار منظف للبشرة 200 مل', 
+    599.00, 599.00, 'COSMO-MI', 'X FACTOR BIOLIQ',
+    'Skin_Cleansing', 
+    'micellar_cleansing_water', 
+    'Purifying micellar cleansing water for removing makeup and excess sebum.', 
+    FALSE
+),
+(
+    129719, 
+    'BIOLIQ IMPER (NIGHT CREAM ) ACNE PRON 30ML', 
+    'بيوليك إمبير كريم ليلي للبشرة المعرضة لحب الشباب 30 مل', 
+    550.00, 550.00, 'COSMO-MI', 'X FACTOR BIOLIQ',
+    'Acne_Oil_Control', 
+    'acne_spot_treatment', 
+    'Corrective night cream formulated to reduce blemishes on acne-prone skin.', 
+    FALSE
+),
+(
+    129718, 
+    'BIOLIQ IMPER (TONING WATER) 200ML', 
+    'بيوليك إمبير تونر منظف وموازن للبشرة 200 مل', 
+    450.00, 450.00, 'COSMO-MI', 'X FACTOR BIOLIQ',
+    'Skin_Cleansing', 
+    'soothing_cleansing_gel', 
+    'Purifying and pH-balancing facial toning water for blemish-prone skin.', 
+    FALSE
+),
+(
+    129724, 
+    'BIOLIQ PRO INTENSIVE REVITALIZING SERUM 30 ML', 
+    'بيوليك برو سيروم مكثف ومجدد لحيوية البشرة 30 مل', 
+    899.00, 899.00, 'COSMO-MI', 'X FACTOR BIOLIQ',
+    'Anti_Aging_Skin_Rejuvenation', 
+    'antioxidant_radiance_serum', 
+    'Intensive revitalizing anti-aging serum formulated to boost radiance and firmness.', 
+    FALSE
+),
+(
+    129720, 
+    'BIOLIQ 25+ (MOIST EYE CREAM) 15ML', 
+    'بيوليك 25+ كريم مرطب لمنطقة العين 15 مل', 
+    550.00, 550.00, 'COSMO-MI', 'X FACTOR BIOLIQ',
+    'Specialized_Care', 
+    'eye_contour_care', 
+    'Moisturizing eye contour cream targeting early fine lines and dehydration.', 
+    FALSE
+),
+(
+    145004, 
+    'BIOLIQ CICA OIL STRETCH MARKS 30ML', 
+    'بيوليك سيكا زيت معالج لعلامات التمدد 30 مل', 
+    799.00, 799.00, 'COSMO-MI', 'X FACTOR BIOLIQ',
+    'Specialized_Body_Care', 
+    'body_moisturizing_lotion', 
+    'Cica-enriched restorative body oil formulated to improve the appearance of stretch marks.', 
+    FALSE
+),
+(
+    141934, 
+    'BIOLIQ PRO RETINOL NIGHT SERUM20M(REJUVENATING)', 
+    'بيوليك برو سيروم ليلي بالريتينول مجدد للبشرة 20 مل', 
+    899.00, 899.00, 'COSMO-MI', 'X FACTOR BIOLIQ',
+    'Anti_Aging_Skin_Rejuvenation', 
+    'retinol_anti_aging_serum', 
+    'Rejuvenating overnight Retinol serum for skin renewal and anti-aging care.', 
+    FALSE
+),
+(
+    141933, 
+    'BIOLIQ PRO V.C&NIACINAMIDE SERUM20M(PHOTOSTABLE)', 
+    'بيوليك برو سيروم فيتامين سي والنياسيناميد 20 مل', 
+    899.00, 899.00, 'COSMO-MI', 'X FACTOR BIOLIQ',
+    'Anti_Aging_Skin_Rejuvenation', 
+    'antioxidant_radiance_serum', 
+    'Photostable Vitamin C and Niacinamide antioxidant serum for brightening and skin defense.', 
+    FALSE
+),
+(
+    110555, 
+    'HAIR #ع# DAILY GO LONG ( ELOGATION SPRAY ) 120ML', 
+    'هير ديلي جو لونج بخاخ محفز لإطالة الشعر 120 مل', 
+    820.00, 820.00, 'COSMO-MI', 'سكن تون',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Hair elongation leave-in spray formulated to stimulate follicle growth and length.', 
+    FALSE
+),
+(
+    143333, 
+    'HAIR #ع# DAILY LITT SPRITZ HAIR MIST PERFUME(4PCSX', 
+    'هير ديلي ليتل سبريتز معطر وملمع للشعر مجموعة 4 عبوات', 
+    499.00, 499.00, 'COSMO-MI', 'سكن تون',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Multi-pack fragrance hair mist bundle outside core cosmeceutical treatment scope.', 
+    TRUE
+),
+(
+    110553, 
+    'HAIR DAILY GO THICK MEN SHAMPOO PROCAPIL 400ML', 
+    'هير ديلي جو ثيك شامبو بالبروكابيل للرجال 400 مل', 
+    384.00, 384.00, 'COSMO-MI', 'سكن تون',
+    'Hair_Scalp_Care', 
+    'anti_hair_loss_shampoo', 
+    'Men''s thickening shampoo formulated with Procapil to combat hair thinning.', 
+    FALSE
+),
+(
+    110552, 
+    'HAIR DAILY GO THICK SHAM VITAMIN D400ML', 
+    'هير ديلي جو ثيك شامبو بفيتامين د للشعر 400 مل', 
+    374.00, 374.00, 'COSMO-MI', 'سكن تون',
+    'Hair_Scalp_Care', 
+    'anti_hair_loss_shampoo', 
+    'Vitamin D-enriched fortifying hair shampoo designed to boost hair density.', 
+    FALSE
+),
+(
+    109394, 
+    'HAIR DAILY MEN GO THICK VIALS(5X12ML)امبولات رجال', 
+    'هير ديلي جو ثيك أمبولات مكثفة للشعر للرجال 5 × 12 مل', 
+    929.00, 929.00, 'COSMO-MI', 'سكن تون',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Intensive hair-thickening scalp ampoules formulated for men.', 
+    FALSE
+),
+(
+    113780, 
+    'HAIR DAILY #ع# GO THICK BEARD SERUM 30ML', 
+    'هير ديلي جو ثيك سيروم مكثف للحية 30 مل', 
+    529.00, 529.00, 'COSMO-MI', 'سكن تون',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Thickening beard serum formulated to stimulate facial hair density and nourishment.', 
+    FALSE
+),
+(
+    107895, 
+    'HAIR DAILY #ع# GO THICK HAIR MASK X9 300GM', 
+    'هير ديلي جو ثيك قناع مكثف للشعر 300 جرام', 
+    414.00, 414.00, 'COSMO-MI', 'سكن تون',
+    'Hair_Scalp_Care', 
+    'anti_hair_loss_mask', 
+    'Fortifying hair mask treatment designed to thicken hair fibers and reduce breakage.', 
+    FALSE
+),
+(
+    124112, 
+    'HAIR DAILY #ع# GO THICK LEAVE IN COND250M(HAIR LOS', 
+    'هير ديلي جو ثيك بلسم يترك على الشعر مضاد للتساقط 250 مل', 
+    384.00, 384.00, 'COSMO-MI', 'سكن تون',
+    'Hair_Scalp_Care', 
+    'hair_conditioner_balm', 
+    'Anti-hair loss leave-in conditioning balm for strengthening fragile hair.', 
+    FALSE
+),
+(
+    136222, 
+    'HAIR DAILY #ع# GO THICK MEN HAIR CREAM200MLكريم شـ', 
+    'هير ديلي جو ثيك كريم تصفيف ومكثف للشعر للرجال 200 مل', 
+    385.00, 385.00, 'COSMO-MI', 'سكن تون',
+    'Hair_Scalp_Care', 
+    'hair_conditioner_balm', 
+    'Thickening styling hair cream formulated for men.', 
+    FALSE
+),
+(
+    136221, 
+    'HAIR DAILY #ع# GO THICK WOM HAIR CREAM200ML كريم شـ', 
+    'هير ديلي جو ثيك كريم تصفيف ومكثف للشعر للنساء 200 مل', 
+    375.00, 375.00, 'COSMO-MI', 'سكن تون',
+    'Hair_Scalp_Care', 
+    'hair_conditioner_balm', 
+    'Thickening styling hair cream formulated for women.', 
+    FALSE
+),
+(
+    110554, 
+    'HAIR DAILY GO LONG THICK EYE LASHE 10ML مكثف رموش', 
+    'هير ديلي جو لونج ثيك سيروم مكثف ومطول للرموش 10 مل', 
+    499.00, 499.00, 'COSMO-MI', 'سكن تون',
+    'Specialized_Care', 
+    'nail_strengthening_cream', 
+    'Eyelash lengthening and thickening treatment serum.', 
+    FALSE
+),
+(
+    107894, 
+    'HAIR DAILY GO THICK IRON&VITA D ( 5X12ML)VIALS', 
+    'هير ديلي جو ثيك أمبولات بالحديد وفيتامين د للشعر 5 × 12 مل', 
+    909.00, 909.00, 'COSMO-MI', 'سكن تون',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Iron and Vitamin D scalp treatment ampoules designed to combat hair thinning.', 
+    FALSE
+),
+(
+    126511, 
+    'HAIR DAILY#ع#GO THICK ANTI HAIR LOSS120M(SPRAY)', 
+    'هير ديلي جو ثيك بخاخ مضاد لتساقط الشعر 120 مل', 
+    609.00, 609.00, 'COSMO-MI', 'سكن تون',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Anti-hair loss leave-in scalp spray for hair density support.', 
+    FALSE
+),
+(
+    143334, 
+    'HAIR DAILY#ع#NIGHT CHARM HAIR MIST PERFUME (4PCSX4', 
+    'هير ديلي نايت تشارم معطر للشعر مجموعة 4 عبوات', 
+    499.00, 499.00, 'COSMO-MI', 'سكن تون',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Multi-pack fragrance hair mist bundle outside core cosmeceutical treatment scope.', 
+    TRUE
+),
+(
+    133751, 
+    'HAIR DAILY#ع#NIGHT LAST HAIR MIST PERFUME(5PCS 40M', 
+    'هير ديلي نايت لاست معطر للشعر 5 عبوات × 40 مل', 
+    490.00, 490.00, 'COSMO-MI', 'سكن تون',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Multi-pack fragrance hair mist bundle outside core cosmeceutical treatment scope.', 
+    TRUE
+),
+(
+    144575, 
+    'HAIROOTS AMPOULES(4X10ML)HAIR LOSS', 
+    'هيروتس أمبولات مضادة لتساقط الشعر 4 × 10 مل', 
+    649.00, 649.00, 'COSMO-MI', 'PS HAIROOTS',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Intensive anti-hair loss scalp ampoules formulated to reduce hair fall.', 
+    FALSE
+),
+(
+    136645, 
+    'HAIROOTS ANTI-DANDRUFF SHAMPOO 100ML', 
+    'هيروتس شامبو مضاد للقشرة للشعر 100 مل', 
+    299.00, 299.00, 'COSMO-MI', 'PS HAIROOTS',
+    'Hair_Scalp_Care', 
+    'anti_dandruff_shampoo', 
+    'Anti-dandruff cleansing shampoo formulated to purify the scalp and control flakes.', 
+    FALSE
+),
+(
+    51999, 
+    'HAIROOTS CREAM FRIZZ HYDRATING100ML', 
+    'هيروتس كريم مرطب ومضاد لهيشان الشعر 100 مل', 
+    299.00, 299.00, 'COSMO-MI', 'PS HAIROOTS',
+    'Hair_Scalp_Care', 
+    'hair_conditioner_balm', 
+    'Hydrating anti-frizz hair cream for smooth and manageable hair strands.', 
+    FALSE
+),
+(
+    51997, 
+    'HAIROOTS LOTION HAIR GROWTH 75 ML', 
+    'هيروتس لوشن محفز لنمو الشعر 75 مل', 
+    399.00, 399.00, 'COSMO-MI', 'PS HAIROOTS',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Hair growth stimulating scalp lotion formulated to encourage follicle activity.', 
+    FALSE
+),
+(
+    111432, 
+    'HAIROOTS MASK FILM FORMING ACTION 150ML', 
+    'هيروتس قناع معالج ومغذي للشعر 150 مل', 
+    299.00, 299.00, 'COSMO-MI', 'PS HAIROOTS',
+    'Hair_Scalp_Care', 
+    'repairing_hair_mask', 
+    'Protective and nourishing hair mask treatment for damaged hair strands.', 
+    FALSE
+),
+(
+    120155, 
+    'HAIROOTS SERUM REPAIRNG 50ML', 
+    'هيروتس سيروم مرمم ومقوي للشعر 50 مل', 
+    349.00, 349.00, 'COSMO-MI', 'PS HAIROOTS',
+    'Hair_Scalp_Care', 
+    'nourishing_hair_serum', 
+    'Repairing and strengthening hair serum for split ends and strand protection.', 
+    FALSE
+),
+(
+    83145, 
+    'HAIROOTS SHAMP HAIR DEEP TREAT 200ML', 
+    'هيروتس شامبو معالج عميق للشعر 200 مل', 
+    279.00, 279.00, 'COSMO-MI', 'PS HAIROOTS',
+    'Hair_Scalp_Care', 
+    'repairing_hair_shampoo', 
+    'Deep treatment cleansing shampoo formulated to nourish and strengthen hair.', 
+    FALSE
+),
+INSERT INTO cosmeceutical_product_classification_full (
+    code, name_en, name_ar, price_1, price_2, category, supplier,
+    domain, subcategory, reason, review_required
+) VALUES
+(
+    130636, 
+    'SANZAL BRINE 200ML محلول مطهر ومنظف ت.ج1', 
+    'سانزال برين محلول مطهر ومنظف 200 مل', 
+    100.00, 100.00, 'TOPICAL', 'SPENDIX INC',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical antiseptic cleansing solution requiring verification of medical/wound care scope.', 
+    TRUE
+),
+(
+    112320, 
+    'SANZAL HEALING BOOSTER SPRAY 75 ML ت.ع1ج1', 
+    'سانزال بخاخ معزز للالتئام 75 مل', 
+    98.00, 98.00, 'TOPICAL', 'SPENDIX INC',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical wound-healing booster spray requiring verification of medical/clinical scope.', 
+    TRUE
+),
+(
+    123736, 
+    'SANZAL HEALING BOOSTER SPRAY 75 ML ت.ع2ج1', 
+    'سانزال بخاخ معزز للالتئام 75 مل', 
+    120.00, 120.00, 'TOPICAL', 'SPENDIX INC',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical wound-healing booster spray requiring verification of medical/clinical scope.', 
+    TRUE
+),
+(
+    130603, 
+    'SANZAL HEALING BOOSTER SPRAY 75 ML ت.ع3ج1', 
+    'سانزال بخاخ معزز للالتئام 75 مل', 
+    150.00, 150.00, 'TOPICAL', 'SPENDIX INC',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical wound-healing booster spray requiring verification of medical/clinical scope.', 
+    TRUE
+),
+(
+    137903, 
+    'SANZAL HEALING BOOSTER SPRAY 75 ML ت.ع4ج1', 
+    'سانزال بخاخ معزز للالتئام 75 مل', 
+    247.00, 247.00, 'TOPICAL', 'SPENDIX INC',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical wound-healing booster spray requiring verification of medical/clinical scope.', 
+    TRUE
+),
+(
+    30818, 
+    'SANZAL HEALING BOOSTER SPRAY 75 ML ت.ق', 
+    'سانزال بخاخ معزز للالتئام 75 مل', 
+    89.00, 89.00, 'TOPICAL', 'SPENDIX INC',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical wound-healing booster spray requiring verification of medical/clinical scope.', 
+    TRUE
+),
+(
+    89998, 
+    'SANZALERA 180 MG 14 TAB #B#113464 مثيل', 
+    'سانزاليريا أقراص 180 مجم 14 قرص', 
+    23.40, 23.40, 'ORAL', 'تبوك',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral tablet pharmaceutical product (fexofenadine antihistamine) outside cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    137904, 
+    'SANZAL BRINE 200ML محلول مطهر ومنظف ت.ج2', 
+    'سانزال برين محلول مطهر ومنظف 200 مل', 
+    150.00, 150.00, 'TOPICAL', 'SPENDIX INC',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical antiseptic cleansing solution requiring verification of medical/wound care scope.', 
+    TRUE
+),
+(
+    145129, 
+    'SANZAL HEALING BOOSTER SPRAY 50 ML ح.ا ت.ج', 
+    'سانزال بخاخ معزز للالتئام 50 مل', 
+    281.58, 281.58, 'TOPICAL', 'SPENDIX INC',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical wound-healing booster spray requiring verification of medical/clinical scope.', 
+    TRUE
+),
+(
+    141082, 
+    'SANZAL HEALING BOOSTER SPRAY 50 ML ح.ا ت.ق', 
+    'سانزال بخاخ معزز للالتئام 50 مل', 
+    247.00, 247.00, 'TOPICAL', 'SPENDIX INC',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical wound-healing booster spray requiring verification of medical/clinical scope.', 
+    TRUE
+),
+(
+    146847, 
+    'SANZAL BRINE 200ML محلول مطهر ومنظف ت.ج3', 
+    'سانزال برين محلول مطهر ومنظف 200 مل', 
+    210.00, 210.00, 'TOPICAL', 'SPENDIX INC',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical antiseptic cleansing solution requiring verification of medical/wound care scope.', 
+    TRUE
+),
+(
+    113668, 
+    'TRESS FOLLICLE BOOSTER LOTION60ML( MC)', 
+    'تريس لوشن محفز لبصيلات الشعر 60 مل', 
+    260.00, 260.00, 'External Us', 'كرو انترناشيونال جروب',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Follicle-boosting scalp lotion formulated to support hair root vitality.', 
+    FALSE
+),
+(
+    113674, 
+    'TRESS FOLLICLE BOOSTER SHAMPOO150 ML SLSF ( MC)', 
+    'تريس شامبو محفز لبصيلات الشعر خالي من السلفات 150 مل', 
+    195.00, 195.00, 'External Us', 'كرو انترناشيونال جروب',
+    'Hair_Scalp_Care', 
+    'anti_hair_loss_shampoo', 
+    'Sulfate-free follicle-boosting shampoo designed to cleanse and support thinning hair.', 
+    FALSE
+),
+(
+    113146, 
+    'TRESS HAIR OIL 120 ML ح ا( MC)', 
+    'تريس زيت مغذي للشعر 120 مل', 
+    160.00, 160.00, 'External Us', 'كرو انترناشيونال جروب',
+    'Hair_Scalp_Care', 
+    'nourishing_hair_serum', 
+    'Nourishing hair oil formulated to condition and soften hair strands.', 
+    FALSE
+),
+(
+    113092, 
+    'TRESS HAIR OIL 250 ML ح ا( MC)', 
+    'تريس زيت مغذي للشعر 250 مل', 
+    220.00, 220.00, 'External Us', 'كرو انترناشيونال جروب',
+    'Hair_Scalp_Care', 
+    'nourishing_hair_serum', 
+    'Large-size nourishing hair oil for daily hair conditioning and shine.', 
+    FALSE
+),
+(
+    138288, 
+    'RAW #ع# AFRICAN 2 IN1 SHAM&COND300M(JUNIOR)(WATER', 
+    'رو أفريكان جونيور شامبو وبلسم 2 في 1 للأطفال 300 مل', 
+    190.00, 190.00, 'Hair Oil0', 'شركة رو افريكان برودكتس',
+    'Hair_Scalp_Care', 
+    'moisturizing_hair_shampoo', 
+    'Gentle 2-in-1 junior shampoo and conditioner formulated for children hair care.', 
+    FALSE
+),
+(
+    125128, 
+    'RAW #ع# AFRICAN BODY WASH BLOSSOM 500ML', 
+    'رو أفريكان غسول جسم بلوسوم 500 مل', 
+    125.00, 125.00, 'Skin Care F', 'شركة رو افريكان برودكتس',
+    'Skin_Cleansing', 
+    'lipid_replenishing_cleanser', 
+    'Blossom-scented body wash cleanser for daily body skin hydration and cleansing.', 
+    FALSE
+),
+(
+    125129, 
+    'RAW #ع# AFRICAN BODY WASH VERY BERRY 500M', 
+    'رو أفريكان غسول جسم فيري بيري 500 مل', 
+    125.10, 125.10, 'Skin Care F', 'شركة رو افريكان برودكتس',
+    'Skin_Cleansing', 
+    'lipid_replenishing_cleanser', 
+    'Berry-scented body wash cleanser formulated for gentle daily body cleansing.', 
+    FALSE
+),
+(
+    125830, 
+    'RAW #ع# AFRICAN COND FOLLIC BOOST 300ML', 
+    'رو أفريكان بلسم محفز لبصيلات الشعر 300 مل', 
+    295.00, 295.00, 'Hair Condit', 'شركة رو افريكان برودكتس',
+    'Hair_Scalp_Care', 
+    'hair_conditioner_balm', 
+    'Follicle-boosting hair conditioner formulated to strengthen hair strands and roots.', 
+    FALSE
+),
+(
+    143961, 
+    'RAW #ع# AFRICAN DEEP COND ( SHEA ) 300GM', 
+    'رو أفريكان بلسم عميق للشعر بزبدة الشيا 300 جرام', 
+    399.00, 399.00, 'Facial Supp', 'شركة رو افريكان برودكتس',
+    'Hair_Scalp_Care', 
+    'repairing_hair_mask', 
+    'Deep conditioning shea butter hair treatment for dry and damaged strands.', 
+    FALSE
+),
+(
+    113656, 
+    'RAW #ع# AFRICAN FACE WASH CLEANSING 200ML', 
+    'رو أفريكان غسول منظف للوجه 200 مل', 
+    210.00, 210.00, 'Hair Condit', 'شركة رو افريكان برودكتس',
+    'Skin_Cleansing', 
+    'soothing_cleansing_gel', 
+    'Daily facial cleansing wash formulated to remove impurities and refresh skin.', 
+    FALSE
+),
+(
+    113657, 
+    'RAW #ع# AFRICAN MICELLAR WATER 120ML', 
+    'رو أفريكان ماء ميسلار منظف للبشرة 120 مل', 
+    170.00, 170.00, 'Hair Condit', 'شركة رو افريكان برودكتس',
+    'Skin_Cleansing', 
+    'micellar_cleansing_water', 
+    'Gentle micellar cleansing water for removing makeup and surface impurities.', 
+    FALSE
+),
+(
+    125132, 
+    'RAW #ع# AFRICAN MOON KISS SHIMMERING LOTION 120ML', 
+    'رو أفريكان مون كيس لوشن لامع للجسم 120 مل', 
+    345.00, 345.00, 'Skin Care F', 'شركة رو افريكان برودكتس',
+    'Specialized_Body_Care', 
+    'body_moisturizing_lotion', 
+    'Shimmering body moisturizing lotion formulated for skin hydration and subtle glow.', 
+    FALSE
+),
+(
+    125829, 
+    'RAW #ع# AFRICAN SHAMP FOLLIC BOOST 300ML', 
+    'رو أفريكان شامبو محفز لبصيلات الشعر 300 مل', 
+    295.00, 295.00, 'Body Shan', 'شركة رو افريكان برودكتس',
+    'Hair_Scalp_Care', 
+    'anti_hair_loss_shampoo', 
+    'Follicle-boosting cleansing shampoo designed to support scalp vitality and hair strength.', 
+    FALSE
+),
+(
+    125134, 
+    'RAW #ع# AFRICAN SOOTHING AFTER SUN GEL 120ML', 
+    'رو أفريكان جل ملطف بعد التعرض للشمس 120 مل', 
+    270.00, 270.00, 'Skin Care F', 'شركة رو افريكان برودكتس',
+    'Sun_Protection', 
+    'after_sun_soothing_gel', 
+    'Soothing cooling gel formulated to calm and hydrate sun-exposed skin.', 
+    FALSE
+),
+(
+    125133, 
+    'RAW #ع# AFRICAN SUN KISS DEEP TANNING OIL 120ML', 
+    'رو أفريكان سن كيس زيت تسمير عميق 120 مل', 
+    295.00, 295.00, 'Skin Care F', 'شركة رو افريكان برودكتس',
+    'Sun_Protection', 
+    'tanning_oil', 
+    'Deep tanning body oil formulated for sun tanning and skin conditioning.', 
+    FALSE
+),
+(
+    146281, 
+    'RAW #ع# AFRICAN(JUNIOR)CURLY LEAVE200Mبرطمان(WATE', 
+    'رو أفريكان جونيور كريم يترك على الشعر الكيرلي للأطفال 200 مل', 
+    220.00, 220.00, 'Hair Cream', 'شركة رو افريكان برودكتس',
+    'Hair_Scalp_Care', 
+    'hair_conditioner_balm', 
+    'Leave-in curly hair conditioning cream formulated for children hair definition.', 
+    FALSE
+),
+(
+    138289, 
+    'RAW #ع# AFRICAN(JUNIOR)DETANGLER SPRAY150ML(WATE', 
+    'رو أفريكان جونيور بخاخ فك تشابك شعر الأطفال 150 مل', 
+    195.00, 195.00, 'Hair Oil0', 'شركة رو افريكان برودكتس',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Leave-in hair detangling spray formulated to ease combing on children hair.', 
+    FALSE
+),
+(
+    143962, 
+    'RAW #ع# AFRICAN(MAYA AVOCAD)DEEP COND300GM', 
+    'رو أفريكان مايا أفوكادو بلسم عميق للشعر 300 جرام', 
+    399.00, 399.00, 'Facial Supp', 'شركة رو افريكان برودكتس',
+    'Hair_Scalp_Care', 
+    'repairing_hair_mask', 
+    'Avocado deep conditioning hair mask for dry and brittle hair restoration.', 
+    FALSE
+),
+(
+    125127, 
+    'RAW AFRICAN BODY WASH PINA COLADA 500ML', 
+    'رو أفريكان غسول جسم بينا كولادا 500 مل', 
+    125.00, 125.00, 'Skin Care F', 'شركة رو افريكان برودكتس',
+    'Skin_Cleansing', 
+    'lipid_replenishing_cleanser', 
+    'Pina colada scented body wash cleanser for daily skin cleansing.', 
+    FALSE
+),
+(
+    125131, 
+    'RAW AFRICAN BODY WASH WHITE MUSK 500ML', 
+    'رو أفريكان غسول جسم وايت مسك 500 مل', 
+    125.00, 125.00, 'Skin Care F', 'شركة رو افريكان برودكتس',
+    'Skin_Cleansing', 
+    'lipid_replenishing_cleanser', 
+    'White musk scented body wash cleanser for daily body cleansing.', 
+    FALSE
+),
+(
+    112244, 
+    'RAW BODY LOTION AFRICAN BLOSSOM 200GM', 
+    'رو أفريكان بلوسوم لوشن مرطب للجسم 200 جرام', 
+    200.00, 200.00, 'Body Fac', 'شركة رو افريكان برودكتس',
+    'Specialized_Body_Care', 
+    'body_moisturizing_lotion', 
+    'Blossom-scented moisturizing body lotion for daily skin hydration.', 
+    FALSE
+),
+(
+    128311, 
+    'RAW#ع# AFRICAN HYDRA NOURI(MASK)(ARGAN)300GM DE', 
+    'رو أفريكان هيدرا قناع مغذي للشعر بالأرجان 300 جرام', 
+    399.00, 399.00, 'Facial Supp', 'شركة رو افريكان برودكتس',
+    'Hair_Scalp_Care', 
+    'nourishing_hair_mask', 
+    'Argan oil hydrating and nourishing hair mask for dry hair strands.', 
+    FALSE
+),
+(
+    125126, 
+    'RAW AFRICAN BODY WASH ARABIAN OUD 500ML', 
+    'رو أفريكان غسول جسم عود عربي 500 مل', 
+    125.00, 125.00, 'Skin Care F', 'شركة رو افريكان برودكتس',
+    'Skin_Cleansing', 
+    'lipid_replenishing_cleanser', 
+    'Arabian oud scented body wash cleanser for daily body cleansing.', 
+    FALSE
+),
+(
+    109403, 
+    'RAW #ع# AFRICAN MIRACLE FACE SERUM 30GM', 
+    'رو أفريكان ميراكل سيروم للوجه 30 جرام', 
+    275.00, 275.00, 'Facial Supp', 'شركة رو افريكان برودكتس',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Nourishing facial serum formulated to hydrate and condition facial skin.', 
+    FALSE
+),
+(
+    123426, 
+    'RAW #ع# AFRICAN UREA HEEL CREAM 50GM', 
+    'رو أفريكان كريم باليوريا للكعب 50 جرام', 
+    140.00, 140.00, 'Cream: Top', 'شركة رو افريكان برودكتس',
+    'Specialized_Body_Care', 
+    'foot_crack_repair_cream', 
+    'Urea-enriched heel repair cream for dry and cracked foot skin.', 
+    FALSE
+),
+(
+    131915, 
+    'RAW #ع# AFRICAN COCONUT OIL 200ML زيت جوز الهند', 
+    'رو أفريكان زيت جوز الهند الطبيعي للشعر والبشرة 200 مل', 
+    220.00, 220.00, 'Hair Cream', 'شركة رو افريكان برودكتس',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Natural coconut oil for moisturizing and conditioning dry skin and hair.', 
+    FALSE
+),
+(
+    109063, 
+    'LIXORA SK SHAMP HAIR STRONG&LONG250M SLSF تقوية شعر', 
+    'ليكسورا شامبو مقوي ومطول للشعر خالي من السلفات 250 مل', 
+    299.00, 299.00, 'COSMO-MI', 'LIXORA',
+    'Hair_Scalp_Care', 
+    'anti_hair_loss_shampoo', 
+    'Sulfate-free strengthening and lengthening hair shampoo for weak hair.', 
+    FALSE
+),
+(
+    109521, 
+    'LIXORA SK SUNSCREEN GEL SPF50 75M جل واقي للشمس', 
+    'ليكسورا جل واقي شمس SPF50 بحجم 75 مل', 
+    455.00, 455.00, 'COSMO-MI', 'LIXORA',
+    'Sun_Protection', 
+    'mattifying_facial_sunscreen', 
+    'Broad-spectrum SPF50 sunscreen gel for facial UV defense.', 
+    FALSE
+),
+(
+    109511, 
+    'LIXORA SK WHITEING SERUM ALLSKIN50M سيرم تفتيح بشر', 
+    'ليكسورا سيروم مفتح لجميع أنواع البشرة 50 مل', 
+    800.00, 800.00, 'COSMO-MI', 'LIXORA',
+    'Pigmentation_Skin_Tone', 
+    'anti_pigmentation_serum', 
+    'Skin-brightening serum formulated for all skin types to even complexion.', 
+    FALSE
+),
+(
+    109527, 
+    'LIXORA SK ANTI-DANDRUFF HAIR LOTION150M لوشن ضد القشر', 
+    'ليكسورا لوشن مضاد للقشرة للشعر 150 مل', 
+    470.00, 470.00, 'COSMO-MI', 'LIXORA',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Anti-dandruff scalp lotion formulated to reduce flaking and soothe scalp.', 
+    FALSE
+),
+(
+    109524, 
+    'LIXORA SK FEMININE FOAM CLEANSE200M غسول فوم نسائي', 
+    'ليكسورا غسول رغوي للعناية النسائية 200 مل', 
+    299.00, 299.00, 'COSMO-MI', 'LIXORA',
+    'Specialized_Care', 
+    'feminine_intimate_care', 
+    'Gentle foaming feminine hygiene cleanser formulated for intimate skin care.', 
+    FALSE
+),
+(
+    109067, 
+    'LIXORA SK FOAM CLEANSER OILY SKIN200M غسول بشرة دهن', 
+    'ليكسورا غسول رغوي منظف للبشرة الدهنية 200 مل', 
+    299.00, 299.00, 'COSMO-MI', 'LIXORA',
+    'Acne_Oil_Control', 
+    'acne_cleansing_gel', 
+    'Foaming facial cleanser formulated to purify oily skin and control excess oil.', 
+    FALSE
+),
+(
+    109060, 
+    'LIXORA SK LOTION ANTI-HAIR LOSS150ML لوشن تساقط شع', 
+    'ليكسورا لوشن مضاد لتساقط الشعر 150 مل', 
+    460.00, 460.00, 'COSMO-MI', 'LIXORA',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Anti-hair loss scalp lotion formulated to strengthen hair follicles.', 
+    FALSE
+),
+(
+    109062, 
+    'LIXORA SK SERUM ANTI-HAIR LOSS50ML سيرم تساقط شعر', 
+    'ليكسورا سيروم مضاد لتساقط الشعر 50 مل', 
+    600.00, 600.00, 'COSMO-MI', 'LIXORA',
+    'Hair_Scalp_Care', 
+    'nourishing_hair_serum', 
+    'Concentrated anti-hair loss serum formulated to reinforce hair roots.', 
+    FALSE
+),
+(
+    109061, 
+    'LIXORA SK SHAMP ANTI-HAIR LOSS250ML SLSF تساقط شعر', 
+    'ليكسورا شامبو مضاد لتساقط الشعر خالي من السلفات 250 مل', 
+    350.00, 350.00, 'COSMO-MI', 'LIXORA',
+    'Hair_Scalp_Care', 
+    'anti_hair_loss_shampoo', 
+    'Sulfate-free anti-hair loss cleansing shampoo for weakening hair strands.', 
+    FALSE
+),
+(
+    109509, 
+    'LIXORA SK WHITE FOAM CLEANSER200M غسول فوم تفتيح', 
+    'ليكسورا غسول رغوي مفتح للبشرة 200 مل', 
+    299.00, 299.00, 'COSMO-MI', 'LIXORA',
+    'Pigmentation_Skin_Tone', 
+    'brightening_cleansing_gel', 
+    'Brightening foaming facial cleanser for evening skin tone and cleansing.', 
+    FALSE
+),
+(
+    109510, 
+    'LIXORA SK WHITENING CREAM ALLSKIN50M كريم تفتيح بشر', 
+    'ليكسورا كريم مفتح لجميع أنواع البشرة 50 مل', 
+    455.00, 455.00, 'COSMO-MI', 'LIXORA',
+    'Pigmentation_Skin_Tone', 
+    'pigmentation_day_cream', 
+    'Skin-brightening cream formulated for all skin types to improve tone uniformity.', 
+    FALSE
+),
+(
+    109516, 
+    'LIXORA SK ACNE TREAT GEL50M جل حب الشباب', 
+    'ليكسورا جل معالج لحب الشباب 50 مل', 
+    200.00, 200.00, 'COSMO-MI', 'LIXORA',
+    'Acne_Oil_Control', 
+    'acne_spot_treatment', 
+    'Targeted acne treatment gel formulated to reduce blemishes and calm skin.', 
+    FALSE
+),
+(
+    139727, 
+    'LIXORA SK HAIR SHAMP ANTI-DANDRUFF100NL جميع انواع', 
+    'ليكسورا شامبو مضاد للقشرة لجميع أنواع الشعر 100 مل', 
+    350.00, 350.00, 'COSMO-MI', 'LIXORA',
+    'Hair_Scalp_Care', 
+    'anti_dandruff_shampoo', 
+    'Anti-dandruff cleansing shampoo formulated for all hair types to control flakes.', 
+    FALSE
+),
+(
+    109070, 
+    'LIXORA SK EMOLLIENT GEL SKIN150ML جيل ترطيب للجلد', 
+    'ليكسورا جل مرطب وملطف للجلد 150 مل', 
+    350.00, 350.00, 'COSMO-MI', 'LIXORA',
+    'Skin_Moisturization_Barrier', 
+    'lightweight_barrier_moisturizer', 
+    'Soothing emollient gel formulated to hydrate and soften dry skin.', 
+    FALSE
+),
+(
+    109522, 
+    'LIXORA SK SUNSCREEN CREAM SPF50 75M كريم واقي للش', 
+    'ليكسورا كريم واقي شمس SPF50 بحجم 75 مل', 
+    455.00, 455.00, 'COSMO-MI', 'LIXORA',
+    'Sun_Protection', 
+    'facial_sunscreen_cream', 
+    'Broad-spectrum SPF50 sunscreen cream providing sun defense and hydration.', 
+    FALSE
+),
+(
+    109519, 
+    'LIXORA SK BODY SCRUB 250ML مقشر الجسم', 
+    'ليكسورا سكراب مقشر للجسم 250 مل', 
+    299.00, 299.00, 'COSMO-MI', 'LIXORA',
+    'Specialized_Body_Care', 
+    'body_exfoliating_scrub', 
+    'Exfoliating body scrub formulated to smooth rough skin and remove dead cells.', 
+    FALSE
+),
+(
+    109515, 
+    'LIXORA SK EYE CONTOUR SERUM30M #C# سيرم محيط العين', 
+    'ليكسورا سيروم مرطب لمحيط العين 30 مل', 
+    455.00, 455.00, 'COSMO-MI', 'LIXORA',
+    'Specialized_Care', 
+    'eye_contour_care', 
+    'Eye contour serum formulated to hydrate and refresh delicate under-eye skin.', 
+    FALSE
+),
+(
+    109071, 
+    'LIXORA SK EYE CONTOUR CREAM15M #C# كريم محيط العين', 
+    'ليكسورا كريم مرطب لمحيط العين 15 مل', 
+    350.00, 350.00, 'COSMO-MI', 'LIXORA',
+    'Specialized_Care', 
+    'eye_contour_care', 
+    'Moisturizing eye contour cream for softening fine lines around the eyes.', 
+    FALSE
+),
+(
+    109254, 
+    'LIXORA SK HAND OIL ALL SKIN 40ML زيت يد طبيعي', 
+    'ليكسورا زيت طبيعي مغذي لليدين لجميع أنواع البشرة 40 مل', 
+    300.00, 300.00, 'COSMO-MI', 'LIXORA',
+    'Specialized_Body_Care', 
+    'hand_repair_cream', 
+    'Natural nourishing hand oil formulated for all skin types to soften dry hands.', 
+    FALSE
+),
+(
+    130323, 
+    'LIXORA SK LIP BALM 15ML #C#', 
+    'ليكسورا مرطب ومغذي للشفاه 15 مل', 
+    150.00, 150.00, 'COSMO-MI', 'LIXORA',
+    'Lip_Care', 
+    'lip_repair_balm', 
+    'Nourishing lip balm formulated to hydrate and protect dry lips.', 
+    FALSE
+),
+(
+    109517, 
+    'LIXORA SK PEELOFF MASK ALOE VERA150M قناع وجه صبار', 
+    'ليكسورا قناع مقشر بالصبار للوجه 150 مل', 
+    260.00, 260.00, 'COSMO-MI', 'LIXORA',
+    'Skin_Cleansing', 
+    'soothing_cleansing_gel', 
+    'Soothing Aloe Vera peel-off facial mask for clarifying and refreshing skin.', 
+    FALSE
+),
+(
+    113620, 
+    'LIXORA SK FACE TONER OILY&ACNE PRONE 200ML', 
+    'ليكسورا تونر منظف للبشرة الدهنية والمعرضة لحب الشباب 200 مل', 
+    299.00, 299.00, 'COSMO-MI', 'LIXORA',
+    'Acne_Oil_Control', 
+    'acne_cleansing_gel', 
+    'Clarifying facial toner formulated for oily and acne-prone skin balance.', 
+    FALSE
+),
+(
+    109514, 
+    'LIXORA SK PEELOFF MASK HYALURON150M قناع وجه هيال', 
+    'ليكسورا قناع مقشر بالهيالورونيك للوجه 150 مل', 
+    260.00, 260.00, 'COSMO-MI', 'LIXORA',
+    'Skin_Moisturization_Barrier', 
+    'hydrating_sheet_mask', 
+    'Hyaluronic peel-off facial mask designed to hydrate and smooth skin texture.', 
+    FALSE
+),
+(
+    109513, 
+    'LIXORA SK AMPOULES WRINKLE FREE(5X5M) امبولات تجاع', 
+    'ليكسورا أمبولات مضادة للتجاعيد 5 × 5 مل', 
+    199.80, 999.00, 'COSMO-MI', 'LIXORA',
+    'Anti_Aging_Skin_Rejuvenation', 
+    'anti_aging_day_cream', 
+    'Anti-wrinkle ampoule treatment formulated to support skin smoothness and elasticity.', 
+    FALSE
+),
+(
+    109506, 
+    'LIXORA SK ANTI-HAIR LOSS MASK ALLTYP250M ماسك تساقط', 
+    'ليكسورا ماسك مضاد لتساقط الشعر لجميع الأنواع 250 مل', 
+    350.00, 350.00, 'COSMO-MI', 'LIXORA',
+    'Hair_Scalp_Care', 
+    'anti_hair_loss_mask', 
+    'Anti-hair loss hair mask formulated for all hair types to reinforce strands.', 
+    FALSE
+),
+(
+    109523, 
+    'LIXORA SK BODY LOTION 200M لوشن ترطيب الجسم', 
+    'ليكسورا لوشن مرطب للجسم 200 مل', 
+    350.00, 350.00, 'COSMO-MI', 'LIXORA',
+    'Specialized_Body_Care', 
+    'body_moisturizing_lotion', 
+    'Daily moisturizing body lotion formulated to hydrate and soften body skin.', 
+    FALSE
+),
+(
+    109526, 
+    'LIXORA SK BODY MILK RADIANT SKIN200M لترطيب الجسم', 
+    'ليكسورا حليب مرطب ومشرق للجسم 200 مل', 
+    300.00, 300.00, 'COSMO-MI', 'LIXORA',
+    'Specialized_Body_Care', 
+    'body_moisturizing_lotion', 
+    'Radiant body milk lotion formulated for skin hydration and luminosity.', 
+    FALSE
+),
+(
+    136001, 
+    'LIXORA SK CLAY MASK DEAD SEA 150M', 
+    'ليكسورا قناع طيني بطين البحر الميت 150 مل', 
+    260.00, 260.00, 'COSMO-MI', 'LIXORA',
+    'Skin_Cleansing', 
+    'soothing_cleansing_gel', 
+    'Dead Sea mineral clay mask formulated to draw out impurities and clarify skin.', 
+    FALSE
+),
+(
+    132021, 
+    'TWIST&GO #ع# (ORGANIC OILS) HAIR GROW 100ML', 
+    'تويست آند جو زيت عضوي محفز لنمو الشعر 100 مل', 
+    650.00, 650.00, 'COSMO-MI', 'LEAP',
+    'Hair_Scalp_Care', 
+    'nourishing_hair_serum', 
+    'Organic oil blend formulated to nourish the scalp and support hair growth.', 
+    FALSE
+),
+(
+    147145, 
+    'TWIST&GO #ع# ANT-DANDRUFF SHAMPOO200ML', 
+    'تويست آند جو شامبو مضاد للقشرة للشعر 200 مل', 
+    550.00, 550.00, 'COSMO-MI', 'LEAP',
+    'Hair_Scalp_Care', 
+    'anti_dandruff_shampoo', 
+    'Anti-dandruff cleansing shampoo formulated to control scalp flakes and soothe irritation.', 
+    FALSE
+),
+(
+    115675, 
+    'TWIST&GO #ع# CONDENSED LOTION ANTI HAIR LOSS 100ML', 
+    'تويست آند جو لوشن مركز مضاد لتساقط الشعر 100 مل', 
+    750.00, 750.00, 'COSMO-MI', 'LEAP',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Condensed anti-hair loss scalp lotion formulated to fortify hair roots.', 
+    FALSE
+),
+(
+    92683, 
+    'TWIST&GO #ع# HAIR MASK INTENSE SMOOTH250GM حمام كري', 
+    'تويست آند جو حمام كريم منعم مكثف للشعر 250 جرام', 
+    450.00, 450.00, 'COSMO-MI', 'LEAP',
+    'Hair_Scalp_Care', 
+    'nourishing_hair_mask', 
+    'Intense smoothing hair mask treatment for frizz control and strand softness.', 
+    FALSE
+),
+(
+    112599, 
+    'TWIST&GO #ع# HAIR SERUM DRY TOUCH 60ML', 
+    'تويست آند جو سيروم للشعر بلمسة جافة 60 مل', 
+    475.00, 475.00, 'COSMO-MI', 'LEAP',
+    'Hair_Scalp_Care', 
+    'nourishing_hair_serum', 
+    'Dry-touch hair serum formulated for smoothing strands without heavy residue.', 
+    FALSE
+),
+(
+    92685, 
+    'TWIST&GO #ع# HAIR SHAMP VOLUMIZING250GM شامبو مجد', 
+    'تويست آند جو شامبو مكثف ومجدد للشعر 250 جرام', 
+    400.00, 400.00, 'COSMO-MI', 'LEAP',
+    'Hair_Scalp_Care', 
+    'nourishing_hair_shampoo', 
+    'Volumizing hair shampoo formulated to add body and cleanse fine hair.', 
+    FALSE
+),
+(
+    130357, 
+    'TWIST&GO #ع# ITENSIVE LASH POWER SERUM 10ML', 
+    'تويست آند جو سيروم مكثف ومقوي للرموش 10 مل', 
+    525.00, 525.00, 'COSMO-MI', 'LEAP',
+    'Specialized_Care', 
+    'nail_strengthening_cream', 
+    'Intensive lash-strengthening serum formulated to condition and reinforce eyelashes.', 
+    FALSE
+),
+(
+    144071, 
+    'TWIST&GO #ع# ITENSIVE SCALP ACTIVATOR 30 ML', 
+    'تويست آند جو منشط مكثف لفروة الرأس 30 مل', 
+    800.00, 800.00, 'COSMO-MI', 'LEAP',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Intensive scalp activator formulated to stimulate scalp circulation and follicle vitality.', 
+    FALSE
+),
+(
+    111979, 
+    'TWIST&GO #ع# LEAVE IN CREAM DRY DAMAGED 250GM', 
+    'تويست آند جو كريم يترك على الشعر الجاف والتالف 250 جرام', 
+    450.00, 450.00, 'COSMO-MI', 'LEAP',
+    'Hair_Scalp_Care', 
+    'hair_conditioner_balm', 
+    'Leave-in conditioning cream formulated to hydrate and soften dry, damaged hair.', 
+    FALSE
+),
+(
+    116384, 
+    'TWIST&GO #ع# LOTION HAIR LENGTH SPRAY 125ML', 
+    'تويست آند جو بخاخ لوشن لإطالة الشعر 125 مل', 
+    800.00, 800.00, 'COSMO-MI', 'LEAP',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Hair length leave-in spray lotion designed to support healthy hair growth.', 
+    FALSE
+),
+(
+    92682, 
+    'TWIST&GO #ع# SPRAY LOTION 250ML لوشن تساقط شعر', 
+    'تويست آند جو بخاخ لوشن مضاد لتساقط الشعر 250 مل', 
+    900.00, 900.00, 'COSMO-MI', 'LEAP',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Anti-hair loss spray lotion formulated to strengthen hair roots and reduce shedding.', 
+    FALSE
+),
+INSERT INTO cosmeceutical_product_classification_full (
+    code, name_en, name_ar, price_1, price_2, category, supplier,
+    domain, subcategory, reason, review_required
+) VALUES
+(
+    122737, 
+    'HYALO (4) CONTROL CREAM 100 GM 11220 ت.ج2 ع.ا مثيل', 
+    'هيالو 4 كنترول كريم موضعي للبشرة 100 جرام', 
+    859.00, 859.00, 'TOPICAL', 'FIDIA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical pharmaceutical hyaluronic product requiring clinical/medical indication verification.', 
+    TRUE
+),
+(
+    134264, 
+    'HYALO (4) CONTROL CREAM 100 GM 11220 ت.ج3 ع.ا مثيل', 
+    'هيالو 4 كنترول كريم موضعي للبشرة 100 جرام', 
+    977.00, 977.00, 'TOPICAL', 'FIDIA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical pharmaceutical hyaluronic product requiring clinical/medical indication verification.', 
+    TRUE
+),
+(
+    143652, 
+    'HYALO (4) CONTROL CREAM 100 GM~ 1122 ت.ج4 ع.ا مثيل', 
+    'هيالو 4 كنترول كريم موضعي للبشرة 100 جرام', 
+    999.00, 999.00, 'TOPICAL', 'FIDIA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical pharmaceutical hyaluronic product requiring clinical/medical indication verification.', 
+    TRUE
+),
+(
+    142441, 
+    'HYALO (4) CONTROL CREAM 25 GM ~112204 ت.ج4 ع.ا مثيل', 
+    'هيالو 4 كنترول كريم موضعي للبشرة 25 جرام', 
+    330.00, 330.00, 'TOPICAL', 'FIDIA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical pharmaceutical hyaluronic product requiring clinical/medical indication verification.', 
+    TRUE
+),
+(
+    134071, 
+    'HYALO (4) CONTROL CREAM 25 GM~ 112204 ت.ج3 ع.ا مثيل', 
+    'هيالو 4 كنترول كريم موضعي للبشرة 25 جرام', 
+    319.00, 319.00, 'TOPICAL', 'FIDIA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical pharmaceutical hyaluronic product requiring clinical/medical indication verification.', 
+    TRUE
+),
+(
+    135009, 
+    'HYALO (4) SKIN CREAM 25 GM~ 142731 ت.ج4 ع.ا#B#', 
+    'هيالو 4 كريم مرطب ومرمم للبشرة 25 جرام', 
+    377.00, 377.00, 'TOPICAL', 'FIDIA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical pharmaceutical skin cream requiring clinical/medical indication verification.', 
+    TRUE
+),
+(
+    142731, 
+    'HYALO (4) SKIN CREAM 25 GM~ ت.ج5 ع.ا#B#', 
+    'هيالو 4 كريم مرطب ومرمم للبشرة 25 جرام', 
+    400.00, 400.00, 'TOPICAL', 'FIDIA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical pharmaceutical skin cream requiring clinical/medical indication verification.', 
+    TRUE
+),
+(
+    123876, 
+    'HYALO (4) SKIN GEL 30 GM ت.ج2', 
+    'هيالو 4 جل مرطب ومرمم للبشرة 30 جرام', 
+    334.00, 334.00, 'TOPICAL', 'FIDIA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical pharmaceutical skin gel requiring clinical/medical indication verification.', 
+    TRUE
+),
+(
+    133506, 
+    'HYALO (4) SKIN GEL 30 GM ت.ج3', 
+    'هيالو 4 جل مرطب ومرمم للبشرة 30 جرام', 
+    377.00, 377.00, 'TOPICAL', 'FIDIA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical pharmaceutical skin gel requiring clinical/medical indication verification.', 
+    TRUE
+),
+(
+    142133, 
+    'HYALO (4) SKIN GEL 30 GM ت.ج4', 
+    'هيالو 4 جل مرطب ومرمم للبشرة 30 جرام', 
+    400.00, 400.00, 'TOPICAL', 'FIDIA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical pharmaceutical skin gel requiring clinical/medical indication verification.', 
+    TRUE
+),
+(
+    142066, 
+    'HYALO (4) START OINT 30 GM~ ت.ج5', 
+    'هيالو 4 ستارت مرهم موضعي للبشرة 30 جرام', 
+    499.00, 499.00, 'TOPICAL', 'FIDIA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical pharmaceutical ointment requiring clinical/medical indication verification.', 
+    TRUE
+),
+(
+    133959, 
+    'HYALO (4) START OINT 30 GM ت.ج4', 
+    'هيالو 4 ستارت مرهم موضعي للبشرة 30 جرام', 
+    449.00, 449.00, 'TOPICAL', 'FIDIA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical pharmaceutical ointment requiring clinical/medical indication verification.', 
+    TRUE
+),
+(
+    25179, 
+    'HYALO KONEX SKIN SERUM 40ML', 
+    'هيالو كونيكس سيروم مرطب للبشرة 40 مل', 
+    450.00, 450.00, 'COSMO-MI', 'شركة اطلس',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Hyaluronic skin hydrating serum formulated to replenish moisture and support barrier hydration.', 
+    FALSE
+),
+(
+    137174, 
+    'HYALO 134844 معي كود صحيح', 
+    'هيالو كريم موضعي للبشرة', 
+    895.00, 895.00, 'TOPICAL', 'ابوت مصر ليميتد',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Topical pharmaceutical product with truncated description requiring manual verification.', 
+    TRUE
+),
+(
+    146014, 
+    'HYALONE INTRA ARTICULAR INJECTION جرعة#F# ت.ج4 ا.ت', 
+    'هيالون حقن داخل المفصل جرعة واحدة', 
+    3500.00, 3500.00, 'REFRIGATO', 'FIDIA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Intra-articular injectable medical device/drug outside cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    132587, 
+    'HYALOPTIC 2MG/ML EYE SOLUTION 10ML125 127644 مثيل', 
+    'هيالوبيتك محلول قطرة مرطبة للعين 2 مجم/مل 10 مل', 
+    48.00, 48.00, 'DROPS&SF', 'فاركو 1',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Ophthalmic eye solution outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    140779, 
+    'ROOT #ع# TO END DRY HAIR SHAMP200ML(OILY&GREASY)', 
+    'روت تو إند شامبو للشعر الجاف وفروة الرأس الدهنية 200 مل', 
+    550.00, 550.00, 'COSMO-MI', 'LEAP',
+    'Hair_Scalp_Care', 
+    'nourishing_hair_shampoo', 
+    'Cleansing shampoo formulated for dry hair lengths with oily/greasy scalp balance.', 
+    FALSE
+),
+(
+    132860, 
+    'ROOT #ع# TO END HAIR MIST (R - 1) SOLUTION 150 ML', 
+    'روت تو إند محلول ميست معالج للشعر 150 مل', 
+    500.00, 500.00, 'COSMO-MI', 'LEAP',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Leave-in hair mist treatment solution for hair conditioning and scalp care.', 
+    FALSE
+),
+(
+    118099, 
+    'ROOT #ع# TO END HAIR SERUM ANTI FRIZZ REPAIR 120ML', 
+    'روت تو إند سيروم مرمم ومضاد للهيشان للشعر 120 مل', 
+    420.00, 420.00, 'COSMO-MI', 'LEAP',
+    'Hair_Scalp_Care', 
+    'nourishing_hair_serum', 
+    'Anti-frizz repairing hair serum formulated to smooth and condition strands.', 
+    FALSE
+),
+(
+    118100, 
+    'ROOT #ع# TO END LEAVE-IN CONDITIONER400ML DEEP NUT', 
+    'روت تو إند بلسم يترك على الشعر مغذي عميق 400 مل', 
+    500.00, 500.00, 'COSMO-MI', 'LEAP',
+    'Hair_Scalp_Care', 
+    'hair_conditioner_balm', 
+    'Deeply nourishing leave-in hair conditioner for moisture replenishment and detangling.', 
+    FALSE
+),
+(
+    118104, 
+    'ROOT #ع# TO END LOTION HAIR REPAIR ANTI LOSS 250ML', 
+    'روت تو إند لوشن مرمم ومضاد لتساقط الشعر 250 مل', 
+    600.00, 600.00, 'COSMO-MI', 'LEAP',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Repairing anti-hair loss scalp lotion formulated to strengthen hair strands and roots.', 
+    FALSE
+),
+(
+    118098, 
+    'ROOT #ع# TO END SHAM V. DRY DAMAG500ML', 
+    'روت تو إند شامبو للشعر شديد الجفاف والتالف 500 مل', 
+    400.00, 400.00, 'COSMO-MI', 'LEAP',
+    'Hair_Scalp_Care', 
+    'repairing_hair_shampoo', 
+    'Repairing shampoo formulated for very dry and damaged hair restoration.', 
+    FALSE
+),
+(
+    135114, 
+    'BIOTHERM SUN CREM SPF50+TINT LIGHT 50ML', 
+    'بايوثيرم كريم واقي شمس ملون لايت SPF50+ بحجم 50 مل', 
+    370.00, 370.00, 'COSMO-MI', 'DERMA NOVA',
+    'Sun_Protection', 
+    'tinted_facial_sunscreen', 
+    'Tinted light shade sunscreen cream with high SPF50+ broad-spectrum UV protection.', 
+    FALSE
+),
+(
+    144193, 
+    'BIOTHERM SUN GEL CREM 50ML SPF50+ قطعتين عرض سعر', 
+    'بايوثيرم جل كريم واقي شمس SPF50+ عرض قطعتين 50 مل', 
+    300.00, 300.00, 'COSMO-MI', 'DERMA NOVA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Promotional 2-piece bundle of SPF50+ sun gel cream.', 
+    TRUE
+),
+(
+    125675, 
+    'BIOTHERM SUN GEL CREM(1+1)50ML SPF50+', 
+    'بايوثيرم جل كريم واقي شمس SPF50+ عرض قطعتين 50 مل', 
+    380.00, 380.00, 'COSMO-MI', 'DERMA NOVA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Promotional double bundle (1+1) of SPF50+ sun gel cream.', 
+    TRUE
+),
+(
+    144194, 
+    'BIOTHERM SUN TINT CREAM50ML قطعتين عرض سعر', 
+    'بايوثيرم كريم واقي شمس ملون عرض قطعتين 50 مل', 
+    300.00, 300.00, 'COSMO-MI', 'DERMA NOVA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Promotional 2-piece bundle of tinted sunscreen cream.', 
+    TRUE
+),
+(
+    122227, 
+    'BIOTHERM WHITENING CLEANSING FOAM 200ML(1+70%)', 
+    'بايوثيرم رغوة غسول مفتحة للبشرة عرض 200 مل', 
+    344.50, 344.50, 'COSMO-MI', 'DERMA NOVA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Promotional bonus offer (1+70%) on brightening cleansing foam.', 
+    TRUE
+),
+(
+    141081, 
+    'BIOTHERM#ع# EYE CONTOUR SERUM15ML', 
+    'بايوثيرم سيروم مرطب لمحيط العين 15 مل', 
+    250.00, 250.00, 'COSMO-MI', 'DERMA NOVA',
+    'Specialized_Care', 
+    'eye_contour_care', 
+    'Hydrating eye contour serum formulated for delicate under-eye skin care.', 
+    FALSE
+),
+(
+    119799, 
+    'BIOTHERM#ع# FOUNDATION 01 LIGHT BEIEGE 30ML', 
+    'بايوثيرم فاونديشن درجة 01 لايت بيج 30 مل', 
+    420.00, 420.00, 'COSMO-MI', 'DERMA NOVA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Cosmetic foundation makeup product outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    119513, 
+    'BIOTHERM#ع# ROLL ON MUSK DEOD 50ML', 
+    'بايوثيرم مزيل عرق رول أون بالمسك 50 مل', 
+    190.00, 190.00, 'COSMO-MI', 'DERMA NOVA',
+    'Specialized_Body_Care', 
+    'antiperspirant_deodorant', 
+    'Musk-scented roll-on deodorant formulated for daily underarm freshness.', 
+    FALSE
+),
+(
+    124929, 
+    'BIOTHERM#ع# SERUM VIT.C ANTIAGING 30ML', 
+    'بايوثيرم سيروم فيتامين سي مضاد للشيخوخة 30 مل', 
+    399.00, 399.00, 'COSMO-MI', 'DERMA NOVA',
+    'Anti_Aging_Skin_Rejuvenation', 
+    'antioxidant_radiance_serum', 
+    'Vitamin C antioxidant anti-aging serum for skin brightening and rejuvenation.', 
+    FALSE
+),
+(
+    144192, 
+    'BIOTHERM#ع# SUN LOTION SPF50+ 150ML اسبراي', 
+    'بايوثيرم بخاخ لوشن واقي شمس SPF50+ بحجم 150 مل', 
+    325.00, 325.00, 'COSMO-MI', 'DERMA NOVA',
+    'Sun_Protection', 
+    'sunscreen_spray_mist', 
+    'Spray lotion sunscreen with SPF50+ broad-spectrum sun defense.', 
+    FALSE
+),
+(
+    129417, 
+    'BIOTHERM#ع# WHITE CREAM SENSTIVE AREA100GM', 
+    'بايوثيرم كريم مفتح للمناطق الحساسة 100 جرام', 
+    368.00, 368.00, 'COSMO-MI', 'DERMA NOVA',
+    'Pigmentation_Skin_Tone', 
+    'pigmentation_day_cream', 
+    'Brightening cream formulated to even skin tone in sensitive areas.', 
+    FALSE
+),
+(
+    111073, 
+    'BIOTHERM#ع# WHITENING CREAM SPF50+ 60ML', 
+    'بايوثيرم كريم مفتح وواقي شمس SPF50+ بحجم 60 مل', 
+    316.00, 316.00, 'COSMO-MI', 'DERMA NOVA',
+    'Pigmentation_Skin_Tone', 
+    'pigmentation_day_cream', 
+    'Skin-brightening cream combined with SPF50+ sun protection.', 
+    FALSE
+),
+(
+    137325, 
+    'BIOTHERM (FOAM200M+GEL50ML)ACNE DUO عرض قطعتين', 
+    'بايوثيرم مجموعة حب الشباب (غسول 200 مل + جل 50 مل)', 
+    390.00, 390.00, 'COSMO-MI', 'DERMA NOVA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Promotional duo bundle containing acne foaming cleanser and treatment gel.', 
+    TRUE
+),
+(
+    125672, 
+    'BIOTHERM #ع#(TONER) ACNE PRONE SKIN200ML', 
+    'بايوثيرم تونر للبشرة المعرضة لحب الشباب 200 مل', 
+    253.00, 253.00, 'COSMO-MI', 'DERMA NOVA',
+    'Acne_Oil_Control', 
+    'acne_cleansing_gel', 
+    'Purifying facial toner formulated for acne-prone skin balance.', 
+    FALSE
+),
+(
+    129416, 
+    'BIOTHERM #ع#ACNE PRONE SKIN GEL 50ML', 
+    'بايوثيرم جل معالج للبشرة المعرضة لحب الشباب 50 مل', 
+    265.00, 265.00, 'COSMO-MI', 'DERMA NOVA',
+    'Acne_Oil_Control', 
+    'acne_spot_treatment', 
+    'Targeted blemish gel formulated to manage imperfections on acne-prone skin.', 
+    FALSE
+),
+(
+    128287, 
+    'BIOTHERM #ع#FACIAL CHARCOAL MASK 200ML', 
+    'بايوثيرم قناع الفحم المنقي للوجه 200 مل', 
+    270.00, 270.00, 'COSMO-MI', 'DERMA NOVA',
+    'Skin_Cleansing', 
+    'soothing_cleansing_gel', 
+    'Purifying charcoal facial mask designed to absorb impurities and clarify skin.', 
+    FALSE
+),
+(
+    125671, 
+    'BIOTHERM #ع#FACIAL FOAM CLEAN ACNE 200ML', 
+    'بايوثيرم غسول رغوي للبشرة المعرضة لحب الشباب 200 مل', 
+    295.00, 295.00, 'COSMO-MI', 'DERMA NOVA',
+    'Acne_Oil_Control', 
+    'acne_cleansing_gel', 
+    'Foaming facial cleanser formulated to purify oily and acne-prone skin.', 
+    FALSE
+),
+(
+    119512, 
+    'BIOTHERM #ع#ROLL ON CHERRY DEOD 50ML', 
+    'بايوثيرم مزيل عرق رول أون بالكرز 50 مل', 
+    190.00, 190.00, 'COSMO-MI', 'DERMA NOVA',
+    'Specialized_Body_Care', 
+    'antiperspirant_deodorant', 
+    'Cherry-scented roll-on deodorant formulated for daily underarm freshness.', 
+    FALSE
+),
+(
+    111441, 
+    'BIOTHERM #ع#WHITE CLEANSING FOAM 200ML', 
+    'بايوثيرم رغوة غسول مفتحة للبشرة 200 مل', 
+    299.00, 299.00, 'COSMO-MI', 'DERMA NOVA',
+    'Pigmentation_Skin_Tone', 
+    'brightening_cleansing_gel', 
+    'Brightening foaming facial cleanser for evening skin tone and cleansing.', 
+    FALSE
+),
+(
+    110576, 
+    'BIOTHERM #ع#WHITENING EYE CONTOUR CREAM 30ML', 
+    'بايوثيرم كريم مفتح لمحيط العين 30 مل', 
+    350.00, 350.00, 'COSMO-MI', 'DERMA NOVA',
+    'Specialized_Care', 
+    'eye_contour_care', 
+    'Brightening eye contour cream formulated to reduce dark circles around the eyes.', 
+    FALSE
+),
+(
+    133664, 
+    'BIOTHERM ACNE BAG3X1(FOAM200M+TONER200M+GEL50M', 
+    'بايوثيرم مجموعة حب الشباب (غسول 200 مل + تونر 200 مل + جل 50 مل)', 
+    570.00, 570.00, 'COSMO-MI', 'DERMA NOVA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Promotional 3-piece acne routine bag containing foam cleanser, toner, and acne gel.', 
+    TRUE
+),
+(
+    144694, 
+    'BIOTHERM ROLL CHERRY(2)PCS 50M قطعتين عرض سعر', 
+    'بايوثيرم مزيل عرق رول أون بالكرز عرض قطعتين 50 مل', 
+    285.00, 285.00, 'COSMO-MI', 'DERMA NOVA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Promotional 2-piece bundle of cherry roll-on deodorants.', 
+    TRUE
+),
+(
+    145668, 
+    'BIOTHERM ROLL COCONUT(2)PCS50M قطعتين عرض سعر', 
+    'بايوثيرم مزيل عرق رول أون بجوز الهند عرض قطعتين 50 مل', 
+    285.00, 285.00, 'COSMO-MI', 'DERMA NOVA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Promotional 2-piece bundle of coconut roll-on deodorants.', 
+    TRUE
+),
+(
+    122481, 
+    'BIOTHERM ROLL ON CHERRY 50ML(1+50%)', 
+    'بايوثيرم مزيل عرق رول أون بالكرز عرض 50 مل', 
+    255.00, 255.00, 'COSMO-MI', 'DERMA NOVA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Promotional bonus offer (1+50%) on cherry roll-on deodorant.', 
+    TRUE
+),
+INSERT INTO cosmeceutical_product_classification_full (
+    code, name_en, name_ar, price_1, price_2, category, supplier,
+    domain, subcategory, reason, review_required
+) VALUES
+(
+    116701, 
+    'VENTAMOR SOAP 60 GM بالفحم ح.ا', 
+    'فينتامور صابونة بالفحم للبشرة 60 جرام', 
+    80.00, 80.00, 'External Us', 'برايم انتر ناشونال',
+    'Skin_Cleansing', 
+    'soothing_cleansing_gel', 
+    'Charcoal cleansing bar soap formulated to purify and refresh facial and body skin.', 
+    FALSE
+),
+(
+    135290, 
+    'VENTAMOR ANTI AGING WHITENING CONTOUR CREAM 30 G', 
+    'فينتامور كريم مفتح ومضاد للشيخوخة لمحيط العين 30 جرام', 
+    350.00, 350.00, 'TOPICAL', 'برايم انتر ناشونال',
+    'Specialized_Care', 
+    'eye_contour_care', 
+    'Anti-aging and brightening eye contour cream targeting fine lines and dark circles.', 
+    FALSE
+),
+(
+    144345, 
+    'VENTAMOR ANTI AGING WHITENING SERUM 30 ML ح.ا ت.ج2', 
+    'فينتامور سيروم مفتح ومضاد للشيخوخة للبشرة 30 مل', 
+    425.00, 425.00, 'TOPICAL', 'برايم انتر ناشونال',
+    'Anti_Aging_Skin_Rejuvenation', 
+    'antioxidant_radiance_serum', 
+    'Anti-aging and skin-brightening serum formulated for tone evening and skin renewal.', 
+    FALSE
+),
+(
+    130114, 
+    'VENTAMOR CREAM 60 GM ت.ق', 
+    'فينتامور كريم مرطب ومفتح للبشرة 60 جرام', 
+    195.00, 195.00, 'TOPICAL', 'برايم انتر ناشونال',
+    'Pigmentation_Skin_Tone', 
+    'pigmentation_day_cream', 
+    'Moisturizing and skin-brightening cream formulated to hydrate and even skin tone.', 
+    FALSE
+),
+(
+    128241, 
+    'VENTAMOR SOAP 70 GM بالفحم ح.ا', 
+    'فينتامور صابونة بالفحم للبشرة 70 جرام', 
+    85.00, 85.00, 'External Us', 'برايم انتر ناشونال',
+    'Skin_Cleansing', 
+    'soothing_cleansing_gel', 
+    'Charcoal cleansing soap bar designed to absorb excess oil and clarify skin.', 
+    FALSE
+),
+(
+    124915, 
+    'VENTAMOR SOAP WHITENING 70 GM بيضاء ح.ا', 
+    'فينتامور صابونة مفتحة بيضاء للبشرة 70 جرام', 
+    80.00, 80.00, 'External Us', 'برايم انتر ناشونال',
+    'Pigmentation_Skin_Tone', 
+    'brightening_cleansing_gel', 
+    'Skin-brightening cleansing soap bar formulated for daily tone care.', 
+    FALSE
+),
+(
+    136070, 
+    'VENTAMOR SUNSCREEN SPRAY 200ML', 
+    'فينتامور بخاخ واقي شمس للبشرة 200 مل', 
+    495.00, 495.00, 'External Us', 'برايم انتر ناشونال',
+    'Sun_Protection', 
+    'sunscreen_spray_mist', 
+    'Sunscreen spray mist formulated to protect skin from UV exposure.', 
+    FALSE
+),
+(
+    141555, 
+    'VENTAMOR WHITENING CREAM SENSENTIVE 60 GM #B#', 
+    'فينتامور كريم مفتح للبشرة الحساسة 60 جرام', 
+    275.00, 275.00, 'TOPICAL', 'برايم انتر ناشونال',
+    'Pigmentation_Skin_Tone', 
+    'pigmentation_day_cream', 
+    'Gentle skin-brightening cream formulated for sensitive skin tone evening.', 
+    FALSE
+),
+(
+    133154, 
+    'VENTAMOR SUNSCREEN SPF 50+ GEL 75 GM #C.C# ت.ق', 
+    'فينتامور جل واقي شمس SPF50+ بحجم 75 جرام', 
+    360.00, 360.00, 'External Us', 'برايم انتر ناشونال',
+    'Sun_Protection', 
+    'mattifying_facial_sunscreen', 
+    'High protection SPF50+ sunscreen gel for broad-spectrum sun defense.', 
+    FALSE
+),
+(
+    140473, 
+    'VENTAMOR CREAM 60 GM ت.ج', 
+    'فينتامور كريم مرطب ومفتح للبشرة 60 جرام', 
+    230.00, 230.00, 'TOPICAL', 'برايم انتر ناشونال',
+    'Pigmentation_Skin_Tone', 
+    'pigmentation_day_cream', 
+    'Moisturizing and skin-brightening cream formulated for hydration and tone care.', 
+    FALSE
+),
+(
+    126250, 
+    'VENTAMOR FACIAL WASH 200 ML 1 ت.ج', 
+    'فينتامور غسول منظف للوجه 200 مل', 
+    190.00, 190.00, 'External Us', 'برايم انتر ناشونال',
+    'Skin_Cleansing', 
+    'soothing_cleansing_gel', 
+    'Daily facial cleansing wash formulated to remove dirt and refresh skin.', 
+    FALSE
+),
+(
+    135643, 
+    'VENTAMOR GEL FOR ACNE PRONE SKIN 40 GM', 
+    'فينتامور جل للبشرة المعرضة لحب الشباب 40 جرام', 
+    210.00, 210.00, 'TOPICAL', 'برايم انتر ناشونال',
+    'Acne_Oil_Control', 
+    'acne_spot_treatment', 
+    'Targeted treatment gel formulated to reduce blemishes on acne-prone skin.', 
+    FALSE
+),
+(
+    144341, 
+    'VENTAMOR SUNSCREEN SPF 50+ GEL 75 GM عرض 1+1 ت.ج', 
+    'فينتامور جل واقي شمس SPF50+ عرض 1+1 بحجم 75 جرام', 
+    395.00, 395.00, 'External Us', 'برايم انتر ناشونال',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Promotional double bundle (1+1) of SPF50+ sunscreen gel.', 
+    TRUE
+),
+(
+    135291, 
+    'VENTAMOR WHITENING NIGHT CREAM GEL 60 GM', 
+    'فينتامور جل كريم ليلي مفتح للبشرة 60 جرام', 
+    275.00, 275.00, 'TOPICAL', 'برايم انتر ناشونال',
+    'Pigmentation_Skin_Tone', 
+    'anti_pigmentation_serum', 
+    'Overnight skin-brightening cream-gel formulated to promote even skin tone.', 
+    FALSE
+),
+(
+    140472, 
+    'VENTAMOR FACIAL WASH 200 ML 2 ت.ج', 
+    'فينتامور غسول منظف للوجه 200 مل', 
+    220.00, 220.00, 'External Us', 'برايم انتر ناشونال',
+    'Skin_Cleansing', 
+    'soothing_cleansing_gel', 
+    'Daily facial cleansing wash formulated for gentle skin purification.', 
+    FALSE
+),
+(
+    128628, 
+    'VENTAMOR DOUBLE CLEANSER 120 ML', 
+    'فينتامور غسول مزدوج منظف للبشرة 120 مل', 
+    180.00, 180.00, 'External Us', 'برايم انتر ناشونال',
+    'Skin_Cleansing', 
+    'soothing_cleansing_gel', 
+    'Double-action facial cleanser formulated to thoroughly cleanse skin.', 
+    FALSE
+),
+(
+    143157, 
+    'VENTAMOR SUNSCREEN SPF 50+ GEL 75 GM #C. # ت.ج ح.ا', 
+    'فينتامور جل واقي شمس SPF50+ بحجم 75 جرام', 
+    395.00, 395.00, 'External Us', 'برايم انتر ',
+    'Sun_Protection', 
+    'mattifying_facial_sunscreen', 
+    'High protection SPF50+ sunscreen gel for broad-spectrum sun defense.', 
+    FALSE
+),
+(
+    136725, 
+    'NUTRIVILLE A- AMYLASE 2000 U CEIP 120ML SYRUP', 
+    'نيوتري فيل ألفا أميليز شراب هاضم 2000 وحدة 120 مل', 
+    80.00, 80.00, 'SYRUP&SI', 'PARKVILLE PHARM',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral digestive enzyme syrup outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    139175, 
+    'NUTRIVILLE ASHWAGANDHA 600 MG 30 TAB', 
+    'نيوتري فيل أشواجاندا أقراص مكمل غذائي 600 مجم 30 قرص', 
+    300.00, 300.00, 'ORAL', 'PARKVILLE PHARM',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral ashwagandha dietary supplement tablets outside cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    145931, 
+    'NUTRIVILLE B12 1000 MCG 30 ODF STRIPS', 
+    'نيوتري فيل فيتامين ب12 شرائح فموية سريعة الذوبان 1000 ميكروجرام 30 شريحة', 
+    140.00, 140.00, 'ORAL', 'PARKVILLE PHARM',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral Vitamin B12 soluble film supplement outside cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    141008, 
+    'NUTRIVILLE CALCIUM 500 MG 30 TAB', 
+    'نيوتري فيل كالسيوم أقراص مكمل غذائي 500 مجم 30 قرص', 
+    56.67, 170.00, 'ORAL', 'PARKVILLE PHARM',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral calcium mineral supplement tablets outside cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    145254, 
+    'NUTRIVILLE CO Q10 30 TAB برطمان', 
+    'نيوتري فيل كو إنزيم كيو10 أقراص مكمل غذائي 30 قرص', 
+    450.00, 450.00, 'ORAL', 'PARKVILLE PHARM',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral CoQ10 dietary supplement tablets outside cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    145255, 
+    'NUTRIVILLE MAGNESIUM GLYCINATE 150 MG 30 TAB برطم', 
+    'نيوتري فيل جليسينات الماغنسيوم أقراص مكمل غذائي 150 مجم 30 قرص', 
+    230.00, 230.00, 'ORAL', 'PARKVILLE PHARM',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral magnesium glycinate dietary supplement tablets outside cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    145930, 
+    'NUTRIVILLE MEN MULTIVITAMIN 30 TAB', 
+    'نيوتري فيل فيتامينات متعددة للرجال أقراص مكمل غذائي 30 قرص', 
+    270.00, 270.00, 'ORAL', 'PARKVILLE PHARM',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral men multivitamin dietary supplement tablets outside cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    144832, 
+    'NUTRIVILLE NAD+ 300 MG 30CAP', 
+    'نيوتري فيل إن إيه دي بلس كبسولات مكمل غذائي 300 مجم 30 كبسولة', 
+    300.00, 300.00, 'ORAL', 'PARKVILLE PHARM',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral NAD+ dietary supplement capsules outside cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    135987, 
+    'NUTRIVILLE OMEGA 3 2500MG 30 CAP', 
+    'نيوتري فيل أوميجا 3 كبسولات مكمل غذائي 2500 مجم 30 كبسولة', 
+    300.00, 300.00, 'ORAL', 'PARKVILLE PHARM',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral Omega-3 dietary supplement capsules outside cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    145253, 
+    'NUTRIVILLE SELENIUM 30 TAB برطمان', 
+    'نيوتري فيل سيلينيوم أقراص مكمل غذائي 30 قرص', 
+    190.00, 190.00, 'ORAL', 'PARKVILLE PHARM',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral selenium mineral supplement tablets outside cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    144191, 
+    'NUTRIVILLE SLIMMING 30 CAP ت.ج', 
+    'نيوتري فيل كبسولات مكمل غذائي للتنحيف 30 كبسولة', 
+    310.00, 310.00, 'ORAL', 'PARKVILLE PHARM',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral slimming dietary supplement capsules outside cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    135988, 
+    'NUTRIVILLE SLIMMING 30 CAP ت.ق', 
+    'نيوتري فيل كبسولات مكمل غذائي للتنحيف 30 كبسولة', 
+    270.00, 270.00, 'ORAL', 'PARKVILLE PHARM',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral slimming dietary supplement capsules outside cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    142813, 
+    'NUTRIVILLE VITAMIN B - 30 FILM برطمان', 
+    'نيوتري فيل فيتامين ب أقراص مغلفة مكمل غذائي 30 قرص', 
+    270.00, 270.00, 'ORAL', 'PARKVILLE PHARM',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral Vitamin B complex film-coated tablets outside cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    146460, 
+    'NUTRIVILLE VITAMIN C 1000 MG 30 TAB برطمان', 
+    'نيوتري فيل فيتامين سي أقراص مكمل غذائي 1000 مجم 30 قرص', 
+    150.00, 150.00, 'ORAL', 'PARKVILLE PHARM',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral Vitamin C dietary supplement tablets outside cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    145252, 
+    'NUTRIVILLE VITAMIN C PLUS 900 MG 30 CAP برطمان', 
+    'نيوتري فيل فيتامين سي بلس كبسولات مكمل غذائي 900 مجم 30 كبسولة', 
+    160.00, 160.00, 'ORAL', 'PARKVILLE PHARM',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral Vitamin C supplement capsules outside cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    137038, 
+    'NUTRIVILLE WOMEN MULTI VITAMIN 30 TAB ت.ق', 
+    'نيوتري فيل فيتامينات متعددة للنساء أقراص مكمل غذائي 30 قرص', 
+    230.00, 230.00, 'ORAL', 'PARKVILLE PHARM',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral women multivitamin dietary supplement tablets outside cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    142787, 
+    'NUTRIVILLE WOMEN MULTIVITAMIN 30 TAB ت.ج', 
+    'نيوتري فيل فيتامينات متعددة للنساء أقراص مكمل غذائي 30 قرص', 
+    270.00, 270.00, 'ORAL', 'PARKVILLE PHARM',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral women multivitamin dietary supplement tablets outside cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    102034, 
+    'URIAGE #ع# DEOD ROLL PUISSANCE POWER(3)50ML', 
+    'يورياج مزيل عرق رول أون باور 3 حماية قوية 50 مل', 
+    799.00, 799.00, 'COSMO-MI', 'اي تو فارما',
+    'Specialized_Body_Care', 
+    'antiperspirant_deodorant', 
+    'High-efficacy roll-on deodorant formulated for strong odor and sweat control.', 
+    FALSE
+),
+(
+    95485, 
+    'URIAGE #ع# DEODORANT DOUCEUR 24 H ROLL ON 50ML', 
+    'يورياج دوسير مزيل عرق رول أون حماية 24 ساعة 50 مل', 
+    799.00, 799.00, 'COSMO-MI', 'اي تو فارما',
+    'Specialized_Body_Care', 
+    'antiperspirant_deodorant', 
+    'Gentle 24-hour roll-on deodorant formulated for daily underarm freshness.', 
+    FALSE
+),
+(
+    76837, 
+    'URIAGE #ع# DEPIDERM ANTI DARK SPOT 30ML CREAM (SPF', 
+    'يورياج دي بيديرم كريم مضاد للبقع الداكنة 30 مل', 
+    1950.00, 1950.00, 'COSMO-MI', 'اي تو فارما',
+    'Pigmentation_Skin_Tone', 
+    'pigmentation_day_cream', 
+    'Anti-dark spot brightening cream formulated to reduce hyperpigmentation and even tone.', 
+    FALSE
+),
+(
+    104780, 
+    'URIAGE #ع# DEPIDERM MOUSE FOAM CLEANSING100ML', 
+    'يورياج دي بيديرم موس رغوي منظف للبشرة 100 مل', 
+    579.00, 579.00, 'COSMO-MI', 'اي تو فارما',
+    'Pigmentation_Skin_Tone', 
+    'brightening_cleansing_gel', 
+    'Brightening foaming mousse cleanser formulated to gently purify and illuminate skin.', 
+    FALSE
+),
+(
+    93953, 
+    'URIAGE #ع# DEPIDERM WHITE EYE CONTOUR ECLAT15ML', 
+    'يورياج دي بيديرم كريم مفتح ومشرق لمحيط العين 15 مل', 
+    719.00, 719.00, 'COSMO-MI', 'اي تو فارما',
+    'Specialized_Care', 
+    'eye_contour_care', 
+    'Brightening eye contour cream formulated to reduce dark circles and illuminate eye area.', 
+    FALSE
+),
+(
+    145873, 
+    'URIAGE #ع# DS ANTI-DANDRUFF SHAMP 200ML', 
+    'يورياج دي إس شامبو مضاد للقشرة للشعر 200 مل', 
+    799.00, 799.00, 'COSMO-MI', 'اي تو فارما',
+    'Hair_Scalp_Care', 
+    'anti_dandruff_shampoo', 
+    'Anti-dandruff scalp shampoo formulated to eliminate flaking and soothe scalp irritation.', 
+    FALSE
+),
+(
+    145874, 
+    'URIAGE #ع# DS KERATO-REDUCING SHAMP150ML', 
+    'يورياج دي إس شامبو مقلل للتقرنات والقشرة 150 مل', 
+    849.00, 849.00, 'COSMO-MI', 'اي تو فارما',
+    'Hair_Scalp_Care', 
+    'anti_dandruff_shampoo', 
+    'Kerato-reducing shampoo formulated for adherent dandruff and scalp scales.', 
+    FALSE
+),
+(
+    145872, 
+    'URIAGE #ع# DS REGUL ANTI-DANDRUF LOTION100M', 
+    'يورياج دي إس ريجول لوشن مضاد للقشرة لفروة الرأس 100 مل', 
+    1249.00, 1249.00, 'COSMO-MI', 'اي تو فارما',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Leave-in anti-dandruff scalp lotion designed to soothe itching and regulate flaking.', 
+    FALSE
+),
+(
+    101135, 
+    'URIAGE #ع# GYN-PHY GEL REFRESHING HYGIENE INTIM200', 
+    'يورياج جين في جل منعش للعناية الحميمة 200 مل', 
+    655.00, 655.00, 'COSMO-MI', 'اي تو فارما',
+    'Specialized_Care', 
+    'feminine_intimate_care', 
+    'Refreshing intimate hygiene gel cleanser formulated for gentle daily feminine care.', 
+    FALSE
+),
+(
+    136766, 
+    'URIAGE #ع# HYSEAC 3-REGUL+ SOIN GLOBAL40ML ANTI IM', 
+    'يورياج إيزياك 3 ريجول بلس كريم شامل مضاد للشوائب 40 مل', 
+    759.00, 759.00, 'COSMO-MI', 'اي تو فارما',
+    'Acne_Oil_Control', 
+    'acne_spot_treatment', 
+    'Global blemish-control treatment cream formulated for acne-prone skin imperfections.', 
+    FALSE
+),
+(
+    145875, 
+    'URIAGE #ع# HYSEAC ANTI-BLEMISH SERUM30ML(BOOSTER', 
+    'يورياج إيزياك سيروم معزز مضاد للشوائب 30 مل', 
+    1599.00, 1599.00, 'COSMO-MI', 'اي تو فارما',
+    'Acne_Oil_Control', 
+    'acne_spot_treatment', 
+    'Concentrated blemish-control booster serum formulated for acne-prone skin.', 
+    FALSE
+),
+(
+    51131, 
+    'URIAGE #ع# HYSEAC CLEANSING GEL COMB&OIL150ML', 
+    'يورياج إيزياك جل منظف للبشرة المختلطة والدهنية 150 مل', 
+    799.00, 799.00, 'COSMO-MI', 'اي تو فارما',
+    'Acne_Oil_Control', 
+    'acne_cleansing_gel', 
+    'Purifying cleansing gel formulated for combination and oily blemish-prone skin.', 
+    FALSE
+),
+(
+    86629, 
+    'URIAGE #ع# HYSEAC FLUID SPF50+COMB&OILY50ML', 
+    'يورياج إيزياك فلويد واقي شمس SPF50+ للبشرة المختلطة والدهنية 50 مل', 
+    1175.00, 1175.00, 'COSMO-MI', 'اي تو فارما',
+    'Sun_Protection', 
+    'mattifying_facial_sunscreen', 
+    'Fluid SPF50+ sunscreen formulated for combination and oily skin with shine control.', 
+    FALSE
+),
+(
+    22591, 
+    'URIAGE #ع# HYSEAC SOIN SOS PATE15GM', 
+    'يورياج إيزياك معجون موضعي سريع المفعول للحبوب 15 جرام', 
+    789.00, 789.00, 'COSMO-MI', 'اي تو فارما',
+    'Acne_Oil_Control', 
+    'acne_spot_treatment', 
+    'Fast-acting localized spot paste formulated to target acute blemishes.', 
+    FALSE
+),
+(
+    101136, 
+    'URIAGE #ع# THERMAL MIC.WATAR MAKEUP SEN SKIN 250ML', 
+    'يورياج ثيرمال ماء ميسلار مزيل مكياج للبشرة الحساسة 250 مل', 
+    715.00, 715.00, 'COSMO-MI', 'اي تو فارما',
+    'Skin_Cleansing', 
+    'micellar_cleansing_water', 
+    'Thermal micellar cleansing water formulated to gently remove makeup from sensitive skin.', 
+    FALSE
+),
+(
+    106734, 
+    'URIAGE #ع# THERMAL MIC.WATAR MIXED OILY SKIN 250ML', 
+    'يورياج ثيرمال ماء ميسلار للبشرة المختلطة والدهنية 250 مل', 
+    715.00, 715.00, 'COSMO-MI', 'اي تو فارما',
+    'Skin_Cleansing', 
+    'micellar_cleansing_water', 
+    'Thermal micellar cleansing water tailored for combination and oily skin purification.', 
+    FALSE
+),
+(
+    22272, 
+    'URIAGE #ع# THERMAL WATER SLEEPING MASK 50 ML', 
+    'يورياج ثيرمال قناع ليلي مرطب للبشرة 50 مل', 
+    799.00, 799.00, 'COSMO-MI', 'اي تو فارما',
+    'Skin_Moisturization_Barrier', 
+    'hydrating_sheet_mask', 
+    'Overnight thermal hydrating mask formulated to replenish moisture and soothe skin.', 
+    FALSE
+),
+(
+    89662, 
+    'URIAGE #ع# THERMAL WATER SPRAY 150 ML', 
+    'يورياج ثيرمال بخاخ مياه حرارية مرطب ومهدئ 150 مل', 
+    679.00, 679.00, 'COSMO-MI', 'اي تو فارما',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Soothing and hydrating thermal spring water mist for skin barrier comfort.', 
+    FALSE
+),
+(
+    145052, 
+    'ROSTEVO INTIMATE FEMININE WASH 250ML ت.ج', 
+    'روستيفو غسول للعناية النسائية 250 مل', 
+    100.00, 100.00, 'TOPICAL', 'LAROSE PHARMA',
+    'Specialized_Care', 
+    'feminine_intimate_care', 
+    'Intimate feminine cleansing wash formulated for gentle external hygiene.', 
+    FALSE
+),
+(
+    131626, 
+    'ROSTEVO INTIMATE FEMININE WASH 250ML ت.ق', 
+    'روستيفو غسول للعناية النسائية 250 مل', 
+    75.00, 75.00, 'TOPICAL', 'LAROSE PHARMA',
+    'Specialized_Care', 
+    'feminine_intimate_care', 
+    'Intimate feminine cleansing wash formulated for gentle external hygiene.', 
+    FALSE
+),
+(
+    137497, 
+    'ROSTEVO ANTI FRIZZ HAIR MASK 250ML ت.ج', 
+    'روستيفو قناع مضاد للهيشان للشعر 250 مل', 
+    160.00, 160.00, 'TOPICAL', 'LAROSE PHARMA',
+    'Hair_Scalp_Care', 
+    'nourishing_hair_mask', 
+    'Anti-frizz hair mask formulated to smooth and condition unruly hair strands.', 
+    FALSE
+),
+(
+    131627, 
+    'ROSTEVO DEEP MOISTURE SHEA BUTTER CREAM 50GM', 
+    'روستيفو كريم مرطب عميق بزبدة الشيا 50 جرام', 
+    110.00, 110.00, 'TOPICAL', 'LAROSE PHARMA',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Deep moisturizing shea butter cream formulated for dry skin barrier hydration.', 
+    FALSE
+),
+(
+    131632, 
+    'ROSTEVO HAIR CONDITIONER 250ML', 
+    'روستيفو بلسم مرطب للشعر 250 مل', 
+    160.00, 160.00, 'TOPICAL', 'LAROSE PHARMA',
+    'Hair_Scalp_Care', 
+    'hair_conditioner_balm', 
+    'Moisturizing hair conditioner formulated to soften and detangle hair strands.', 
+    FALSE
+),
+(
+    131625, 
+    'ROSTEVO HAIR NOURISHING OIL 100ML', 
+    'روستيفو زيت مغذي للشعر 100 مل', 
+    150.00, 150.00, 'TOPICAL', 'LAROSE PHARMA',
+    'Hair_Scalp_Care', 
+    'nourishing_hair_serum', 
+    'Nourishing hair oil formulated to condition and add shine to hair strands.', 
+    FALSE
+),
+(
+    131634, 
+    'ROSTEVO HAIR SERUM 100GM', 
+    'روستيفو سيروم مغذي للشعر 100 جرام', 
+    200.00, 200.00, 'TOPICAL', 'LAROSE PHARMA',
+    'Hair_Scalp_Care', 
+    'nourishing_hair_serum', 
+    'Nourishing hair serum formulated to smooth and protect hair fibers.', 
+    FALSE
+),
+(
+    131652, 
+    'ROSTEVO MASSAGE GEL 100GM', 
+    'روستيفو جل مساج ملطف للجسم 100 جرام', 
+    100.00, 100.00, 'TOPICAL', 'LAROSE PHARMA',
+    'Specialized_Body_Care', 
+    'body_moisturizing_lotion', 
+    'Soothing body massage gel formulated for skin relaxation and comfort.', 
+    FALSE
+),
+(
+    131631, 
+    'ROSTEVO SHAMPO (ANTI DANDRUFF) 250ML', 
+    'روستيفو شامبو مضاد للقشرة للشعر 250 مل', 
+    160.00, 160.00, 'TOPICAL', 'LAROSE PHARMA',
+    'Hair_Scalp_Care', 
+    'anti_dandruff_shampoo', 
+    'Anti-dandruff cleansing shampoo formulated to reduce scalp flakes and soothe scalp.', 
+    FALSE
+),
+(
+    131630, 
+    'ROSTEVO SHAMPO CAFFEINE&KERATIN 250ML', 
+    'روستيفو شامبو بالكافيين والكيراتين للشعر 250 مل', 
+    160.00, 160.00, 'TOPICAL', 'LAROSE PHARMA',
+    'Hair_Scalp_Care', 
+    'nourishing_hair_shampoo', 
+    'Caffeine and keratin hair shampoo formulated to strengthen and cleanse hair.', 
+    FALSE
+),
+(
+    137496, 
+    'ROSTEVO SHEA BUTTER 100GM ت.ج', 
+    'روستيفو زبدة الشيا المرطبة للبشرة 100 جرام', 
+    250.00, 250.00, 'TOPICAL', 'LAROSE PHARMA',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Pure shea butter moisturizer formulated to hydrate and soften dry skin.', 
+    FALSE
+),
+(
+    131622, 
+    'ROSTEVO SKIN WHITENING CREAM 50GM', 
+    'روستيفو كريم مفتح للبشرة 50 جرام', 
+    125.00, 125.00, 'TOPICAL', 'LAROSE PHARMA',
+    'Pigmentation_Skin_Tone', 
+    'pigmentation_day_cream', 
+    'Skin-brightening cream formulated to improve complexion uniformity.', 
+    FALSE
+),
+(
+    131623, 
+    'ROSTEVO SUN LOTION (SPF50+) 80ML', 
+    'روستيفو لوشن واقي شمس SPF50+ بحجم 80 مل', 
+    160.00, 160.00, 'TOPICAL', 'LAROSE PHARMA',
+    'Sun_Protection', 
+    'facial_sunscreen_fluid', 
+    'Sunscreen lotion with SPF50+ protection for daily UV skin defense.', 
+    FALSE
+),
+(
+    145520, 
+    'ROSTEVO INTENSE TONIC SPRAY 100ML ت.ج', 
+    'روستيفو بخاخ تونيك مكثف للشعر 100 مل', 
+    200.00, 200.00, 'TOPICAL', 'LAROSE PHARMA',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Intense hair tonic spray formulated to refresh and invigorate the scalp.', 
+    FALSE
+),
+(
+    145079, 
+    'ROSTEVO AFTER LASER CREAM 50 GM', 
+    'روستيفو كريم ملطف ومرمم بعد الليزر 50 جرام', 
+    160.00, 160.00, 'TOPICAL', 'LAROSE PHARMA',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Soothing after-laser cream formulated to calm and repair treated skin.', 
+    FALSE
+),
+(
+    145078, 
+    'ROSTEVO FACIAL CLEANSER GEL 200 GM', 
+    'روستيفو جل غسول منظف للوجه 200 جرام', 
+    200.00, 200.00, 'TOPICAL', 'LAROSE PHARMA',
+    'Skin_Cleansing', 
+    'soothing_cleansing_gel', 
+    'Gentle facial cleansing gel formulated to cleanse and refresh skin.', 
+    FALSE
+),
+(
+    146403, 
+    'ROSTEVO MASSAGE GEL 50GM ت.ج', 
+    'روستيفو جل مساج ملطف للجسم 50 جرام', 
+    60.00, 60.00, 'TOPICAL', 'LAROSE PHARMA',
+    'Specialized_Body_Care', 
+    'body_moisturizing_lotion', 
+    'Soothing body massage gel formulated for skin relaxation and comfort.', 
+    FALSE
+),
+(
+    145080, 
+    'ROSTEVO NAIL LOTION 15 ML', 
+    'روستيفو لوشن مقوي ومغذي للأظافر 15 مل', 
+    90.00, 90.00, 'TOPICAL', 'LAROSE PHARMA',
+    'Specialized_Care', 
+    'nail_strengthening_cream', 
+    'Nourishing and strengthening nail lotion formulated to support nail resilience.', 
+    FALSE
+),
+INSERT INTO cosmeceutical_product_classification_full (
+    code, name_en, name_ar, price_1, price_2, category, supplier,
+    domain, subcategory, reason, review_required
+) VALUES
+(
+    136475, 
+    'URIAGE #ع# THERMALE MICELLAR WATER SEN SKIN500ML', 
+    'يورياج ثيرمال ماء ميسلار للبشرة الحساسة 500 مل', 
+    1015.00, 1015.00, 'COSMO-MI', 'اي تو فارما',
+    'Skin_Cleansing', 
+    'micellar_cleansing_water', 
+    'Thermal micellar cleansing water formulated to gently cleanse sensitive skin.', 
+    FALSE
+),
+(
+    23768, 
+    'URIAGE #ع# WATER PROOF EYE MAKE UP 100ML', 
+    'يورياج مزيل مكياج مقاوم للماء للعين 100 مل', 
+    789.00, 789.00, 'COSMO-MI', 'اي تو فارما',
+    'Skin_Cleansing', 
+    'micellar_cleansing_water', 
+    'Waterproof eye makeup remover formulated for gentle cleansing around delicate eyes.', 
+    FALSE
+),
+(
+    23315, 
+    'URIAGE #ع# XEMOSE LIP STICK 4 GM', 
+    'يورياج زيموز مرطب شفاه 4 جرام', 
+    479.00, 479.00, 'COSMO-MI', 'اي تو فارما',
+    'Lip_Care', 
+    'lip_repair_balm', 
+    'Nourishing and soothing lip balm stick formulated for dry and chapped lips.', 
+    FALSE
+),
+(
+    144785, 
+    'URIAGE DEOD DOUCEUR(1+50%)ROLL50ML(24H)', 
+    'يورياج دوسير مزيل عرق رول أون 24 ساعة عرض 50 مل', 
+    1199.00, 1199.00, 'COSMO-MI', 'اي تو فارما',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Promotional 1+50% bundle offer of 24-hour gentle roll-on deodorant.', 
+    TRUE
+),
+(
+    94896, 
+    'URIAGE DEPIDERM SERUM VIT C20% 30MLECLAT BOOSTER', 
+    'يورياج دي بيديرم سيروم فيتامين سي 20% معزز للنضارة 30 مل', 
+    1745.00, 1745.00, 'COSMO-MI', 'اي تو فارما',
+    'Anti_Aging_Skin_Rejuvenation', 
+    'antioxidant_radiance_serum', 
+    '20% Vitamin C radiance-boosting antioxidant serum for brightening and tone evening.', 
+    FALSE
+),
+(
+    136767, 
+    'URIAGE HYSEAC CLEANS GEL OILY SKIN 500ML #C#', 
+    'يورياج إيزياك جل منظف للبشرة الدهنية 500 مل', 
+    1199.00, 1199.00, 'COSMO-MI', 'اي تو فارما',
+    'Acne_Oil_Control', 
+    'acne_cleansing_gel', 
+    'Purifying cleansing gel formulated for oily and blemish-prone skin.', 
+    FALSE
+),
+(
+    31075, 
+    'URIAGE HYSEAC HYDRA MOIST SOOTHE SKIN40ML #C#', 
+    'يورياج إيزياك هيدرا كريم مرطب ومهدئ للبشرة 40 مل', 
+    999.00, 999.00, 'COSMO-MI', 'اي تو فارما',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Soothing and moisturizing barrier cream formulated for blemish-prone skin dried by treatments.', 
+    FALSE
+),
+(
+    85688, 
+    'URIAGE XEMOSE CLEANSING SYNDET 200ML #C#', 
+    'يورياج زيموز جل غسول لطيف للبشرة الجافة 200 مل', 
+    799.00, 799.00, 'COSMO-MI', 'اي تو فارما',
+    'Skin_Cleansing', 
+    'lipid_replenishing_cleanser', 
+    'Soap-free lipid-replenishing syndet cleanser formulated for very dry and atopically prone skin.', 
+    FALSE
+),
+(
+    106606, 
+    'URIAGE BARIESUN MATIFYINGFLUID SPF50+V.H 50ML #C#', 
+    'يورياج باري صن فلويد واقي شمس مزيل للمعان SPF50+ بحجم 50 مل', 
+    1025.00, 1025.00, 'COSMO-MI', 'اي تو فارما',
+    'Sun_Protection', 
+    'mattifying_facial_sunscreen', 
+    'Mattifying SPF50+ fluid sunscreen providing very high UV protection and shine control.', 
+    FALSE
+),
+(
+    103086, 
+    'URIAGE XEMOSE CREAM LIPID-REPLENISHING.DRYSKIN 20', 
+    'يورياج زيموز كريم مغذي ومجدد للدهون للبشرة الجافة 200 مل', 
+    1289.00, 1289.00, 'COSMO-MI', 'اي تو فارما',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Lipid-replenishing emollient cream formulated for dry and barrier-compromised skin.', 
+    FALSE
+),
+(
+    136769, 
+    'URIAGE #ع# AGE FACE HYDRAT BOOSTER SERUM30ML', 
+    'يورياج إيج سيروم معزز لترطيب الوجه 30 مل', 
+    1499.00, 1499.00, 'COSMO-MI', 'اي تو فارما',
+    'Anti_Aging_Skin_Rejuvenation', 
+    'antioxidant_radiance_serum', 
+    'Hydrating anti-aging facial booster serum formulated to plump and revitalize skin.', 
+    FALSE
+),
+(
+    120050, 
+    'URIAGE #ع# AGE LIFT EYE RETINOL&HYAL ACID 15ML', 
+    'يورياج إيج ليفت كريم للعين بالريتينول والهيالورونيك 15 مل', 
+    1119.00, 1119.00, 'COSMO-MI', 'اي تو فارما',
+    'Specialized_Care', 
+    'eye_contour_care', 
+    'Anti-aging eye contour cream formulated with Retinol and Hyaluronic Acid for fine lines.', 
+    FALSE
+),
+(
+    120052, 
+    'URIAGE #ع# AGE LIFT PEEL NIGHT CREAM 50ML', 
+    'يورياج إيج ليفت كريم ليلي مقشر ومجدد للبشرة 50 مل', 
+    1499.00, 1499.00, 'COSMO-MI', 'اي تو فارما',
+    'Anti_Aging_Skin_Rejuvenation', 
+    'retinol_anti_aging_serum', 
+    'Overnight resurfacing and renewing anti-aging night cream for skin texture and firmness.', 
+    FALSE
+),
+(
+    120051, 
+    'URIAGE #ع# AGE LIFT SERUM INTENSIVE FIRMING 30ML', 
+    'يورياج إيج ليفت سيروم مكثف لشد البشرة 30 مل', 
+    1675.00, 1675.00, 'COSMO-MI', 'اي تو فارما',
+    'Anti_Aging_Skin_Rejuvenation', 
+    'firming_radiance_gel', 
+    'Intensive lifting and firming serum targeting loss of elasticity and fine lines.', 
+    FALSE
+),
+(
+    24120, 
+    'URIAGE #ع# BARIEDERM CICA CREAM ZINC 40ML', 
+    'يورياج باري ديرم سيكا كريم بالزنك مرمم للبشرة 40 مل', 
+    569.00, 569.00, 'COSMO-MI', 'اي تو فارما',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Soothing and repairing Cica cream with Zinc formulated to calm irritated skin barriers.', 
+    FALSE
+),
+(
+    32104, 
+    'URIAGE #ع# BARIEDERM CICA LEVRES PROTECT LIP 15ML', 
+    'يورياج باري ديرم سيكا بلسم واقي ومرمم للشفاه 15 مل', 
+    679.00, 679.00, 'COSMO-MI', 'اي تو فارما',
+    'Lip_Care', 
+    'lip_repair_balm', 
+    'Protective and repairing Cica lip balm formulated for damaged or chapped lips.', 
+    FALSE
+),
+(
+    86346, 
+    'URIAGE #ع# BARIESUN (SPF50) CLAIREE TINTED CREAM 5', 
+    'يورياج باري صن كريم واقي شمس ملون كلير SPF50 بحجم 50 مل', 
+    1025.00, 1025.00, 'COSMO-MI', 'اي تو فارما',
+    'Sun_Protection', 
+    'tinted_facial_sunscreen', 
+    'Tinted light shade SPF50 sunscreen cream providing UV defense and even coverage.', 
+    FALSE
+),
+(
+    83344, 
+    'URIAGE #ع# BARIESUN CREAM HYDR MOIST (SPF50) 50ML', 
+    'يورياج باري صن كريم مرطب وواقي شمس SPF50 بحجم 50 مل', 
+    1025.00, 1025.00, 'COSMO-MI', 'اي تو فارما',
+    'Sun_Protection', 
+    'facial_sunscreen_cream', 
+    'Hydrating SPF50 facial sunscreen cream offering broad-spectrum sun protection.', 
+    FALSE
+),
+(
+    107063, 
+    'URIAGE #ع# BARIESUN KIDS MOIST LOTION SPF50 100ML', 
+    'يورياج باري صن كيدز لوشن مرطب واقي شمس للأطفال SPF50 بحجم 100 مل', 
+    1599.00, 1599.00, 'COSMO-MI', 'اي تو فارما',
+    'Sun_Protection', 
+    'kids_sunscreen_spray', 
+    'Moisturizing SPF50 sunscreen lotion formulated for children sensitive skin.', 
+    FALSE
+),
+(
+    83351, 
+    'URIAGE #ع# BARIESUN SILKY LOTION MILK (SPF50+)100M', 
+    'يورياج باري صن حليب لوشن حريري واقي شمس SPF50+ بحجم 100 مل', 
+    1599.00, 1599.00, 'COSMO-MI', 'اي تو فارما',
+    'Sun_Protection', 
+    'body_sunscreen_lotion', 
+    'Silky lotion milk sunscreen with SPF50+ protection for smooth skin hydration.', 
+    FALSE
+),
+(
+    136770, 
+    'URIAGE #ع# BARIESUN SPF50 FLUID ULTRA30ML', 
+    'يورياج باري صن ألترا فلويد واقي شمس SPF50 بحجم 30 مل', 
+    859.00, 859.00, 'COSMO-MI', 'اي تو فارما',
+    'Sun_Protection', 
+    'facial_sunscreen_fluid', 
+    'Ultra-light SPF50 fluid sunscreen providing high broad-spectrum UV protection.', 
+    FALSE
+),
+(
+    97213, 
+    'URIAGE #ع# BARIESUN SPRAY INVISIBLE SPF50+ LIGHT20', 
+    'يورياج باري صن بخاخ شفاف خفيف واقي شمس SPF50+ بحجم 200 مل', 
+    1750.00, 1750.00, 'COSMO-MI', 'اي تو فارما',
+    'Sun_Protection', 
+    'sunscreen_spray_mist', 
+    'Invisible light mist sunscreen spray with SPF50+ protection.', 
+    FALSE
+),
+(
+    6017, 
+    'URIAGE #ع# BARIESUN SPRAY SPF50 + (DRY SPRAY) MIST', 
+    'يورياج باري صن بخاخ جاف واقي شمس SPF50+', 
+    1299.00, 1299.00, 'COSMO-MI', 'اي تو فارما',
+    'Sun_Protection', 
+    'sunscreen_spray_mist', 
+    'Dry-finish SPF50+ sunscreen spray mist for non-greasy sun defense.', 
+    FALSE
+),
+(
+    101134, 
+    'URIAGE #ع# BARIESUN SPRAY SPF50+DRY OIL SENS200ML', 
+    'يورياج باري صن بخاخ زيت جاف واقي شمس SPF50+ للبشرة الحساسة 200 مل', 
+    1865.00, 1865.00, 'COSMO-MI', 'اي تو فارما',
+    'Sun_Protection', 
+    'sunscreen_spray_mist', 
+    'Dry oil SPF50+ sunscreen spray formulated for sensitive skin.', 
+    FALSE
+),
+(
+    139754, 
+    'URIAGE #ع# CICA DAILY REPAIR GEL-CREAM40ML', 
+    'يورياج سيكا ديلي جل كريم مرمم يومي للبشرة 40 مل', 
+    989.00, 989.00, 'COSMO-MI', 'اي تو فارما',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Daily repairing gel-cream formulated to soothe and strengthen stressed skin barriers.', 
+    FALSE
+),
+(
+    136768, 
+    'URIAGE #ع# CICA DAILY SERUM 30ML', 
+    'يورياج سيكا ديلي سيروم مرمم يومي للبشرة 30 مل', 
+    1559.00, 1559.00, 'COSMO-MI', 'اي تو فارما',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Daily repairing Cica serum formulated to rebalance and reinforce sensitive skin.', 
+    FALSE
+),
+(
+    133807, 
+    'HYALONE INTRA ARTICULAR INJECTION جرعة#F# ت.ج2 ا.ت', 
+    'هيالون حقن داخل المفصل جرعة واحدة', 
+    2800.00, 2800.00, 'REFRIGATO', 'FIDIA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Intra-articular injectable medical device/drug outside cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    131648, 
+    'HYALOTOCO 30 CAP', 
+    'هيالوتوكو كبسولات مكمل غذائي 30 كبسولة', 
+    60.00, 180.00, 'ORAL', 'LAROSE PHARMA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral dietary supplement capsules outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    126633, 
+    'HYALO - FEM 250ML FEMININE WASH ~ت.ج ع.ا', 
+    'هيالو فيم غسول للعناية النسائية 250 مل', 
+    120.00, 120.00, 'TOPICAL', 'شركة اورا لاينز',
+    'Specialized_Care', 
+    'feminine_intimate_care', 
+    'Feminine intimate hygiene wash formulated for gentle external cleansing.', 
+    FALSE
+),
+(
+    139717, 
+    'HYALO-FEM FEMININE WASH 200 ML ح.ا ت.ق', 
+    'هيالو فيم غسول للعناية النسائية 200 مل', 
+    150.00, 150.00, 'TOPICAL', 'شركة اورا لاينز',
+    'Specialized_Care', 
+    'feminine_intimate_care', 
+    'Feminine intimate hygiene wash formulated for gentle external cleansing.', 
+    FALSE
+),
+(
+    144078, 
+    'HYALO-FEM FEMININE WASH 200 ML ~ح.ا ت.ج', 
+    'هيالو فيم غسول للعناية النسائية 200 مل', 
+    180.00, 180.00, 'TOPICAL', 'شركة اورا لاينز',
+    'Specialized_Care', 
+    'feminine_intimate_care', 
+    'Feminine intimate hygiene wash formulated for gentle external cleansing.', 
+    FALSE
+),
+(
+    132453, 
+    'HYALOKONEX FACIAL WASH 200 ML ALL SKIN TYPES', 
+    'هيالو كونيكس غسول منظف للوجه لجميع أنواع البشرة 200 مل', 
+    350.00, 350.00, 'COSMO-MI', 'شركة اطلس',
+    'Skin_Cleansing', 
+    'soothing_cleansing_gel', 
+    'Daily facial cleansing wash formulated for all skin types.', 
+    FALSE
+),
+(
+    143044, 
+    'HYALONE INTRA ARTICULAR INJECTION جرعة#F# ت.ج3 ا.ت', 
+    'هيالون حقن داخل المفصل جرعة واحدة', 
+    2900.00, 2900.00, 'REFRIGATO', 'FIDIA',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Intra-articular injectable medical device/drug outside cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    112076, 
+    'PREMIER #ع# NOVALUCIA SUN SPF50 CRE75GM', 
+    'بريمير نوفالوسيا كريم واقي شمس SPF50 بحجم 75 جرام', 
+    350.00, 350.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'Sun_Protection', 
+    'facial_sunscreen_cream', 
+    'Broad-spectrum SPF50 facial sunscreen cream for sun defense.', 
+    FALSE
+),
+(
+    30755, 
+    'PREMIER #ع# PREM CLEAR FACIAL CLEANSER150ML', 
+    'بريمير بريم كلير غسول منظف للوجه 150 مل', 
+    300.00, 300.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'Skin_Cleansing', 
+    'soothing_cleansing_gel', 
+    'Clarifying facial cleanser formulated to purify and refresh skin.', 
+    FALSE
+),
+(
+    6614, 
+    'PREMIER #ع# PREM CRYSTAL HAIR MASK400GM EXTRA MOI', 
+    'بريمير بريم كريستال قناع مرطب مكثف للشعر 400 جرام', 
+    350.00, 350.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'Hair_Scalp_Care', 
+    'nourishing_hair_mask', 
+    'Extra moisturizing hair mask treatment for dry and thirsty hair strands.', 
+    FALSE
+),
+(
+    25532, 
+    'PREMIER #ع# PREM CRYSTAL LOOK HAIR SERUM70ML', 
+    'بريمير بريم كريستال لوك سيروم للشعر 70 مل', 
+    350.00, 350.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'Hair_Scalp_Care', 
+    'nourishing_hair_serum', 
+    'Hair conditioning and smoothing serum for shine and manageability.', 
+    FALSE
+),
+(
+    39918, 
+    'PREMIER #ع# PREM CRYSTAL LOOK SHAMPOO 250 ML SLSF', 
+    'بريمير بريم كريستال لوك شامبو خالي من السلفات للشعر 250 مل', 
+    300.00, 300.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'Hair_Scalp_Care', 
+    'nourishing_hair_shampoo', 
+    'Sulfate-free cleansing hair shampoo formulated for gentle daily hair care.', 
+    FALSE
+),
+(
+    26939, 
+    'PREMIER #ع# REJUV CARE REJUVENATING CREAM100GM', 
+    'بريمير ريجوف كير كريم مجدد للبشرة 100 جرام', 
+    340.00, 340.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'Anti_Aging_Skin_Rejuvenation', 
+    'anti_aging_day_cream', 
+    'Rejuvenating skin cream formulated to support skin renewal and hydration.', 
+    FALSE
+),
+(
+    145560, 
+    'PREMIER #ع# RETINOL SERUM30ML (02)SKIN RENEW', 
+    'بريمير سيروم الريتينول مجدد للبشرة 30 مل', 
+    420.00, 420.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'Anti_Aging_Skin_Rejuvenation', 
+    'retinol_anti_aging_serum', 
+    'Retinol skin-renewing serum formulated to target fine lines and uneven texture.', 
+    FALSE
+),
+(
+    117839, 
+    'PREMIER #ع# SHAMPO&COND ANTI HAIR LOSS 250ML', 
+    'بريمير شامبو وبلسم مضاد لتساقط الشعر 250 مل', 
+    320.00, 320.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'Hair_Scalp_Care', 
+    'anti_hair_loss_shampoo', 
+    '2-in-1 anti-hair loss shampoo and conditioner formulated to fortify hair strands.', 
+    FALSE
+),
+(
+    129022, 
+    'PREMIER #ع# SOFT T CLEANSING BALM 100GM برطمان', 
+    'بريمير سوفت تي بلسم منظف للبشرة 100 جرام', 
+    600.00, 600.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'Skin_Cleansing', 
+    'lipid_replenishing_cleanser', 
+    'Rich cleansing balm formulated to dissolve makeup and impurities while nourishing skin.', 
+    FALSE
+),
+(
+    109661, 
+    'PREMIER #ع# SOFT ARABIAN DEO ROLL50ML(48H)', 
+    'بريمير سوفت مزيل عرق رول أون عربي 48 ساعة 50 مل', 
+    260.00, 260.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'Specialized_Body_Care', 
+    'antiperspirant_deodorant', 
+    '48-hour Arabian scented roll-on deodorant for daily underarm protection.', 
+    FALSE
+),
+(
+    109660, 
+    'PREMIER #ع# SOFT BLOSSOM DEO ROLL50ML(48H)', 
+    'بريمير سوفت مزيل عرق رول أون بلوسوم 48 ساعة 50 مل', 
+    260.00, 260.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'Specialized_Body_Care', 
+    'antiperspirant_deodorant', 
+    '48-hour blossom scented roll-on deodorant for daily underarm freshness.', 
+    FALSE
+),
+(
+    122415, 
+    'PREMIER #ع# SOFT FOOT CREAM 100GM', 
+    'بريمير سوفت كريم مرطب للقدم 100 جرام', 
+    240.00, 240.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'Specialized_Body_Care', 
+    'foot_crack_repair_cream', 
+    'Moisturizing foot cream formulated to soften dry and rough foot skin.', 
+    FALSE
+),
+(
+    130085, 
+    'PREMIER #ع# SOFT LIP BALM MOISTURIZING 5GM', 
+    'بريمير سوفت مرطب شفاه 5 جرام', 
+    220.00, 220.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'Lip_Care', 
+    'lip_repair_balm', 
+    'Moisturizing lip balm formulated to hydrate and soften dry lips.', 
+    FALSE
+),
+(
+    136283, 
+    'PREMIER GREEN COFFEE BLEND MOCHA 5 GM 15 SACHETS~', 
+    'بريمير جرين كوفي بلند موكا أكياس مكمل غذائي 5 جرام 15 كيس', 
+    200.00, 200.00, 'GRANULES', 'شركة بريمير انترناشيونال',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral green coffee beverage/supplement sachets outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    144024, 
+    'PREMIER NASAL DILATOR 30 PIECES لاصقة تحضير ٣٠ يوم', 
+    'بريمير موسع أنفي لاصق 30 قطعة', 
+    155.00, 155.00, 'PARAMEDICA', 'شركة بريمير انترناشيونال',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Mechanical nasal dilator strips outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    136277, 
+    'PREMIER PRESWEET 50 GM 50 SACHETS', 
+    'بريمير بري سويت أكياس محلي 50 جرام 50 كيس', 
+    80.00, 80.00, 'GRANULES', 'شركة بريمير انترناشيونال',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Sweetener sachets outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    145561, 
+    'PREMIER TRANEXAMIC&NIACIN SERUM30M (01)REPAIR', 
+    'بريمير سيروم الترانيكساميك والنياسيناميد مرمم للبشرة 30 مل', 
+    400.00, 400.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'Pigmentation_Skin_Tone', 
+    'anti_pigmentation_serum', 
+    'Tranexamic acid and niacinamide serum formulated to target hyperpigmentation and support skin barrier repair.', 
+    FALSE
+),
+(
+    136282, 
+    'PREMIER#ع# CO- VITAMIN B 1000 MG15 SACHETS', 
+    'بريمير كو فيتامين ب أكياس مكمل غذائي 1000 مجم 15 كيس', 
+    110.00, 110.00, 'GRANULES', 'شركة بريمير انترناشيونال',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral Vitamin B supplement sachets outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    111513, 
+    'PREMIER #ع# LACTOFERRIN + VITAMIN C 14 SACHETS~', 
+    'بريمير لاكتوفيرين وفيتامين سي أكياس مكمل غذائي 14 كيس', 
+    175.00, 175.00, 'GRANULES', 'شركة بريمير انترناشيونال',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral lactoferrin and Vitamin C supplement sachets outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    122414, 
+    'PREMIER #ع# SOFT HANDS & NAIL CREAM100GM #C#', 
+    'بريمير سوفت كريم لليدين والأظافر 100 جرام', 
+    240.00, 240.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'Specialized_Body_Care', 
+    'hand_repair_cream', 
+    'Moisturizing hand and nail cream formulated to soften hands and condition nails.', 
+    FALSE
+),
+(
+    145559, 
+    'PREMIER #ع# ALPHA ARBUTIN(2%)SERUM30M (03)BRIGHT', 
+    'بريمير سيروم ألفا أربوتين 2% مفتح للبشرة 30 مل', 
+    450.00, 450.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'Pigmentation_Skin_Tone', 
+    'anti_pigmentation_serum', 
+    '2% Alpha Arbutin brightening serum formulated to reduce dark spots and even skin tone.', 
+    FALSE
+),
+(
+    145562, 
+    'PREMIER #ع# ARGIRELINE(10%)SERUM30M(4)ANTI-AGING', 
+    'بريمير سيروم أرجيريلين 10% مضاد للشيخوخة 30 مل', 
+    420.00, 420.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'Anti_Aging_Skin_Rejuvenation', 
+    'anti_aging_day_cream', 
+    '10% Argireline peptide anti-aging serum formulated to smooth expression lines.', 
+    FALSE
+),
+(
+    133299, 
+    'PREMIER #ع# BODY SPLASH ARABIAN 220 ML', 
+    'بريمير معطر جسم عربي 220 مل', 
+    300.00, 300.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Fragrance body splash product outside core cosmeceutical treatment scope.', 
+    TRUE
+),
+(
+    136052, 
+    'PREMIER #ع# BODY SPLASH FRESH AURA 220 ML', 
+    'بريمير معطر جسم فريش أورا 220 مل', 
+    300.00, 300.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Fragrance body splash product outside core cosmeceutical treatment scope.', 
+    TRUE
+),
+(
+    133300, 
+    'PREMIER #ع# BODY SPLASH FRUITY 220 ML', 
+    'بريمير معطر جسم فروتي 220 مل', 
+    300.00, 300.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Fragrance body splash product outside core cosmeceutical treatment scope.', 
+    TRUE
+),
+(
+    139207, 
+    'PREMIER #ع# CARNI-CO 14 SACHETS COLA FLAVOR~', 
+    'بريمير كارني كو أكياس مكمل غذائي بنكهة الكولا 14 كيس', 
+    275.00, 275.00, 'GRANULES', 'شركة بريمير انترناشيونال',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Oral supplement sachets outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    8636, 
+    'PREMIER #ع# CRYSTAL ANTI-DANDRUFF SHAMP150M', 
+    'بريمير كريستال شامبو مضاد للقشرة للشعر 150 مل', 
+    280.00, 280.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'Hair_Scalp_Care', 
+    'anti_dandruff_shampoo', 
+    'Anti-dandruff cleansing shampoo formulated to relieve scalp flaking.', 
+    FALSE
+),
+(
+    136279, 
+    'PREMIER #ع# GREEN COFFEE BLEND HAZELNUT 5 GM 15 SA', 
+    'بريمير جرين كوفي بلند بالبندق أكياس مكمل غذائي 5 جرام 15 كيس', 
+    200.00, 200.00, 'GRANULES', 'شركة بريمير انترناشيونال',
+    'Oral_Dietary_Supplements', 
+    'green_coffee_supplement_sachets', 
+    'Oral green coffee hazelnut supplement sachets (5 g, 15 sachets) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    145563, 
+    'PREMIER #ع# HYALU&CERAMIDE SERUM30M(00)PREP', 
+    'بريمير سيروم الهيالورونيك والسيراميد للبشرة 30 مل', 
+    480.00, 480.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Hyaluronic acid and ceramide hydrating serum formulated for barrier prep and moisture.', 
+    FALSE
+),
+(
+    32842, 
+    'PREMIER #ع# HYDRO BEST WHITENING CREAM100GM', 
+    'بريمير هيدرو بيست كريم مفتح للبشرة 100 جرام', 
+    340.00, 340.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'Pigmentation_Skin_Tone', 
+    'pigmentation_day_cream', 
+    'Hydrating skin-brightening cream formulated to improve complexion clarity.', 
+    FALSE
+),
+(
+    136281, 
+    'PREMIER #ع# IMMU M.V VITAMIN C 1000 MG +D&ZINC 14', 
+    'بريمير إيميو فيتامين سي ودال والزنك أكياس مكمل غذائي 1000 مجم 14 كيس', 
+    110.00, 110.00, 'GRANULES', 'شركة بريمير انترناشيونال',
+    'Oral_Dietary_Supplements', 
+    'multivitamin_mineral_sachets', 
+    'Oral vitamin C 1000 mg, vitamin D, and zinc supplement sachets (14 sachets) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    141241, 
+    'PREMIER #ع# LORRAINE 10 SACHETS~', 
+    'بريمير لورين أكياس مكمل غذائي 10 أكياس', 
+    220.00, 220.00, 'GRANULES', 'شركة بريمير انترناشيونال',
+    'Oral_Dietary_Supplements', 
+    'oral_supplement_sachets', 
+    'Oral dietary supplement sachets (10 sachets) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    117840, 
+    'PREMIER #ع# LOTION SPRAY ANTI HAIR LOSS 100ML', 
+    'بريمير بخاخ لوشن مضاد لتساقط الشعر 100 مل', 
+    350.00, 350.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Anti-hair loss leave-in scalp spray lotion formulated to fortify hair roots.', 
+    FALSE
+),
+(
+    136386, 
+    'PREMIER #ع# MARAGO FOODVANILLA FLAVOR 10 SACHETS', 
+    'بريمير ماراجو أكياس مكمل غذائي بنكهة الفانيليا 10 أكياس', 
+    240.00, 240.00, 'GRANULES', 'شركة بريمير انترناشيونال',
+    'Oral_Dietary_Supplements', 
+    'oral_supplement_sachets', 
+    'Oral food/dietary supplement sachets (vanilla flavor, 10 sachets) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    72308, 
+    'PREMIER #ع# NOVALUCIA EYE CONTOUR CREAM 30GM', 
+    'بريمير نوفالوسيا كريم لمحيط العين 30 جرام', 
+    350.00, 350.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'Specialized_Care', 
+    'eye_contour_care', 
+    'Eye contour cream formulated to hydrate and care for the delicate eye area.', 
+    FALSE
+),
+(
+    72306, 
+    'PREMIER #ع# NOVALUCIA SERUM VITAMIN.C(20) 50ML', 
+    'بريمير نوفالوسيا سيروم فيتامين سي 20% للبشرة 50 مل', 
+    550.00, 550.00, 'COSMO-MI', 'بريمير للصناعات الدوائية',
+    'Anti_Aging_Skin_Rejuvenation', 
+    'antioxidant_radiance_serum', 
+    '20% Vitamin C antioxidant serum formulated for skin radiance and anti-aging defense.', 
+    FALSE
+),
+INSERT INTO cosmeceutical_product_classification_full (
+    code, name_en, name_ar, price_1, price_2, category, supplier,
+    domain, subcategory, reason, review_required
+) VALUES
+(
+    118117, 
+    'VEEXIA TRICHO GROW VEE SOLUTION6X10ML AMPOULE', 
+    'فيكسيا تريكو جرو أمبولات محلول للشعر 6 × 10 مل', 
+    790.00, 790.00, 'COSMO-MI', 'VEEXIA COSMO',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Hair growth scalp solution ampoules formulated to fortify roots and support hair density.', 
+    FALSE
+),
+(
+    27069, 
+    'VEEXIA TRICHO GROW VEE SPRAY HAIR LOSS 150ML #C#', 
+    'فيكسيا تريكو جرو بخاخ مضاد لتساقط الشعر 150 مل', 
+    540.00, 540.00, 'COSMO-MI', 'VEEXIA COSMO',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Leave-in anti-hair loss scalp spray formulated to reduce shedding and stimulate follicles.', 
+    FALSE
+),
+(
+    129640, 
+    'VEEXIA#ع# VEE ALLURE CLEANSR FOAM SENSITIVE SKIN 2', 
+    'فيكسيا في ألور غسول رغوي للبشرة الحساسة 200 مل', 
+    340.00, 340.00, 'COSMO-MI', 'VEEXIA COSMO',
+    'Skin_Cleansing', 
+    'soothing_cleansing_gel', 
+    'Gentle foaming facial cleanser formulated for sensitive skin comfort.', 
+    FALSE
+),
+(
+    115183, 
+    'VEEXIA#ع# VEE ALLURE MOIST CREAM 150 GM 14 كود جديد', 
+    'فيكسيا في ألور كريم مرطب للبشرة 150 جرام', 
+    340.00, 340.00, 'COSMO-MI', 'VEEXIA COSMO',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Daily skin moisturizing cream formulated to hydrate and support the skin barrier.', 
+    FALSE
+),
+(
+    113341, 
+    'VEEXIA #ع# TRICHO GROW VEE LOTION ANTI DANDRUFF 20', 
+    'فيكسيا تريكو جرو لوشن مضاد للقشرة للشعر 200 مل', 
+    425.00, 425.00, 'COSMO-MI', 'VEEXIA COSMO',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Anti-dandruff scalp lotion formulated to control flakes and calm scalp irritation.', 
+    FALSE
+),
+(
+    113344, 
+    'VEEXIA #ع# VEE ALLURE CLEANSER FOAM ACNE PRONE 20', 
+    'فيكسيا في ألور غسول رغوي للبشرة المعرضة لحب الشباب 200 مل', 
+    320.00, 320.00, 'COSMO-MI', 'VEEXIA COSMO',
+    'Acne_Oil_Control', 
+    'acne_cleansing_gel', 
+    'Foaming facial cleanser formulated to purify oily and acne-prone skin.', 
+    FALSE
+),
+(
+    113343, 
+    'VEEXIA #ع# VEE ALLURE EYE CONTOUR CREAM 30ML', 
+    'فيكسيا في ألور كريم لمحيط العين 30 مل', 
+    480.00, 480.00, 'COSMO-MI', 'VEEXIA COSMO',
+    'Specialized_Care', 
+    'eye_contour_care', 
+    'Eye contour cream formulated to hydrate and care for delicate skin around the eyes.', 
+    FALSE
+),
+(
+    113348, 
+    'VEEXIA #ع# VEE ALLURE NAILS LOTION 15ML', 
+    'فيكسيا في ألور لوشن مقوي للأظافر 15 مل', 
+    299.00, 299.00, 'COSMO-MI', 'VEEXIA COSMO',
+    'Specialized_Care', 
+    'nail_strengthening_cream', 
+    'Nail-strengthening lotion formulated to reinforce brittle or weak nails.', 
+    FALSE
+),
+(
+    113347, 
+    'VEEXIA #ع# VEE ALLURE WHITENING CREAM 50ML', 
+    'فيكسيا في ألور كريم مفتح للبشرة 50 مل', 
+    530.00, 530.00, 'COSMO-MI', 'VEEXIA COSMO',
+    'Pigmentation_Skin_Tone', 
+    'pigmentation_day_cream', 
+    'Skin-brightening cream formulated to improve complexion uniformity and tone.', 
+    FALSE
+),
+(
+    122435, 
+    'VEEXIA SOLAR SUN LOTION SPF50(1+1)50ML', 
+    'فيكسيا سولار لوشن واقي شمس SPF50 عرض 1+1 بحجم 50 مل', 
+    430.00, 430.00, 'COSMO-MI', 'VEEXIA COSMO',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Promotional double bundle (1+1) of SPF50 sunscreen lotion.', 
+    TRUE
+),
+(
+    113345, 
+    'VEEXIA VEE ALLURE MICELLAR WATER 200ML', 
+    'فيكسيا في ألور ماء ميسلار منظف للبشرة 200 مل', 
+    275.00, 275.00, 'COSMO-MI', 'VEEXIA COSMO',
+    'Skin_Cleansing', 
+    'micellar_cleansing_water', 
+    'Micellar cleansing water formulated to gently remove impurities and makeup.', 
+    FALSE
+),
+(
+    136031, 
+    'VEEXIA VEE ALLURE VIT C (%10) SERUM 30ML لجميع انو', 
+    'فيكسيا في ألور سيروم فيتامين سي 10% لجميع أنواع البشرة 30 مل', 
+    350.00, 350.00, 'COSMO-MI', 'VEEXIA COSMO',
+    'Anti_Aging_Skin_Rejuvenation', 
+    'antioxidant_radiance_serum', 
+    '10% Vitamin C antioxidant serum formulated for all skin types to boost radiance.', 
+    FALSE
+),
+(
+    111874, 
+    'VEEXIA VEE FOUND ANTI AGING LOTION 30ML', 
+    'فيكسيا في فوند لوشن مضاد للشيخوخة للبشرة 30 مل', 
+    510.00, 510.00, 'COSMO-MI', 'VEEXIA COSMO',
+    'Anti_Aging_Skin_Rejuvenation', 
+    'anti_aging_day_cream', 
+    'Anti-aging lotion formulated to support skin elasticity and smooth fine lines.', 
+    FALSE
+),
+(
+    113340, 
+    'VEEXIA#ع# TRICHO GROW HAIR WATER SPRAY200ML', 
+    'فيكسيا تريكو جرو بخاخ ماء للشعر 200 مل', 
+    280.00, 280.00, 'COSMO-MI', 'VEEXIA COSMO',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Hydrating hair water spray formulated to refresh and condition hair strands.', 
+    FALSE
+),
+(
+    113342, 
+    'VEEXIA#ع# TRICHO GROW VEE BEARD SERUM 30ML', 
+    'فيكسيا تريكو جرو سيروم للحية 30 مل', 
+    280.00, 280.00, 'COSMO-MI', 'VEEXIA COSMO',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Beard conditioning and strengthening serum formulated for facial hair care.', 
+    FALSE
+),
+(
+    22015, 
+    'VEEXIA#ع# TRICHO GROW VEE SHAMP HAIR LOSS 200ML', 
+    'فيكسيا تريكو جرو شامبو مضاد لتساقط الشعر 200 مل', 
+    310.00, 310.00, 'COSMO-MI', 'VEEXIA COSMO',
+    'Hair_Scalp_Care', 
+    'anti_hair_loss_shampoo', 
+    'Anti-hair loss cleansing shampoo formulated to fortify roots and reduce shedding.', 
+    FALSE
+),
+(
+    118116, 
+    'VEEXIA#ع# TRICHO GROW VEE SHAMPO ANTI DANDRUFF 20', 
+    'فيكسيا تريكو جرو شامبو مضاد للقشرة للشعر 200 مل', 
+    350.00, 350.00, 'COSMO-MI', 'VEEXIA COSMO',
+    'Hair_Scalp_Care', 
+    'anti_dandruff_shampoo', 
+    'Anti-dandruff shampoo formulated to cleanse the scalp and control flaking.', 
+    FALSE
+),
+(
+    139658, 
+    'VEEXIA#ع# VEE ALLURE UREA HYDRO CREAM150GMانبوبة', 
+    'فيكسيا في ألور كريم باليوريا مرطب للبشرة 150 جرام', 
+    249.00, 249.00, 'COSMO-MI', 'VEEXIA COSMO',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Urea-enriched hydrating cream formulated to replenish skin moisture and barrier function.', 
+    FALSE
+),
+(
+    113346, 
+    'VEEXIA#ع# VEE ALLURE WHIT CRE SENSITIVE AREA 50ML', 
+    'فيكسيا في ألور كريم مفتح للمناطق الحساسة 50 مل', 
+    540.00, 540.00, 'COSMO-MI', 'VEEXIA COSMO',
+    'Pigmentation_Skin_Tone', 
+    'pigmentation_day_cream', 
+    'Skin-brightening cream formulated for gentle tone evening in sensitive areas.', 
+    FALSE
+),
+(
+    139659, 
+    'VEEXIA#ع# VEE ALLURE CICA CALM CREAM50GMانبوبة', 
+    'فيكسيا في ألور سيكا كريم ملطف للبشرة 50 جرام', 
+    235.00, 235.00, 'COSMO-MI', 'VEEXIA COSMO',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Soothing Cica cream formulated to calm irritation and support barrier repair.', 
+    FALSE
+),
+(
+    99724, 
+    'ANIVAGENE COND PANTHENOL&JOJOBA 125ML', 
+    'أنيفاجين بلسم بالبانثينول والجوجوبا للشعر 125 مل', 
+    465.00, 465.00, 'COSMO-MI', 'اي تو فارما',
+    'Hair_Scalp_Care', 
+    'hair_conditioner_balm', 
+    'Panthenol and jojoba hair conditioner formulated to hydrate and soften hair strands.', 
+    FALSE
+),
+(
+    102713, 
+    'ANIVAGENE EYE LASH SERUM CAPIXYL PANTHENOL10ML', 
+    'أنيفاجين سيروم للرموش بالكايبكسيل والبانثينول 10 مل', 
+    749.00, 749.00, 'COSMO-MI', 'اي تو فارما',
+    'Specialized_Care', 
+    'nail_strengthening_cream', 
+    'Eyelash conditioning serum formulated with Capixyl and Panthenol to fortify lashes.', 
+    FALSE
+),
+(
+    102712, 
+    'ANIVAGENE HAIR MASK REPAIRING125ML', 
+    'أنيفاجين قناع مرمم للشعر 125 مل', 
+    719.00, 719.00, 'COSMO-MI', 'اي تو فارما',
+    'Hair_Scalp_Care', 
+    'repairing_hair_mask', 
+    'Repairing hair mask treatment formulated to restore damaged and weakened hair.', 
+    FALSE
+),
+(
+    139756, 
+    'ANIVAGENE HAIR SERUM FORTIF&ENERGIZ45ML', 
+    'أنيفاجين سيروم مقوي ومنشط للشعر 45 مل', 
+    1500.00, 1500.00, 'COSMO-MI', 'اي تو فارما',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Fortifying and energizing scalp serum formulated to support hair strength and vitality.', 
+    FALSE
+),
+(
+    139757, 
+    'ANIVAGENE HAIR SERUM POST TRANSPLANT45ML', 
+    'أنيفاجين سيروم للشعر بعد الزراعة 45 مل', 
+    1700.00, 1700.00, 'COSMO-MI', 'اي تو فارما',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Post-transplant scalp care serum formulated to nourish and support recovering follicles.', 
+    FALSE
+),
+(
+    141912, 
+    'ANIVAGENE LIGHTEN-EYE INTENSE CARE25ML', 
+    'أنيفاجين كريم مفتح وعناية مكثفة للعين 25 مل', 
+    879.00, 879.00, 'COSMO-MI', 'اي تو فارما',
+    'Specialized_Care', 
+    'eye_contour_care', 
+    'Intensive brightening eye care cream formulated for dark circles and eye area hydration.', 
+    FALSE
+),
+(
+    107064, 
+    'ANIVAGENE LOTION HAIR TONIC WOMAN 125ML', 
+    'أنيفاجين لوشن مقوي للشعر للنساء 125 مل', 
+    749.00, 749.00, 'COSMO-MI', 'اي تو فارما',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Women hair tonic lotion formulated to strengthen hair follicles and reduce thinning.', 
+    FALSE
+),
+(
+    99720, 
+    'ANIVAGENE MAN AMP HAIRFORTIFYING107158 بديل', 
+    'أنيفاجين أمبولات مقوية للشعر للرجال', 
+    35.64, 499.00, 'COSMO-MI', 'اي تو فارما',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Men hair-fortifying scalp ampoules formulated to support hair density and root strength.', 
+    FALSE
+),
+(
+    99722, 
+    'ANIVAGENE MAN SHAM PANTHNOL&CAPIXYL 200M', 
+    'أنيفاجين شامبو بالبانثينول والكايبكسيل للرجال 200 مل', 
+    465.00, 465.00, 'COSMO-MI', 'اي تو فارما',
+    'Hair_Scalp_Care', 
+    'anti_hair_loss_shampoo', 
+    'Men fortifying shampoo formulated with Panthenol and Capixyl to reduce hair thinning.', 
+    FALSE
+),
+(
+    107097, 
+    'ANIVAGENE NUTRI SERUM HAIR NOURISHING 125ML', 
+    'أنيفاجين سيروم مغذي للشعر 125 مل', 
+    649.00, 649.00, 'COSMO-MI', 'اي تو فارما',
+    'Hair_Scalp_Care', 
+    'nourishing_hair_serum', 
+    'Nourishing hair serum formulated to condition and restore softness to hair strands.', 
+    FALSE
+),
+(
+    141910, 
+    'ANIVAGENE OXY-C-GEN CREAM 50ML ANTIOXIDANT', 
+    'أنيفاجين كريم مضاد للأكسدة للبشرة 50 مل', 
+    859.00, 859.00, 'COSMO-MI', 'اي تو فارما',
+    'Anti_Aging_Skin_Rejuvenation', 
+    'antioxidant_radiance_serum', 
+    'Antioxidant skin cream formulated to protect against oxidative stress and boost radiance.', 
+    FALSE
+),
+(
+    104229, 
+    'ANIVAGENE SHAMPOO ANTI-DANDRUFF200ML SLSF', 
+    'أنيفاجين شامبو خالي من السلفات مضاد للقشرة للشعر 200 مل', 
+    479.00, 479.00, 'COSMO-MI', 'اي تو فارما',
+    'Hair_Scalp_Care', 
+    'anti_dandruff_shampoo', 
+    'Sulfate-free anti-dandruff shampoo formulated to purify scalp and reduce flaking.', 
+    FALSE
+),
+(
+    141911, 
+    'ANIVAGENE SUN CARE SPF50 50MLSOLAIRE CREAM', 
+    'أنيفاجين سولير كريم واقي شمس SPF50 بحجم 50 مل', 
+    649.00, 649.00, 'COSMO-MI', 'اي تو فارما',
+    'Sun_Protection', 
+    'facial_sunscreen_cream', 
+    'Broad-spectrum SPF50 solar protection cream formulated for daily UV defense.', 
+    FALSE
+),
+(
+    139760, 
+    'ANIVAGENE U-HYDRA ULTRA NOURISH50ML', 
+    'أنيفاجين يو هيدرا كريم مغذي فائق للبشرة 50 مل', 
+    779.00, 779.00, 'COSMO-MI', 'اي تو فارما',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Ultra-nourishing hydrating cream formulated to replenish and protect dry skin.', 
+    FALSE
+),
+(
+    32276, 
+    'ANIVAGENE VIALS FORTIFY+SHAM WON200MLعرض', 
+    'أنيفاجين عرض أمبولات مقوية وشامبو للنساء 200 مل', 
+    549.00, 549.00, 'COSMO-MI', 'اي تو فارما',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Promotional bundle set containing women fortifying vials and shampoo.', 
+    TRUE
+),
+(
+    99721, 
+    'ANIVAGENE WOMAN AMP KAPILARIN HAIR FORTFY', 
+    'أنيفاجين أمبولات كابيلارين مقوية للشعر للنساء', 
+    35.64, 499.00, 'COSMO-MI', 'اي تو فارما',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Women hair-fortifying scalp ampoules formulated with Kapilarine to strengthen roots.', 
+    FALSE
+),
+(
+    106865, 
+    'ANIVAGENE WOMAN AMP+ WOMEN SHAMPOO 200 ML(?###', 
+    'أنيفاجين أمبولات وشامبو للنساء 200 مل', 
+    499.00, 499.00, 'COSMO-MI', 'اي تو فارما',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Bundle set combining women hair ampoules and shampoo.', 
+    TRUE
+),
+(
+    99723, 
+    'ANIVAGENE WOMAN SHAM PANTHNOL&KAPLARNTHIN200M', 
+    'أنيفاجين شامبو بالبانثينول وكابيلارين للنساء 200 مل', 
+    465.00, 465.00, 'COSMO-MI', 'اي تو فارما',
+    'Hair_Scalp_Care', 
+    'anti_hair_loss_shampoo', 
+    'Women fortifying shampoo formulated with Panthenol and Kapilarine to reduce hair fall.', 
+    FALSE
+),
+(
+    107065, 
+    'ANIVAGENE LOTION HAIR TONIC MAN125ML', 
+    'أنيفاجين لوشن مقوي للشعر للرجال 125 مل', 
+    749.00, 749.00, 'COSMO-MI', 'اي تو فارما',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Men hair tonic lotion formulated to strengthen hair follicles and reduce thinning.', 
+    FALSE
+),
+(
+    141914, 
+    'ANIVAGENE (AC-PRO)ACNE-PRONE SKIN100ML', 
+    'أنيفاجين أك برو مستحضر للبشرة المعرضة لحب الشباب 100 مل', 
+    779.00, 779.00, 'COSMO-MI', 'اي تو فارما',
+    'Acne_Oil_Control', 
+    'acne_spot_treatment', 
+    'Targeted treatment formulated for acne-prone skin to balance sebum and blemishes.', 
+    FALSE
+),
+(
+    141913, 
+    'ANIVAGENE (AT-SOOTH)100ML SKIN BARRIER BALANCE', 
+    'أنيفاجين أت سوث مستحضر لتوازن حاجز البشرة 100 مل', 
+    779.00, 779.00, 'COSMO-MI', 'اي تو فارما',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Soothing barrier-balancing formulation designed to calm sensitive or compromised skin.', 
+    FALSE
+),
+(
+    107158, 
+    'ANIVAGENE AMP FORTFY ENERG FOR HAIR 7X5ML للتساقط', 
+    'أنيفاجين أمبولات مقوية ومنشطة مضادة لتساقط الشعر 7 × 5 مل', 
+    221.43, 1550.00, 'COSMO-MI', 'اي تو فارما',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Energizing and fortifying anti-hair loss scalp ampoules formulated for root vitality.', 
+    FALSE
+),
+(
+    139758, 
+    'ANIVAGENE AQUA-MED PURIFY CLEAN GEL200ML', 
+    'أنيفاجين أكوا ميد جل منظف ومنقي للبشرة 200 مل', 
+    599.00, 599.00, 'COSMO-MI', 'اي تو فارما',
+    'Skin_Cleansing', 
+    'soothing_cleansing_gel', 
+    'Purifying facial cleansing gel formulated to clean and refresh skin.', 
+    FALSE
+),
+(
+    139759, 
+    'ANIVAGENE CLARI-SPOT ANTI-PIGMENT50ML', 
+    'أنيفاجين كلاري سبوت مستحضر مضاد للتصبغات للبشرة 50 مل', 
+    829.00, 829.00, 'COSMO-MI', 'اي تو فارما',
+    'Pigmentation_Skin_Tone', 
+    'anti_pigmentation_serum', 
+    'Anti-pigmentation treatment formulated to target dark spots and uneven skin tone.', 
+    FALSE
+),
+(
+    88991, 
+    'PHARMACERIS (T)BODY SEBOSTATIC GEL #B#', 
+    'فارماسيريس تي جل منظم للدهون للجسم', 
+    130.00, 130.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Acne_Oil_Control', 
+    'acne_spot_treatment', 
+    'Sebostatic body gel formulated to regulate excess oil and blemish-prone body skin.', 
+    FALSE
+),
+(
+    88992, 
+    'PHARMACERIS (T)PURI-SEBOSTATIC-FOAM150ML غسول', 
+    'فارماسيريس تي غسول رغوي منظم للدهون ومنقي للبشرة 150 مل', 
+    210.00, 210.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Acne_Oil_Control', 
+    'acne_cleansing_gel', 
+    'Purifying sebostatic foaming cleanser formulated for oily and acne-prone skin.', 
+    FALSE
+),
+(
+    88990, 
+    'PHARMACERIS (T)SEBO ALMOND(10%)MANDELIC ACID50ML', 
+    'فارماسيريس تي سيبو ألموند بحمض المندليك 10% للبشرة 50 مل', 
+    299.00, 299.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Acne_Oil_Control', 
+    'acne_spot_treatment', 
+    '10% Mandelic acid treatment formulated to refine texture and balance blemish-prone skin.', 
+    FALSE
+),
+(
+    106032, 
+    'PHARMACERIS (T)SPF15 OCTOPIROX SOOTH FACE CRM30ML', 
+    'فارماسيريس تي كريم ملطف للوجه بالأوكتوبيروكس SPF15 بحجم 30 مل', 
+    230.00, 230.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Soothing facial cream with Octopirox and SPF15 formulated for seborrheic/blemish-prone skin.', 
+    FALSE
+),
+(
+    88989, 
+    'PHARMACERIS (T)SPF30SEBOMATT MIOSTATIC CREAM50ML#B', 
+    'فارماسيريس تي كريم مطفئ للمعان ومنظم للدهون SPF30 بحجم 50 مل', 
+    239.00, 239.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Acne_Oil_Control', 
+    'acne_spot_treatment', 
+    'Mattifying and sebum-regulating SPF30 cream formulated for oily/acne-prone skin.', 
+    FALSE
+),
+(
+    93862, 
+    'PHARMACERIS (W) WHITINING FOAM CLEANSING 150ML', 
+    'فارماسيريس دبليو غسول رغوي مفتح للبشرة 150 مل', 
+    230.00, 230.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Pigmentation_Skin_Tone', 
+    'brightening_cleansing_gel', 
+    'Brightening foaming facial cleanser formulated to cleanse and even skin tone.', 
+    FALSE
+),
+(
+    93863, 
+    'PHARMACERIS (W) WHITINING TONER200ML', 
+    'فارماسيريس دبليو تونر مفتح للبشرة 200 مل', 
+    250.00, 250.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Pigmentation_Skin_Tone', 
+    'brightening_cleansing_gel', 
+    'Brightening facial toner formulated to refresh skin and support tone uniformity.', 
+    FALSE
+),
+(
+    93865, 
+    'PHARMACERIS (W) WHITNING MARKCORRECTIVE-PP3X4ML', 
+    'فارماسيريس دبليو مصحح آثار التصبغات للبشرة 3 × 4 مل', 
+    83.33, 250.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Pigmentation_Skin_Tone', 
+    'anti_pigmentation_serum', 
+    'Targeted dark-mark corrective treatment formulated to fade hyperpigmentation spots.', 
+    FALSE
+),
+(
+    103855, 
+    'PHARMACERIS (W)INTENSIV WHITNIN NIGHT CRMALBU30M', 
+    'فارماسيريس دبليو كريم ليلي مكثف مفتح للبشرة 30 مل', 
+    379.00, 379.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Pigmentation_Skin_Tone', 
+    'anti_pigmentation_serum', 
+    'Intensive overnight brightening cream formulated to reduce dark spots and even complexion.', 
+    FALSE
+),
+(
+    23182, 
+    'PHARMACERIS## (T)NORMALIZING FACE TONER200M', 
+    'فارماسيريس تي تونر موازن للوجه 200 مل', 
+    230.00, 230.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Acne_Oil_Control', 
+    'acne_cleansing_gel', 
+    'Normalizing facial toner formulated for oily and blemish-prone skin balance.', 
+    FALSE
+),
+(
+    98639, 
+    'PHARMACERIS##(H)STIMUPURIN SHAM GROWTH250M للتساقط', 
+    'فارماسيريس إتش ستيبيورين شامبو محفز لنمو الشعر 250 مل', 
+    219.00, 219.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Hair_Scalp_Care', 
+    'anti_hair_loss_shampoo', 
+    'Growth-stimulating shampoo formulated to strengthen hair and reduce hair loss.', 
+    FALSE
+),
+(
+    93864, 
+    'PHARMACERIS##(W)SPF15WHITNING EYE CREAM15ML', 
+    'فارماسيريس دبليو كريم مفتح للعين SPF15 بحجم 15 مل', 
+    229.00, 229.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Specialized_Care', 
+    'eye_contour_care', 
+    'Brightening eye contour cream with SPF15 formulated to reduce dark circles.', 
+    FALSE
+),
+(
+    102082, 
+    'PHARMACERIS##(W)TRIPL ACTN DAY CRMSPF50ALBUCIN30M', 
+    'فارماسيريس دبليو كريم نهاري ثلاثي المفعول مفتح SPF50 بحجم 30 مل', 
+    375.00, 375.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Pigmentation_Skin_Tone', 
+    'pigmentation_day_cream', 
+    'Triple-action brightening day cream with SPF50 protection for uneven skin tone.', 
+    FALSE
+),
+(
+    93867, 
+    'PHARMACERIS##(W)WHITINING 5 VIT C 30ML', 
+    'فارماسيريس دبليو سيروم مفتح بفيتامين سي للبشرة 30 مل', 
+    359.00, 359.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Pigmentation_Skin_Tone', 
+    'anti_pigmentation_serum', 
+    'Vitamin C brightening serum formulated to illuminate skin and even tone.', 
+    FALSE
+),
+(
+    103348, 
+    'PHARMACERIS(E)EMOLLIENT BARRIER FACE&BODY75M#C#', 
+    'فارماسيريس إي كريم مرطب ومقوي لحاجز البشرة للوجه والجسم 75 مل', 
+    160.00, 160.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Emollient barrier cream for face and body formulated to hydrate and soothe dry skin.', 
+    FALSE
+),
+(
+    33334, 
+    'PHARMACERIS(S)CHILD CREFACE&BOD125M(1+1)', 
+    'فارماسيريس إس كريم للأطفال للوجه والجسم عرض 1+1 بحجم 125 مل', 
+    149.50, 299.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Promotional double bundle (1+1) of children face and body cream.', 
+    TRUE
+),
+(
+    29715, 
+    'PHARMACERIS(S)FACE CREAMSPF50 50M(1+1)FREE', 
+    'فارماسيريس إس كريم واقي شمس للوجه SPF50 عرض 1+1 بحجم 50 مل', 
+    249.00, 249.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Promotional double bundle (1+1 free) of SPF50 facial sunscreen cream.', 
+    TRUE
+),
+(
+    8891, 
+    'PHARMACERIS(S)HYDRO SPF50 BODY LOTION150M(1+1)FREE', 
+    'فارماسيريس إس هيدرو لوشن واقي شمس للجسم SPF50 عرض 1+1 بحجم 150 مل', 
+    300.00, 300.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Promotional double bundle (1+1 free) of SPF50 body sunscreen lotion.', 
+    TRUE
+),
+(
+    99670, 
+    'PHARMACERIS (H) PURIN SHAMP DRY ANTIDAND #C#ليدي', 
+    'فارماسيريس إتش بيورين شامبو مضاد للقشرة الجافة للشعر', 
+    160.00, 160.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Hair_Scalp_Care', 
+    'anti_dandruff_shampoo', 
+    'Anti-dandruff shampoo formulated for dry dandruff and scalp comfort.', 
+    FALSE
+),
+(
+    98640, 
+    'PHARMACERIS (H) STIMULINUM COND HAIRGRWTH150ML', 
+    'فارماسيريس إتش ستيولينوم بلسم محفز لنمو الشعر 150 مل', 
+    279.00, 279.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Hair_Scalp_Care', 
+    'hair_conditioner_balm', 
+    'Hair-growth stimulating conditioner formulated to strengthen and soften hair.', 
+    FALSE
+),
+(
+    103854, 
+    'PHARMACERIS (H)KERATIN SHAM HAIR&SCALP250MLاحمر', 
+    'فارماسيريس إتش شامبو بالكيراتين للشعر وفروة الرأس 250 مل', 
+    225.00, 225.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Hair_Scalp_Care', 
+    'nourishing_hair_shampoo', 
+    'Keratin shampoo formulated to cleanse and reinforce hair and scalp fibers.', 
+    FALSE
+),
+(
+    100680, 
+    'PHARMACERIS (H)SEBOPURIN SHAMP HAIR250MLSLSFاخضر', 
+    'فارماسيريس إتش سيبوبيورين شامبو خالي من السلفات للشعر 250 مل', 
+    250.00, 250.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Hair_Scalp_Care', 
+    'anti_dandruff_shampoo', 
+    'Sulfate-free purifying shampoo formulated for oily scalp and dandruff control.', 
+    FALSE
+),
+(
+    104091, 
+    'PHARMACERIS (H)SENSITON MICELAR MOIS SHAM250ML', 
+    'فارماسيريس إتش سينسيتون شامبو ميسلار مرطب للشعر 250 مل', 
+    225.00, 225.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Hair_Scalp_Care', 
+    'moisturizing_hair_shampoo', 
+    'Gentle micellar moisturizing shampoo formulated for sensitive scalp and hair.', 
+    FALSE
+),
+(
+    106029, 
+    'PHARMACERIS (H)STIMUCLARIS SHAM250M ابيض بازرق', 
+    'فارماسيريس إتش ستيوكلاريس شامبو للشعر 250 مل', 
+    300.00, 300.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Hair_Scalp_Care', 
+    'anti_dandruff_shampoo', 
+    'Clarifying scalp shampoo formulated to purify and support scalp balance.', 
+    FALSE
+),
+(
+    99431, 
+    'PHARMACERIS (H)STIMUFORTEN SPRAY125Mسبراي تساقط', 
+    'فارماسيريس إتش ستيوفورتين بخاخ مضاد لتساقط الشعر 125 مل', 
+    450.00, 450.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Anti-hair loss scalp spray formulated to reduce thinning and support hair density.', 
+    FALSE
+),
+(
+    38463, 
+    'PHARMACERIS (H)STIMUPEEL CLEANSING PEEL 125ML', 
+    'فارماسيريس إتش ستيوبييل مقشر منظف لفروة الرأس 125 مل', 
+    349.00, 349.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Hair_Scalp_Care', 
+    'scalp_treatment_leave_in', 
+    'Exfoliating and cleansing scalp peel formulated to remove buildup and flakes.', 
+    FALSE
+),
+(
+    36770, 
+    'PHARMACERIS (S) DRY OIL SPF50 200ML(1+1)FREE', 
+    'فارماسيريس إس زيت جاف واقي شمس SPF50 عرض 1+1 بحجم 200 مل', 
+    350.00, 350.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Promotional double bundle (1+1 free) of SPF50 dry oil sunscreen.', 
+    TRUE
+),
+(
+    105173, 
+    'PHARMACERIS (S)+6MONTH FACE&BODY CRM SPF50(33334)', 
+    'فارماسيريس إس كريم واقي شمس للوجه والجسم للأطفال +6 أشهر SPF50', 
+    255.00, 255.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Sun_Protection', 
+    'kids_sunscreen_spray', 
+    'SPF50 face and body sunscreen cream formulated for babies and children aged 6+ months.', 
+    FALSE
+),
+(
+    105172, 
+    'PHARMACERIS (S)HYDRO BODY LOTION SPF50 150 (8891)', 
+    'فارماسيريس إس هيدرو لوشن واقي شمس للجسم SPF50 بحجم 150 مل', 
+    300.00, 300.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Sun_Protection', 
+    'body_sunscreen_lotion', 
+    'Hydrating SPF50 body sunscreen lotion providing broad-spectrum UV protection.', 
+    FALSE
+),
+(
+    105171, 
+    'PHARMACERIS (S)HYDRO-LIPID FACE CRM SPF50 50ML', 
+    'فارماسيريس إس هيدرو ليبيد كريم واقي شمس للوجه SPF50 بحجم 50 مل', 
+    235.00, 235.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Sun_Protection', 
+    'facial_sunscreen_cream', 
+    'Hydro-lipid SPF50 facial sunscreen cream offering sun protection and moisture support.', 
+    FALSE
+),
+(
+    105174, 
+    'PHARMACERIS (S)MINERAL FILTER FACE (+0M) SPF5050M', 
+    'فارماسيريس إس فلتر معدني كريم واقي شمس للوجه SPF50 بحجم 50 مل', 
+    299.00, 299.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Sun_Protection', 
+    'facial_sunscreen_cream', 
+    'Mineral filter SPF50 facial sunscreen cream formulated for sensitive and infant skin (+0M).', 
+    FALSE
+),
+(
+    106033, 
+    'PHARMACERIS (T) CLEANSING FACE GEL 190ML', 
+    'فارماسيريس تي جل منظف للوجه 190 مل', 
+    209.00, 209.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Acne_Oil_Control', 
+    'acne_cleansing_gel', 
+    'Purifying facial cleansing gel formulated for oily and acne-prone skin.', 
+    FALSE
+),
+(
+    102866, 
+    'PHARMACERIS (T) NORMALIZING REFIN ANTIACNESPF20', 
+    'فارماسيريس تي مستحضر موازن مضاد لحب الشباب SPF20', 
+    179.00, 179.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Acne_Oil_Control', 
+    'acne_spot_treatment', 
+    'Normalizing anti-acne treatment with SPF20 formulated to refine oily skin.', 
+    FALSE
+),
+(
+    28072, 
+    'PHARMACERIS (T) RETINOL NIGHT CREAM 40ML', 
+    'فارماسيريس تي كريم ليلي بالريتينول للبشرة 40 مل', 
+    399.00, 399.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Acne_Oil_Control', 
+    'acne_spot_treatment', 
+    'Overnight retinol cream formulated to target blemishes and improve blemish-prone skin.', 
+    FALSE
+),
+(
+    88993, 
+    'PHARMACERIS (T) SEBO MICELLAR SOLUTION 200ML', 
+    'فارماسيريس تي سيبو محلول ميسلار منظف للبشرة 200 مل', 
+    199.00, 199.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Skin_Cleansing', 
+    'micellar_cleansing_water', 
+    'Purifying micellar cleansing solution formulated for oily and acne-prone skin.', 
+    FALSE
+),
+(
+    88994, 
+    'PHARMACERIS (T) T-ZONE SEBO ALMOND CLARIS3 190ML', 
+    'فارماسيريس تي سيبو ألموند كلاريس لمنطقة T-Zone للبشرة 190 مل', 
+    320.00, 320.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Acne_Oil_Control', 
+    'acne_spot_treatment', 
+    'Almond acid T-zone treatment formulated to control shine and blemishes.', 
+    FALSE
+),
+(
+    105169, 
+    'PHARMACERIS ## (F) MATTIFYING TANNED (03) SPF25 30', 
+    'فارماسيريس إف فاونديشن مطفئ للمعان درجة 03 SPF25 بحجم 30 مل', 
+    299.00, 299.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Tinted cosmetic foundation product outside core cosmeceutical treatment scope.', 
+    TRUE
+),
+(
+    105170, 
+    'PHARMACERIS ## (S) DRY OIL SPF 50 200ML', 
+    'فارماسيريس إس زيت جاف واقي شمس SPF50 بحجم 200 مل', 
+    325.00, 325.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Sun_Protection', 
+    'sunscreen_spray_mist', 
+    'Dry oil SPF50 sun protection formula for non-greasy skin defense.', 
+    FALSE
+),
+(
+    93866, 
+    'PHARMACERIS ## (W) WHITINING SERUM MELA 30ML', 
+    'فارماسيريس دبليو سيروم ميلا مفتح للبشرة 30 مل', 
+    379.00, 379.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Pigmentation_Skin_Tone', 
+    'anti_pigmentation_serum', 
+    'Skin-brightening serum formulated to reduce hyperpigmentation and even tone.', 
+    FALSE
+),
+(
+    25380, 
+    'PHARMACERIS (A) A&E SENSILIX CONCENTRATE 30ML', 
+    'فارماسيريس إيه سينسيليكس مركز فيتامين أ وهـ للبشرة 30 مل', 
+    399.00, 399.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Vitamin A and E concentrate formulated to soothe and support sensitive skin barrier.', 
+    FALSE
+),
+(
+    1577, 
+    'PHARMACERIS (A) ULTRA SENSILINUM CREAM 30ML #B#', 
+    'فارماسيريس إيه ألترا سينسيلينوم كريم للبشرة الحساسة 30 مل', 
+    260.00, 260.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Soothing ultra-sensitive skin cream formulated to calm reactivity and hydrate barrier.', 
+    FALSE
+),
+(
+    1579, 
+    'PHARMACERIS (A)OPTI SENSILINUM EYE CREAM 15ML', 
+    'فارماسيريس إيه أوبتي سينسيلينوم كريم للعين 15 مل', 
+    275.00, 275.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Specialized_Care', 
+    'eye_contour_care', 
+    'Soothing eye cream formulated for sensitive eye contour skin.', 
+    FALSE
+),
+(
+    1571, 
+    'PHARMACERIS (A)SENSILINUM FACE FOAM150M', 
+    'فارماسيريس إيه سينسيلينوم فوم منظف للوجه 150 مل', 
+    239.00, 239.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Skin_Cleansing', 
+    'soothing_cleansing_gel', 
+    'Gentle foaming facial cleanser formulated for sensitive and reactive skin.', 
+    FALSE
+),
+(
+    106954, 
+    'PHARMACERIS (E) EMOTOPIC SHOWER GEL&BODY 400#B#', 
+    'فارماسيريس إي إيموتوبيك جل استحمام للجسم 400 مل', 
+    259.00, 259.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Skin_Cleansing', 
+    'lipid_replenishing_cleanser', 
+    'Emollient shower and body wash formulated for dry and atopically prone skin.', 
+    FALSE
+),
+(
+    104638, 
+    'PHARMACERIS (E)LIPID-REPLENISH BODYBALM 190M', 
+    'فارماسيريس إي بلسم مجدد للدهون للجسم 190 مل', 
+    265.00, 265.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Lipid-replenishing body balm formulated to restore moisture and soothe dry skin.', 
+    FALSE
+),
+(
+    104093, 
+    'PHARMACERIS (E)LIPID-REPLENISH BODYBALM400L', 
+    'فارماسيريس إي بلسم مجدد للدهون للجسم 400 مل', 
+    350.00, 350.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Large-size lipid-replenishing body balm for intensive dry skin barrier support.', 
+    FALSE
+),
+(
+    103346, 
+    'PHARMACERIS (E)REPLENISHING FORMULA 3IN1 500M', 
+    'فارماسيريس إي تركيبة مجددة للبشرة 3 في 1 بحجم 500 مل', 
+    425.00, 425.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    '3-in-1 lipid-replenishing formula for dry and barrier-compromised skin.', 
+    FALSE
+),
+(
+    103347, 
+    'PHARMACERIS (E)SPECIAL LIPID-REPLENISH CREAM75ML', 
+    'فارماسيريس إي كريم خاص مجدد للدهون للبشرة 75 مل', 
+    145.00, 145.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Skin_Moisturization_Barrier', 
+    'barrier_repair_hydrator', 
+    'Special lipid-replenishing cream formulated to hydrate and repair dry skin patches.', 
+    FALSE
+),
+(
+    91566, 
+    'PHARMACERIS (F) MAT FOUND (02)NATURALSPF25 30M #B#', 
+    'فارماسيريس إف فاونديشن مطفئ للمعان درجة 02 ناتشورال SPF25 بحجم 30 مل', 
+    335.00, 335.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Tinted cosmetic foundation product outside core cosmeceutical treatment scope.', 
+    TRUE
+),
+(
+    102751, 
+    'PHARMACERIS (F) SPF50 (01) IVORYF-FLUID30ML #B#', 
+    'فارماسيريس إف فلويد درجة 01 أيفوري SPF50 بحجم 30 مل', 
+    319.00, 319.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Sun_Protection', 
+    'tinted_facial_sunscreen', 
+    'Tinted SPF50 fluid in shade Ivory providing high sun defense and coverage.', 
+    FALSE
+),
+(
+    91565, 
+    'PHARMACERIS (F)LIGHT(01)SPF25 MAT FOUND30ML #C#', 
+    'فارماسيريس إف فاونديشن مطفئ للمعان لايت درجة 01 SPF25 بحجم 30 مل', 
+    299.00, 299.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'NEEDS_REVIEW', 
+    'NEEDS_REVIEW', 
+    'Tinted cosmetic foundation product outside core cosmeceutical treatment scope.', 
+    TRUE
+),
+(
+    102752, 
+    'PHARMACERIS (F)SPF50(02)SAND FLUIDE30ML', 
+    'فارماسيريس إف فلويد درجة 02 ساند SPF50 بحجم 30 مل', 
+    350.00, 350.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Sun_Protection', 
+    'tinted_facial_sunscreen', 
+    'Tinted SPF50 fluid in shade Sand providing broad-spectrum UV protection.', 
+    FALSE
+),
+(
+    98638, 
+    'PHARMACERIS (H) NUTRIMELIN SHAM HONEY DRY اصفر', 
+    'فارماسيريس إتش نوتريميلين شامبو بالعسل للشعر الجاف', 
+    180.00, 180.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Hair_Scalp_Care', 
+    'moisturizing_hair_shampoo', 
+    'Honey-enriched moisturizing shampoo formulated for dry hair strands.', 
+    FALSE
+),
+(
+    97821, 
+    'PHARMACERIS (H) PURIN SHAM OIL HAIR DAND ازرق #B#', 
+    'فارماسيريس إتش بيورين شامبو للشعر الدهني والقشرة', 
+    160.00, 160.00, 'COSMO-MEI', 'مالتي تريد للتجارة',
+    'Hair_Scalp_Care', 
+    'anti_dandruff_shampoo', 
+    'Purifying shampoo formulated for oily scalp and dandruff control.', 
+    FALSE
+),
+INSERT INTO cosmeceutical_product_classification_full (
+    code, name_en, name_ar, price_1, price_2, category, supplier,
+    domain, subcategory, reason, review_required
+) VALUES
+(
+    76668, 
+    'MAYBELLINE(70)SUPER STAY MATTE INK تستر', 
+    'ميبيلين سوبر ستاي مات إنك أحمر شفاه سائل درجة 70 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 70) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    27469, 
+    'MAYBELLINE(75)SUPER STAY INK CRAYON4423 تستر', 
+    'ميبيلين سوبر ستاي إنك كرايون قلم أحمر شفاه درجة 75 تستر', 
+    20.00, 20.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'lip_crayon_tester', 
+    'Lip crayon retail tester (shade 75) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    76665, 
+    'MAYBELLINE(75)SUPER STAY MATTE INK تستر', 
+    'ميبيلين سوبر ستاي مات إنك أحمر شفاه سائل درجة 75 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 75) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    76666, 
+    'MAYBELLINE(80)SUPER STAY MATTE INK تستر', 
+    'ميبيلين سوبر ستاي مات إنك أحمر شفاه سائل درجة 80 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 80) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    143345, 
+    'MAYBELLINE(802) BUBBLE COLOSAL MASCARA BLACK', 
+    'ميبيلين بابل كولوسال ماسكارا سوداء درجة 802', 
+    560.00, 560.00, 'Mascara0', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'mascara', 
+    'Black mascara (shade 802) for eye makeup outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    143346, 
+    'MAYBELLINE(802)BUBBLE COLOSAL تستر MASCARA BLACK', 
+    'ميبيلين بابل كولوسال ماسكارا سوداء درجة 802 تستر', 
+    20.00, 20.00, 'Mascara0', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'mascara_tester', 
+    'Black mascara retail tester (shade 802) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    51942, 
+    'MAYBELLINE(8778)MASTER BROW DEEP BROWN تستر', 
+    'ميبيلين ماستر براو مصحح حواجب بني غامق تستر', 
+    20.00, 20.00, 'NA', 'MAYBELLINE',
+    'Color_Cosmetics_Brows', 
+    'brow_product_tester', 
+    'Deep brown brow product retail tester outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    86473, 
+    'MAYBELLINE(911)TATTOO LINER PENCIL BOLD BROWN تستر', 
+    'ميبيلين تاتو لاينر قلم تحديد بني جريء درجة 911 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'eyeliner_pencil_tester', 
+    'Bold brown eyeliner pencil retail tester (shade 911) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    88627, 
+    'MAYBELLINE(921)TATTOO LINER PENCIL DEEP TEAL تستر', 
+    'ميبيلين تاتو لاينر قلم تحديد أزرق مخضر غامق درجة 921 تستر', 
+    20.00, 20.00, 'NA', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'eyeliner_pencil_tester', 
+    'Deep teal eyeliner pencil retail tester (shade 921) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    72317, 
+    'MAYBELLINE(9254) MASTER FIX LOOSE POWDER تستر', 
+    'ميبيلين ماستر فيكس بودرة سائبة تثبيت تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'loose_setting_powder_tester', 
+    'Loose setting powder retail tester outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    89192, 
+    'MAYBELLINE(9847) MASCARA BLACK VOLUME EXPRESCOL', 
+    'ميبيلين فوليوم إكسبريس كولوسال ماسكارا سوداء', 
+    335.00, 335.00, 'Mascara0', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'mascara', 
+    'Black volumizing mascara for eye makeup outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    83798, 
+    'MAYBELLINE102 FIT ME FOUNDATION تستر (FAIR IVORY)', 
+    'ميبيلين فيت مي فاونديشن فير أيفوري درجة 102 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation_tester', 
+    'Foundation retail tester (Fair Ivory 102) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    105598, 
+    'MAYBELLINE120 CONCEALER AGE REWIND 6ML تستر', 
+    'ميبيلين إيج ريوايند كونسيلر درجة 120 تستر 6 مل', 
+    20.00, 20.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'concealer_tester', 
+    'Concealer retail tester (shade 120, 6 ml) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    35077, 
+    'MAYBELLINE1390)FIT ME SPF20LUMINOUS SMOOTH30ML تستر', 
+    'ميبيلين فيت مي فاونديشن لومينوس سموث SPF20 تستر 30 مل', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation_tester', 
+    'Luminous foundation retail tester (SPF 20, 30 ml) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    81584, 
+    'MAYBELLINE245 FIT ME FOUNDTION(CLASSIC BEIGE) تستر', 
+    'ميبيلين فيت مي فاونديشن كلاسيك بيج درجة 245 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation_tester', 
+    'Foundation retail tester (Classic Beige 245) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    82674, 
+    'MAYBELLINE45PLUM FIT ME(1622) تستر', 
+    'ميبيلين فيت مي بلوم درجة 45 تستر', 
+    1.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'cosmetic_shade_tester', 
+    'Cosmetic shade tester (Plum 45) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    89896, 
+    'MAYBELLINE625MASCARA WATERPROOF VOLUM COLOSAI', 
+    'ميبيلين فوليوم كولوسال ماسكارا مقاومة للماء درجة 625 تستر', 
+    20.00, 20.00, 'Mascara0', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'waterproof_mascara_tester', 
+    'Waterproof volumizing mascara tester (shade 625) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    86474, 
+    'MAYBELLINE932TATTOO LINER PENCIL INTENSE GREEN تستر', 
+    'ميبيلين تاتو لاينر قلم تحديد أخضر مكثف درجة 932 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'eyeliner_pencil_tester', 
+    'Intense green eyeliner pencil retail tester (shade 932) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    76883, 
+    'MAYBELLINE(18)FIT ME CONCEALER تستر', 
+    'ميبيلين فيت مي كونسيلر درجة 18 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'concealer_tester', 
+    'Concealer retail tester (shade 18) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    3000, 
+    'MAYBELLINE(180)SUPER STAY MATTE INK821 تستر', 
+    'ميبيلين سوبر ستاي مات إنك أحمر شفاه سائل درجة 180 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 180) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    42651, 
+    'MAYBELLINE(250)CITY BRONZE BRONZE &CONTOUR تستر', 
+    'ميبيلين سيتي برونز برونزر وكونتور درجة 250 تستر', 
+    20.00, 20.00, 'Compact P', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'bronzer_contour_tester', 
+    'Bronzer and contour retail tester (shade 250) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    50473, 
+    'MAYBELLINE(30)FACE STUDIO PRIMER ANTIشتر', 
+    'ميبيلين فيس ستوديو برايمر درجة 30 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Makeup_Prep_Setting', 
+    'face_primer_tester', 
+    'Face makeup primer retail tester (shade 30) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    120727, 
+    'MAYBELLINE(35) SUPER STAY (VINYL) INKتستر', 
+    'ميبيلين سوبر ستاي فاينيل إنك أحمر شفاه سائل درجة 35 تستر', 
+    20.00, 20.00, 'NA', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Vinyl liquid lipstick retail tester (shade 35) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    6978, 
+    'MAYBELLINE(3694) SPRAYLASTING FIX100ML تستر مثبت', 
+    'ميبيلين لاستينج فيكس بخاخ مثبت مكياج تستر 100 مل', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Makeup_Prep_Setting', 
+    'setting_spray_tester', 
+    'Makeup setting spray retail tester (100 ml) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    48630, 
+    'MAYBELLINE(430)THE CITY MINI PALET DOWNTOWN تستر', 
+    'ميبيلين ذا سيتي ميني باليت ظلال عيون داون تاون درجة 430 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'eyeshadow_palette_tester', 
+    'Eyeshadow mini palette retail tester (Downtown 430) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    76885, 
+    'MAYBELLINE(450)THE CITY MINI PALETTE GRAFFITIتستر', 
+    'ميبيلين ذا سيتي ميني باليت ظلال عيون جرافيتي درجة 450 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'eyeshadow_palette_tester', 
+    'Eyeshadow mini palette retail tester (Graffiti 450) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    41601, 
+    'MAYBELLINE(50)SUPER STAY MATTE INKتستر', 
+    'ميبيلين سوبر ستاي مات إنك أحمر شفاه سائل درجة 50 تستر', 
+    20.00, 20.00, 'New Entry', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 50) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    33146, 
+    'MAYBELLINE(5470)FIT ME SPF20MATTE PORELESS30ML تستر', 
+    'ميبيلين فيت مي فاونديشن مات بورليس SPF20 تستر 30 مل', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation_tester', 
+    'Matte foundation retail tester (SPF 20, 30 ml) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    83678, 
+    'MAYBELLINE(55)BERRY FIT ME BLUSHتستر', 
+    'ميبيلين فيت مي بلاشر أحمر خدود بيري درجة 55 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'blush_tester', 
+    'Blush retail tester (Berry 55) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    76663, 
+    'MAYBELLINE(55)SUPER STAR MATTE INKتستر', 
+    'ميبيلين سوبر ستاي مات إنك أحمر شفاه سائل درجة 55 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 55) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    138858, 
+    'MAYBELLINE(65)SUPER STAY LIP MATTE INK', 
+    'ميبيلين سوبر ستاي ليب مات إنك أحمر شفاه سائل درجة 65', 
+    685.00, 685.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick', 
+    'Liquid matte lipstick (shade 65) for lip color outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    141492, 
+    'MAYBELLINE(70)SUPER STAY MATTE INK', 
+    'ميبيلين سوبر ستاي مات إنك أحمر شفاه سائل درجة 70', 
+    690.00, 690.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick', 
+    'Liquid matte lipstick (shade 70) for lip color outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    84718, 
+    'MAYBELLINE(01)LIGHT CONCEALER ANTI-AGEتستر', 
+    'ميبيلين إنتي إيج كونسيلر لايت درجة 01 تستر', 
+    1.00, 20.00, 'Mascara0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'concealer_tester', 
+    'Concealer retail tester (Light 01) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    47595, 
+    'MAYBELLINE(02)NUDE CONCEALER AGEتستر', 
+    'ميبيلين إيج كونسيلر نيود درجة 02 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'concealer_tester', 
+    'Concealer retail tester (Nude 02) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    46037, 
+    'MAYBELLINE(02)XPRESS BROW(M)BROWN PENCILتستر', 
+    'ميبيلين إكسبريس براو قلم حواجب بني درجة 02 تستر', 
+    20.00, 20.00, 'Facial Sup', 'MAYBELLINE',
+    'Color_Cosmetics_Brows', 
+    'brow_pencil_tester', 
+    'Brown brow pencil retail tester (shade 02) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    45866, 
+    'MAYBELLINE(04)HONEY CONCEALER AGE تستر', 
+    'ميبيلين إيج كونسيلر هوني درجة 04 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'concealer_tester', 
+    'Concealer retail tester (Honey 04) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    84818, 
+    'MAYBELLINE(05) BRIGHT CONCEALER ANTI-AGE(946)تستر', 
+    'ميبيلين إنتي إيج كونسيلر برايت درجة 05 تستر', 
+    1.00, 20.00, 'Mascara0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'concealer_tester', 
+    'Concealer retail tester (Bright 05) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    47596, 
+    'MAYBELLINE(06) CONCEALER AGEتستر', 
+    'ميبيلين إيج كونسيلر درجة 06 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'concealer_tester', 
+    'Concealer retail tester (shade 06) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    77972, 
+    'MAYBELLINE(07)SAND CONCEALAR ANTI-AGE تستر', 
+    'ميبيلين إنتي إيج كونسيلر ساند درجة 07 تستر', 
+    1.00, 20.00, 'Mascara0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'concealer_tester', 
+    'Concealer retail tester (Sand 07) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    78417, 
+    'MAYBELLINE(08)BUFF CONCEALER ANTI-AGE65193 تستر', 
+    'ميبيلين إنتي إيج كونسيلر باف درجة 08 تستر', 
+    20.00, 20.00, 'Mascara0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'concealer_tester', 
+    'Concealer retail tester (Buff 08) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    142333, 
+    'MAYBELLINE(115)CONCEALER AGE REWIND', 
+    'ميبيلين إيج ريوايند كونسيلر درجة 115', 
+    670.00, 670.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'concealer', 
+    'Concealer (shade 115) for face coverage outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    142135, 
+    'MAYBELLINE(115)CONCEALER AGE REWINDتستر', 
+    'ميبيلين إيج ريوايند كونسيلر درجة 115 تستر', 
+    20.00, 20.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'concealer_tester', 
+    'Concealer retail tester (shade 115) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    88628, 
+    'MAYBELLINE(117)SUPER STAY MATTE INK2048 تستر', 
+    'ميبيلين سوبر ستاي مات إنك أحمر شفاه سائل درجة 117 تستر', 
+    20.00, 20.00, 'NA', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 117) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    106875, 
+    'MAYBELLINE(135)SUPER STAY MATTE INKتستر', 
+    'ميبيلين سوبر ستاي مات إنك أحمر شفاه سائل درجة 135 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 135) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    76884, 
+    'MAYBELLINE(15)FIT ME BLUSH NUDE1653 تستر', 
+    'ميبيلين فيت مي بلاشر نيود درجة 15 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'blush_tester', 
+    'Blush retail tester (Nude 15) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    76726, 
+    'MAYBELLINE(16)FIT ME 1381 تستر', 
+    'ميبيلين فيت مي درجة 16 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'cosmetic_shade_tester', 
+    'Fit Me shade tester (shade 16) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    103860, 
+    'MAYBELLINE(160)SUPER STAY MATTE INK784 تستر', 
+    'ميبيلين سوبر ستاي مات إنك أحمر شفاه سائل درجة 160 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 160) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    104591, 
+    'MAYBELLINE(165)SUPER STAY MATTE INKتستر', 
+    'ميبيلين سوبر ستاي مات إنك أحمر شفاه سائل درجة 165 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 165) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    104704, 
+    'MAYBELLINE(170)SUPER STAY MATTE INK807 تستر', 
+    'ميبيلين سوبر ستاي مات إنك أحمر شفاه سائل درجة 170 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 170) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    105753, 
+    'MAYBELLINE(175)SUPER STAYMATTE INK814 تستر', 
+    'ميبيلين سوبر ستاي مات إنك أحمر شفاه سائل درجة 175 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 175) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    88880, 
+    'MAYBELLINE FIT ME BLUSHER 320 DEEP PINK تستر', 
+    'ميبيلين فيت مي بلاشر ديب بينك درجة 320 تستر', 
+    20.00, 20.00, 'Bleacher0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'blush_tester', 
+    'Blush retail tester (Deep Pink 320) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    102583, 
+    'MAYBELLINE FIT ME MATTE (105) FOUNDATION 30 ML', 
+    'ميبيلين فيت مي فاونديشن مات درجة 105 بحجم 30 مل', 
+    555.00, 555.00, 'Bleacher0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation', 
+    'Matte foundation (shade 105, 30 ml) for face makeup outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    34392, 
+    'MAYBELLINE FIT ME PRIMER SPF20 MATTE PORELESS 30ML', 
+    'ميبيلين فيت مي برايمر مات بورليس SPF20 بحجم 30 مل', 
+    485.00, 485.00, 'Other Body', 'MAYBELLINE',
+    'Makeup_Prep_Setting', 
+    'face_primer', 
+    'Matte poreless face primer (SPF 20, 30 ml) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    101802, 
+    'MAYBELLINE FIT ME120 FOUNDATION(CLASSIC IVORY)تستر', 
+    'ميبيلين فيت مي فاونديشن كلاسيك أيفوري درجة 120 تستر', 
+    20.00, 20.00, 'Bleacher0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation_tester', 
+    'Foundation retail tester (Classic Ivory 120) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    83794, 
+    'MAYBELLINE FIT ME122 FOUNDATION CREAMY BEIGE 30ML', 
+    'ميبيلين فيت مي فاونديشن كريمي بيج درجة 122 بحجم 30 مل', 
+    530.00, 530.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation', 
+    'Foundation (Creamy Beige 122, 30 ml) for face makeup outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    104431, 
+    'MAYBELLINE LASH SENSATIONAL MASCARA BLACK', 
+    'ميبيلين لاش سينسيشنال ماسكارا سوداء', 
+    490.00, 490.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'mascara', 
+    'Black mascara for eye makeup outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    104689, 
+    'MAYBELLINE LASH SENSATIONAL MASCARA تستر', 
+    'ميبيلين لاش سينسيشنال ماسكارا تستر', 
+    20.00, 20.00, 'Mascara0', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'mascara_tester', 
+    'Mascara retail tester outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    123959, 
+    'MAYBELLINE LIFTER LIP GLOSS (003 MOON)', 
+    'ميبيلين ليفتر ليب جلوس ملمع شفاه درجة 003 مون', 
+    570.00, 570.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'lip_gloss', 
+    'Lip gloss (Moon 003) for lip shine outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    123764, 
+    'MAYBELLINE LIFTER LIP GLOSS (004 SILK)', 
+    'ميبيلين ليفتر ليب جلوس ملمع شفاه درجة 004 سيلك', 
+    570.00, 570.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'lip_gloss', 
+    'Lip gloss (Silk 004) for lip shine outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    123767, 
+    'MAYBELLINE LIFTER LIP GLOSS (005 PETAL)', 
+    'ميبيلين ليفتر ليب جلوس ملمع شفاه درجة 005 بيتال', 
+    570.00, 570.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'lip_gloss', 
+    'Lip gloss (Petal 005) for lip shine outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    123770, 
+    'MAYBELLINE LIFTER LIP GLOSS (008 STONE)', 
+    'ميبيلين ليفتر ليب جلوس ملمع شفاه درجة 008 ستون', 
+    600.00, 600.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'lip_gloss', 
+    'Lip gloss (Stone 008) for lip shine outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    89542, 
+    'MAYBELLINE MASCARA BLACK VOLUMEتستر EXPRES COLOS', 
+    'ميبيلين فوليوم إكسبريس كولوسال ماسكارا سوداء تستر', 
+    20.00, 20.00, 'Mascara0', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'mascara_tester', 
+    'Black volumizing mascara retail tester outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    96501, 
+    'MAYBELLINE MASCARA BROW DRAMA MEDUM BROWNتستر', 
+    'ميبيلين براو دراما ماسكارا حواجب بني متوسط تستر', 
+    20.00, 20.00, 'Mascara0', 'MAYBELLINE',
+    'Color_Cosmetics_Brows', 
+    'brow_mascara_tester', 
+    'Medium brown brow mascara retail tester outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    142871, 
+    'MAYBELLINE SKY HIGH MASCARA+GARNIER MIC100M(1+1)', 
+    'ميبيلين سكاي هاي ماسكارا + جارنييه ميسلار عرض 1+1 بحجم 100 مل', 
+    600.00, 600.00, 'Other Devi', 'MAYBELLINE',
+    'Promotional_Bundles', 
+    'cosmetic_skincare_bundle', 
+    'Promotional 1+1 bundle combining mascara with Garnier micellar water (100 ml).', 
+    TRUE
+),
+(
+    52880, 
+    'MAYBELLINE TATTOO BROW GEL020ميديم تسترتاتو حواجب', 
+    'ميبيلين تاتو براو جل حواجب ميديم درجة 020 تستر', 
+    20.00, 20.00, 'Mascara0', 'MAYBELLINE',
+    'Color_Cosmetics_Brows', 
+    'brow_gel_tester', 
+    'Medium brow gel retail tester (shade 020) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    52881, 
+    'MAYBELLINE TATTOO DARK BROW GEL30 تستر تاتو حواجب', 
+    'ميبيلين تاتو براو جل حواجب بني غامق درجة 30 تستر', 
+    20.00, 20.00, 'Mascara0', 'MAYBELLINE',
+    'Color_Cosmetics_Brows', 
+    'brow_gel_tester', 
+    'Dark brown brow gel retail tester (shade 30) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    88647, 
+    'MAYBELLINE هدية صابع روج', 
+    'ميبيلين أحمر شفاه هدية', 
+    20.00, 20.00, 'Compact P', 'MAYBELLINE',
+    'Promotional_Bundles', 
+    'promotional_lip_gift', 
+    'Promotional lipstick gift item outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    105596, 
+    'MAYBELLINE( 25)FIT ME CONCEALER تستر', 
+    'ميبيلين فيت مي كونسيلر درجة 25 تستر', 
+    20.00, 20.00, 'Foundation', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'concealer_tester', 
+    'Concealer retail tester (shade 25) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    102879, 
+    'MAYBELLINE FIT ME (10) CONCEALER LIGHT', 
+    'ميبيلين فيت مي كونسيلر لايت درجة 10', 
+    500.00, 500.00, 'Bleacher0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'concealer', 
+    'Concealer (Light 10) for face coverage outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    104766, 
+    'MAYBELLINE FIT ME (10)CONCEALERتستر', 
+    'ميبيلين فيت مي كونسيلر درجة 10 تستر', 
+    20.00, 20.00, 'Bleacher0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'concealer_tester', 
+    'Concealer retail tester (shade 10) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    25521, 
+    'MAYBELLINE FIT ME (115) POWDER IVORY', 
+    'ميبيلين فيت مي بودرة أيفوري درجة 115', 
+    550.00, 550.00, 'Compact P', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'face_powder', 
+    'Face powder (Ivory 115) for complexion makeup outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    102880, 
+    'MAYBELLINE FIT ME (15) CONCEALER FAIR', 
+    'ميبيلين فيت مي كونسيلر فير درجة 15', 
+    500.00, 500.00, 'Bleacher0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'concealer', 
+    'Concealer (Fair 15) for face coverage outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    105578, 
+    'MAYBELLINE FIT ME (20) CONCEALER', 
+    'ميبيلين فيت مي كونسيلر درجة 20', 
+    500.00, 500.00, 'Bleacher0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'concealer', 
+    'Concealer (shade 20) for face coverage outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    105589, 
+    'MAYBELLINE FIT ME (25) CONCEALER', 
+    'ميبيلين فيت مي كونسيلر درجة 25', 
+    500.00, 500.00, 'Foundation', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'concealer', 
+    'Concealer (shade 25) for face coverage outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    80566, 
+    'MAYBELLINE FIT ME 102 FOUNDATION FAIR IVORY 30ML', 
+    'ميبيلين فيت مي فاونديشن فير أيفوري درجة 102 بحجم 30 مل', 
+    550.00, 550.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation', 
+    'Foundation (Fair Ivory 102, 30 ml) for face makeup outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    83207, 
+    'MAYBELLINE FIT ME 104 FOUNDATION SOFT IVORY 30ML', 
+    'ميبيلين فيت مي فاونديشن سوفت أيفوري درجة 104 بحجم 30 مل', 
+    530.00, 530.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation', 
+    'Foundation (Soft Ivory 104, 30 ml) for face makeup outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    83799, 
+    'MAYBELLINE FIT ME 104 FOUNDATION SOFT IVORY تستر', 
+    'ميبيلين فيت مي فاونديشن سوفت أيفوري درجة 104 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation_tester', 
+    'Foundation retail tester (Soft Ivory 104) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    45113, 
+    'MAYBELLINE FIT ME 105 FOUNDATIONتسترNATURAL IVORY', 
+    'ميبيلين فيت مي فاونديشن ناتشورال أيفوري درجة 105 تستر', 
+    20.00, 20.00, 'Bleacher0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation_tester', 
+    'Foundation retail tester (Natural Ivory 105) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    101804, 
+    'MAYBELLINE FIT ME 110 FOUNDATIONتستر (PORCLAIN)', 
+    'ميبيلين فيت مي فاونديشن بورسلين درجة 110 تستر', 
+    20.00, 20.00, 'Bleacher0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation_tester', 
+    'Foundation retail tester (Porcelain 110) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    101796, 
+    'MAYBELLINE FIT ME 110 FOUNDATION PORCELAIN 30ML', 
+    'ميبيلين فيت مي فاونديشن بورسلين درجة 110 بحجم 30 مل', 
+    555.00, 555.00, 'Bleacher0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation', 
+    'Foundation (Porcelain 110, 30 ml) for face makeup outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    101797, 
+    'MAYBELLINE FIT ME 115 FOUNDATION IVORY30ML', 
+    'ميبيلين فيت مي فاونديشن أيفوري درجة 115 بحجم 30 مل', 
+    555.00, 555.00, 'Bleacher0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation', 
+    'Foundation (Ivory 115, 30 ml) for face makeup outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    106878, 
+    'MAYBELLINE FIT ME 118 FOUNDATION ( NUDE ) تستر', 
+    'ميبيلين فيت مي فاونديشن نيود درجة 118 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation_tester', 
+    'Foundation retail tester (Nude 118) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    85231, 
+    'MAYBELLINE FIT ME 118 FOUNDATION NUDE 30ML', 
+    'ميبيلين فيت مي فاونديشن نيود درجة 118 بحجم 30 مل', 
+    530.00, 530.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation', 
+    'Foundation (Nude 118, 30 ml) for face makeup outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    101799, 
+    'MAYBELLINE FIT ME 120 FOUNDATION CLASSIC IVORY30ML', 
+    'ميبيلين فيت مي فاونديشن كلاسيك أيفوري درجة 120 بحجم 30 مل', 
+    530.00, 530.00, 'Bleacher0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation', 
+    'Foundation (Classic Ivory 120, 30 ml) for face makeup outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    105585, 
+    'MAYBELLINE FIT ME 128 FOUNDATION WARM NUDE 30ML', 
+    'ميبيلين فيت مي فاونديشن وورم نيود درجة 128 بحجم 30 مل', 
+    530.00, 530.00, 'Bleacher0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation', 
+    'Foundation (Warm Nude 128, 30 ml) for face makeup outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    101800, 
+    'MAYBELLINE FIT ME 220 FOUNDATION NATURAL BEIGE30ML', 
+    'ميبيلين فيت مي فاونديشن ناتشورال بيج درجة 220 بحجم 30 مل', 
+    550.00, 550.00, 'Bleacher0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation', 
+    'Foundation (Natural Beige 220, 30 ml) for face makeup outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    92606, 
+    'MAYBELLINE 4373 BLACK MASCARA FALS VOLUM EXPRSتستر', 
+    'ميبيلين فولس فوليوم إكسبريس ماسكارا سوداء تستر', 
+    20.00, 20.00, 'Mascara0', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'mascara_tester', 
+    'Black volumizing mascara retail tester outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    89871, 
+    'MAYBELLINE 547 COLOR SENSATIONAL LIP STICK تستر', 
+    'ميبيلين كولور سينسيشنال أحمر شفاه درجة 547 تستر', 
+    20.00, 20.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'lipstick_tester', 
+    'Lipstick retail tester (shade 547) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    135218, 
+    'MAYBELLINE 55) SUPER STAY TEDDY TINT', 
+    'ميبيلين سوبر ستاي تيدي تنت أحمر شفاه درجة 55', 
+    590.00, 590.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'lip_tint', 
+    'Lip tint (shade 55) for lip color outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    98834, 
+    'MAYBELLINE 60 BLUSH FACE STUDIO COSMOPOLITAN تستر', 
+    'ميبيلين فيس ستوديو بلاشر كوزموبوليتان درجة 60 تستر', 
+    20.00, 20.00, 'Blush0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'blush_tester', 
+    'Blush retail tester (Cosmopolitan 60) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    40993, 
+    'MAYBELLINE 70SUPER STAY MATTE INKارسال الى مخزن ال', 
+    'ميبيلين سوبر ستاي مات إنك أحمر شفاه سائل درجة 70', 
+    20.00, 20.00, 'Other Lip F', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_transfer', 
+    'Liquid matte lipstick (shade 70) marked for warehouse transfer outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    94149, 
+    'MAYBELLINE 816 EYE LINER EXPRESS LIQUID BLACK تستر', 
+    'ميبيلين إكسبريس أيلاينر سائل أسود درجة 816 تستر', 
+    20.00, 20.00, 'Eye Liner0', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'liquid_eyeliner_tester', 
+    'Black liquid eyeliner retail tester (shade 816) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    89199, 
+    'MAYBELLINE 902 COLOR SENSATIONAL LIP STICK تستر', 
+    'ميبيلين كولور سينسيشنال أحمر شفاه درجة 902 تستر', 
+    20.00, 20.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'lipstick_tester', 
+    'Lipstick retail tester (shade 902) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    98621, 
+    'MAYBELLINE 965 MATTE COLOR SENSATIONAL تستر', 
+    'ميبيلين كولور سينسيشنال مات أحمر شفاه درجة 965 تستر', 
+    20.00, 20.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'lipstick_tester', 
+    'Matte lipstick retail tester (shade 965) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    7636, 
+    'MAYBELLINE 9670 MASTER CONTOUR 2MEDIUM 7Gتستر', 
+    'ميبيلين ماستر كونتور ميديوم تستر 7 جرام', 
+    20.00, 20.00, 'Eye Liner0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'contour_tester', 
+    'Contour retail tester (Medium, 7 g) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    103914, 
+    'MAYBELLINE BABY SKIN INSTANT PORE ERASER', 
+    'ميبيلين بيبي سكين إنستانت بور إريزر برايمر', 
+    530.00, 530.00, 'Foundation', 'MAYBELLINE',
+    'Makeup_Prep_Setting', 
+    'pore_smoothing_primer', 
+    'Pore-smoothing makeup primer outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    105885, 
+    'MAYBELLINE BABY SKIN INSTANTتستر PORE ERASER', 
+    'ميبيلين بيبي سكين إنستانت بور إريزر برايمر تستر', 
+    20.00, 20.00, 'Lip Stick0', 'MAYBELLINE',
+    'Makeup_Prep_Setting', 
+    'pore_smoothing_primer_tester', 
+    'Pore-smoothing makeup primer retail tester outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    92273, 
+    'MAYBELLINE CRAYON KHOL 400 COLOR SHOW تستر', 
+    'ميبيلين كولور شو كحل قلم درجة 400 تستر', 
+    20.00, 20.00, 'Eye Liner0', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'kohl_eyeliner_tester', 
+    'Kohl eyeliner pencil retail tester (shade 400) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    7620, 
+    'MAYBELLINE EXTRA BLACK COLOSSAL ARGAN OILكحل', 
+    'ميبيلين كولوسال كحل بزيت الأرجان إكسترا بلاك', 
+    230.00, 230.00, 'Eye Liner0', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'kohl_eyeliner', 
+    'Extra black kohl eyeliner with argan oil outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    92605, 
+    'MAYBELLINE EXTRA BLACK COLOSSAL ARGAN كحل تستر', 
+    'ميبيلين كولوسال كحل بزيت الأرجان إكسترا بلاك تستر', 
+    20.00, 20.00, 'Eye Liner0', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'kohl_eyeliner_tester', 
+    'Extra black kohl eyeliner retail tester outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    144128, 
+    'MAYBELLINE FALSIES LASH +BABY SKIN INSTANT 25 %خصم', 
+    'ميبيلين فولسيز لاش ماسكارا + بيبي سكين إنستانت عرض خصم 25%', 
+    825.00, 825.00, 'Other Devi', 'MAYBELLINE',
+    'Promotional_Bundles', 
+    'makeup_bundle', 
+    'Promotional 25% discount bundle of Falsies mascara and Baby Skin primer.', 
+    TRUE
+),
+(
+    29281, 
+    'MAYBELLINE FALSIES SURREAL MASCAR تستر', 
+    'ميبيلين فولسيز سريال ماسكارا تستر', 
+    20.00, 20.00, 'Mascara0', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'mascara_tester', 
+    'Mascara retail tester outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    120739, 
+    'MAYBELLINE FALSIES SURREALEXTENSION MASCARA ماسكرا', 
+    'ميبيلين فولسيز سريال إكستنشن ماسكارا', 
+    500.00, 500.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'mascara', 
+    'Lengthening/extension mascara for eye makeup outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    132288, 
+    'MAYBELLINE FIREWORK WATERPROOF MASCARA10ML', 
+    'ميبيلين فايروورك ماسكارا مقاومة للماء 10 مل', 
+    720.00, 720.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'waterproof_mascara', 
+    'Waterproof mascara (10 ml) for eye makeup outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    96500, 
+    'MAYBELLINE 1165 MASCARA BROW DRAMA DARK BROWN', 
+    'ميبيلين براو دراما ماسكارا حواجب بني غامق درجة 1165', 
+    20.00, 20.00, 'Mascara0', 'MAYBELLINE',
+    'Color_Cosmetics_Brows', 
+    'brow_mascara', 
+    'Dark brown brow mascara (shade 1165) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    88664, 
+    'MAYBELLINE 140 COLOR SENSATIONAL LIP STICK تستر', 
+    'ميبيلين كولور سينسيشنال أحمر شفاه درجة 140 تستر', 
+    20.00, 20.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'lipstick_tester', 
+    'Lipstick retail tester (shade 140) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    104684, 
+    'MAYBELLINE 140 CONCEALER AGE REWIND تستر', 
+    'ميبيلين إيج ريوايند كونسيلر درجة 140 تستر', 
+    20.00, 20.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'concealer_tester', 
+    'Concealer retail tester (shade 140) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    7573, 
+    'MAYBELLINE 15 SUPER STAY MATTE INK تستر', 
+    'ميبيلين سوبر ستاي مات إنك أحمر شفاه سائل درجة 15 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 15) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    104683, 
+    'MAYBELLINE 150 CONCEALER AGE REWIND تستر', 
+    'ميبيلين إيج ريوايند كونسيلر درجة 150 تستر', 
+    20.00, 20.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'concealer_tester', 
+    'Concealer retail tester (shade 150) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    104682, 
+    'MAYBELLINE 160 CONCEALER AGE REWIND(7204) تستر', 
+    'ميبيلين إيج ريوايند كونسيلر درجة 160 تستر', 
+    20.00, 20.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'concealer_tester', 
+    'Concealer retail tester (shade 160) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    89910, 
+    'MAYBELLINE 162 COLOR SENSATIONAL LIP STICK تستر', 
+    'ميبيلين كولور سينسيشنال أحمر شفاه درجة 162 تستر', 
+    20.00, 20.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'lipstick_tester', 
+    'Lipstick retail tester (shade 162) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    98832, 
+    'MAYBELLINE 20 BLUSH FACE STUDIO BROWN تستر', 
+    'ميبيلين فيس ستوديو بلاشر بني درجة 20 تستر', 
+    20.00, 20.00, 'Blush0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'blush_tester', 
+    'Brown blush retail tester (shade 20) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    92282, 
+    'MAYBELLINE 20 POWDER SUPER STAY 24H تستر', 
+    'ميبيلين سوبر ستاي 24 ساعة بودرة درجة 20 تستر', 
+    20.00, 20.00, 'Compact P', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'face_powder_tester', 
+    'Face powder retail tester (shade 20) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    7578, 
+    'MAYBELLINE 20 SUPER STAY MATTE INK تستر', 
+    'ميبيلين سوبر ستاي مات إنك أحمر شفاه سائل درجة 20 تستر', 
+    20.00, 20.00, 'Other Body', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 20) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    100427, 
+    'MAYBELLINE 209 COLOR SHOW LIP COLOR INTENSE تستر', 
+    'ميبيلين كولور شو أحمر شفاه مكثف درجة 209 تستر', 
+    20.00, 20.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'lipstick_tester', 
+    'Lipstick retail tester (shade 209) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    43105, 
+    'MAYBELLINE 238 FIT ME FOUNDATION RICH TAN تستر', 
+    'ميبيلين فيت مي فاونديشن ريتش تان درجة 238 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation_tester', 
+    'Foundation retail tester (Rich Tan 238) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    81935, 
+    'MAYBELLINE 242 FIT ME FOUNDATION(LIGHT HONEY) تستر', 
+    'ميبيلين فيت مي فاونديشن لايت هوني درجة 242 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation_tester', 
+    'Foundation retail tester (Light Honey 242) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    91435, 
+    'MAYBELLINE 2559 MASTER KAJAL KHOL LINER BLACK تستر', 
+    'ميبيلين ماستر كاجال كحل محدد أسود تستر', 
+    20.00, 20.00, 'Eye Liner0', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'kohl_eyeliner_tester', 
+    'Black kohl eyeliner retail tester outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    89906, 
+    'MAYBELLINE 3866 SOFT BROWN BROW PENCIL MASTER تستر', 
+    'ميبيلين ماستر قلم حواجب سوفت براون تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Brows', 
+    'brow_pencil_tester', 
+    'Soft brown brow pencil retail tester outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    97142, 
+    'MAYBELLINE 388 MEDIUM BROWN BROW SATIN PENCIL تستر', 
+    'ميبيلين ساتين قلم حواجب بني متوسط درجة 388 تستر', 
+    20.00, 20.00, 'Foundation', 'MAYBELLINE',
+    'Color_Cosmetics_Brows', 
+    'brow_pencil_tester', 
+    'Medium brown brow pencil retail tester (shade 388) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    98833, 
+    'MAYBELLINE 40 BLUSH FACE STUDIO PINK AMBER تستر', 
+    'ميبيلين فيس ستوديو بلاشر بينك أمبر درجة 40 تستر', 
+    20.00, 20.00, 'Blush0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'blush_tester', 
+    'Blush retail tester (Pink Amber 40) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    97143, 
+    'MAYBELLINE 401 DARK BROWN BROW SATIN PENCIL تستر', 
+    'ميبيلين ساتين قلم حواجب بني غامق درجة 401 تستر', 
+    20.00, 20.00, 'Foundation', 'MAYBELLINE',
+    'Color_Cosmetics_Brows', 
+    'brow_pencil_tester', 
+    'Dark brown brow pencil retail tester (shade 401) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    106396, 
+    'MAYBELLINE (775 )COLOR SENSATIONAL-LIP LINERتستر', 
+    'ميبيلين كولور سينسيشنال محدد شفاه درجة 775 تستر', 
+    20.00, 20.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'lip_liner_tester', 
+    'Lip liner retail tester (shade 775) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    76662, 
+    'MAYBELLINE (80) SUPER STAY LIP MATTE INK', 
+    'ميبيلين سوبر ستاي ليب مات إنك أحمر شفاه سائل درجة 80', 
+    690.00, 690.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick', 
+    'Liquid matte lipstick (shade 80) for lip color outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    118793, 
+    'MAYBELLINE (880) TATTO STUDIO INK PEN BLACK', 
+    'ميبيلين تاتو ستوديو قلم تحديد سائل أسود درجة 880', 
+    430.00, 430.00, 'NA', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'liquid_eyeliner', 
+    'Black liquid eyeliner pen (shade 880) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    88626, 
+    'MAYBELLINE (900)TATTOO LINER PENCIL DEEP ONYXتستر', 
+    'ميبيلين تاتو لاينر قلم تحديد ديب أونيكس درجة 900 تستر', 
+    20.00, 20.00, 'NA', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'eyeliner_pencil_tester', 
+    'Deep onyx eyeliner pencil retail tester (shade 900) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    120721, 
+    'MAYBELLINE (95) CAPTIVATED SUPERSTAY VINYL INK LIP', 
+    'ميبيلين سوبر ستاي فاينيل إنك أحمر شفاه سائل كابتيفاتيد درجة 95', 
+    690.00, 690.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick', 
+    'Vinyl liquid lipstick (Captivated 95) for lip color outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    111422, 
+    'MAYBELLINE (SKY HIGH) MASCARA SENSATIONAL 7.2ML', 
+    'ميبيلين سكاي هاي سينسيشنال ماسكارا 7.2 مل', 
+    600.00, 600.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'mascara', 
+    'Lengthening mascara (7.2 ml) for eye makeup outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    91982, 
+    'MAYBELLINE 01 BLACK LASTNG DRAMA GEL EYE LINERتستر', 
+    'ميبيلين لاستينج دراما جل أيلاينر أسود درجة 01 تستر', 
+    20.00, 20.00, 'Eye Liner0', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'gel_eyeliner_tester', 
+    'Black gel eyeliner retail tester (shade 01) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    91169, 
+    'MAYBELLINE 03 MEDIUM CONCEALER 24H SUPER STAY تستر', 
+    'ميبيلين سوبر ستاي 24 ساعة كونسيلر ميديوم درجة 03 تستر', 
+    20.00, 20.00, 'Body Make', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'concealer_tester', 
+    'Concealer retail tester (Medium 03) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    3570, 
+    'MAYBELLINE 04MEDU GEL MASC BROW FAST SCULPTتستر', 
+    'ميبيلين فاست سكالبت جل ماسكارا حواجب ميديوم درجة 04 تستر', 
+    20.00, 20.00, 'Mascara0', 'MAYBELLINE',
+    'Color_Cosmetics_Brows', 
+    'brow_gel_tester', 
+    'Medium brow gel mascara retail tester (shade 04) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    3460, 
+    'MAYBELLINE 10 CLEAR GEL MASC BROW FAST SCULPTتستر', 
+    'ميبيلين فاست سكالبت جل ماسكارا حواجب شفاف درجة 10 تستر', 
+    20.00, 20.00, 'Mascara0', 'MAYBELLINE',
+    'Color_Cosmetics_Brows', 
+    'brow_gel_tester', 
+    'Clear brow gel mascara retail tester (shade 10) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    7572, 
+    'MAYBELLINE 10 SUPER STAY MATTE INK تستر', 
+    'ميبيلين سوبر ستاي مات إنك أحمر شفاه سائل درجة 10 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 10) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    98836, 
+    'MAYBELLINE 100 BLUSH FACE STUDIO PEACHPOP تستر', 
+    'ميبيلين فيس ستوديو بلاشر بيتش بوب درجة 100 تستر', 
+    20.00, 20.00, 'Blush0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'blush_tester', 
+    'Blush retail tester (PeachPop 100) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    33383, 
+    'MAYBELLINE 100)SUPER STAY INK CRAYON981 تستر', 
+    'ميبيلين سوبر ستاي إنك كرايون قلم أحمر شفاه درجة 100 تستر', 
+    20.00, 20.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'lip_crayon_tester', 
+    'Lip crayon retail tester (shade 100) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    37390, 
+    'MAYBELLINE 110 FIT ME POWDER PORCELAIN', 
+    'ميبيلين فيت مي بودرة بورسلين درجة 110', 
+    580.00, 580.00, 'Compact P', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'face_powder', 
+    'Face powder (Porcelain 110) for complexion makeup outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    101805, 
+    'MAYBELLINE 110 FIT ME POWDER تستر', 
+    'ميبيلين فيت مي بودرة درجة 110 تستر', 
+    20.00, 20.00, 'Bleacher0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'face_powder_tester', 
+    'Face powder retail tester (shade 110) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    145934, 
+    'MAYBELLINE 112 FIT ME FOUNDATION30M SOFT BEIGE', 
+    'ميبيلين فيت مي فاونديشن سوفت بيج درجة 112 بحجم 30 مل', 
+    555.00, 555.00, 'Bleacher0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation', 
+    'Foundation (Soft Beige 112, 30 ml) for face makeup outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    83800, 
+    'MAYBELLINE 112 FIT ME FOUNDATIONتستر(SOFT BEIGE)', 
+    'ميبيلين فيت مي فاونديشن سوفت بيج درجة 112 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation_tester', 
+    'Foundation retail tester (Soft Beige 112) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    101803, 
+    'MAYBELLINE 115 FIT ME FOUNDATION تستر', 
+    'ميبيلين فيت مي فاونديشن درجة 115 تستر', 
+    20.00, 20.00, 'Bleacher0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation_tester', 
+    'Foundation retail tester (shade 115) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    105568, 
+    'MAYBELLINE (10) SENSATIONAL LIQUID MATTEتستر', 
+    'ميبيلين سينسيشنال ليكويد مات أحمر شفاه سائل درجة 10 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 10) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    7569, 
+    'MAYBELLINE (10) SUPER STAY LIP MATTE INK', 
+    'ميبيلين سوبر ستاي ليب مات إنك أحمر شفاه سائل درجة 10', 
+    685.00, 685.00, 'NA', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick', 
+    'Liquid matte lipstick (shade 10) for lip color outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    135214, 
+    'MAYBELLINE (10) SUPER STAY TEDDY TINT', 
+    'ميبيلين سوبر ستاي تيدي تنت أحمر شفاه درجة 10', 
+    590.00, 590.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'lip_tint', 
+    'Lip tint (shade 10) for lip color outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    88874, 
+    'MAYBELLINE (130) SUPER STAY MATTE INK2024 تستر', 
+    'ميبيلين سوبر ستاي مات إنك أحمر شفاه سائل درجة 130 تستر', 
+    20.00, 20.00, 'Facial Sup', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 130) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    135215, 
+    'MAYBELLINE (15) SUPER STAY TEDDY TINT', 
+    'ميبيلين سوبر ستاي تيدي تنت أحمر شفاه درجة 15', 
+    590.00, 590.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'lip_tint', 
+    'Lip tint (shade 15) for lip color outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    120714, 
+    'MAYBELLINE (20) COY SUPERSTAY VINYL INK LIPSTICK', 
+    'ميبيلين سوبر ستاي فاينيل إنك أحمر شفاه سائل كوي درجة 20', 
+    690.00, 690.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick', 
+    'Vinyl liquid lipstick (Coy 20) for lip color outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    7571, 
+    'MAYBELLINE (20) SUPER STAY LIP MATTE INK', 
+    'ميبيلين سوبر ستاي ليب مات إنك أحمر شفاه سائل درجة 20', 
+    685.00, 685.00, 'Body Fac', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick', 
+    'Liquid matte lipstick (shade 20) for lip color outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    80104, 
+    'MAYBELLINE (2873) TATTOO BROW PEN 130 تستر', 
+    'ميبيلين تاتو براو قلم حواجب درجة 130 تستر', 
+    20.00, 20.00, 'NA', 'MAYBELLINE',
+    'Color_Cosmetics_Brows', 
+    'brow_pen_tester', 
+    'Brow pen retail tester (shade 130) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    80263, 
+    'MAYBELLINE (2903) TATTOO BROW PEN 120 تستر', 
+    'ميبيلين تاتو براو قلم حواجب درجة 120 تستر', 
+    20.00, 20.00, 'NA', 'MAYBELLINE',
+    'Color_Cosmetics_Brows', 
+    'brow_pen_tester', 
+    'Brow pen retail tester (shade 120) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    136439, 
+    'MAYBELLINE (30) SUPER STAY TEDDY TINT', 
+    'ميبيلين سوبر ستاي تيدي تنت أحمر شفاه درجة 30', 
+    590.00, 590.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'lip_tint', 
+    'Lip tint (shade 30) for lip color outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    120715, 
+    'MAYBELLINE (30) UNRIVALED SUPERSTAY VINYL INK LIP', 
+    'ميبيلين سوبر ستاي فاينيل إنك أحمر شفاه سائل أنرايفالد درجة 30', 
+    690.00, 690.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick', 
+    'Vinyl liquid lipstick (Unrivaled 30) for lip color outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    23775, 
+    'MAYBELLINE (320)SUPER STAY MATTE INK025 تستر', 
+    'ميبيلين سوبر ستاي مات إنك أحمر شفاه سائل درجة 320 تستر', 
+    20.00, 20.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 320) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    22987, 
+    'MAYBELLINE (325)SUPER STAY MATTE INKتستر', 
+    'ميبيلين سوبر ستاي مات إنك أحمر شفاه سائل درجة 325 تستر', 
+    20.00, 20.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 325) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    29698, 
+    'MAYBELLINE (330)SUPER STAY MATTE INKتستر', 
+    'ميبيلين سوبر ستاي مات إنك أحمر شفاه سائل درجة 330 تستر', 
+    20.00, 20.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 330) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    31331, 
+    'MAYBELLINE (335)SUPER STAY MATTE INK070 تستر', 
+    'ميبيلين سوبر ستاي مات إنك أحمر شفاه سائل درجة 335 تستر', 
+    20.00, 20.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 335) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    51082, 
+    'MAYBELLINE (4696) FALSIES LASH LIFT MASCARAماسكرا', 
+    'ميبيلين فولسيز لاش ليفت ماسكارا', 
+    580.00, 580.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'mascara', 
+    'Lash lift mascara for eye makeup outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    106394, 
+    'MAYBELLINE (540 )COLOR SENSATIONAL-LIP LINERتستر', 
+    'ميبيلين كولور سينسيشنال محدد شفاه درجة 540 تستر', 
+    20.00, 20.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'lip_liner_tester', 
+    'Lip liner retail tester (shade 540) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    76661, 
+    'MAYBELLINE (75) SUPER STAY LIP MATTE INK', 
+    'ميبيلين سوبر ستاي ليب مات إنك أحمر شفاه سائل درجة 75', 
+    685.00, 685.00, 'Lip Gloss0', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick', 
+    'Liquid matte lipstick (shade 75) for lip color outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    38471, 
+    'MAYBELLINE (800) HYPER EASY LIQUID EYELINER PEN B', 
+    'ميبيلين هايبر إيزي أيلاينر سائل أسود درجة 800', 
+    495.00, 495.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Eyes', 
+    'liquid_eyeliner', 
+    'Black liquid eyeliner pen (shade 800) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    101806, 
+    'MAYBELLINE FIT ME 115 POWDERتستر IVORY', 
+    'ميبيلين فيت مي بودرة أيفوري درجة 115 تستر', 
+    20.00, 20.00, 'Bleacher0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'face_powder_tester', 
+    'Face powder retail tester (Ivory 115) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    101808, 
+    'MAYBELLINE FIT ME 120 POWDER FAIR IVORY تستر', 
+    'ميبيلين فيت مي بودرة فير أيفوري درجة 120 تستر', 
+    5.00, 5.00, 'Bleacher0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'face_powder_tester', 
+    'Face powder retail tester (Fair Ivory 120) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    101810, 
+    'MAYBELLINE FIT ME 128 POWDER NUDE تستر', 
+    'ميبيلين فيت مي بودرة نيود درجة 128 تستر', 
+    20.00, 20.00, 'Bleacher0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'face_powder_tester', 
+    'Face powder retail tester (Nude 128) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    101801, 
+    'MAYBELLINE FIT ME 220 FOUND NATURALBEIGEتستر', 
+    'ميبيلين فيت مي فاونديشن ناتشورال بيج درجة 220 تستر', 
+    20.00, 20.00, 'Bleacher0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation_tester', 
+    'Foundation retail tester (Natural Beige 220) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    81936, 
+    'MAYBELLINE FIT ME 242 FOUNDATIONتستر', 
+    'ميبيلين فيت مي فاونديشن درجة 242 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'foundation_tester', 
+    'Foundation retail tester (shade 242) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    101812, 
+    'MAYBELLINE FIT ME220POWDER NATURAL BEIGتستر', 
+    'ميبيلين فيت مي بودرة ناتشورال بيج درجة 220 تستر', 
+    20.00, 20.00, 'Bleacher0', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'face_powder_tester', 
+    'Face powder retail tester (Natural Beige 220) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    145557, 
+    'MAYBELLINE (01) LIGHT CONCEALER ANTI-AGE', 
+    'ميبيلين إنتي إيج كونسيلر لايت درجة 01', 
+    670.00, 670.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'concealer', 
+    'Concealer (Light 01) for face makeup outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    141779, 
+    'MAYBELLINE (02) NUDE CONCEALER ANTI-AGE', 
+    'ميبيلين إنتي إيج كونسيلر نيود درجة 02', 
+    670.00, 670.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'concealer', 
+    'Concealer (Nude 02) for face makeup outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    102165, 
+    'MAYBELLINE (02) SENSATIONAL LIQUID INK MATTEتستر', 
+    'ميبيلين سينسيشنال ليكويد إنك مات أحمر شفاه سائل درجة 02 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 02) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    10668, 
+    'MAYBELLINE (03) SENSATIONAL LIQUID INK MATTEتستر', 
+    'ميبيلين سينسيشنال ليكويد إنك مات أحمر شفاه سائل درجة 03 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 03) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    102672, 
+    'MAYBELLINE (04) SENSATIONAL LIQUID INK MATTEتستر', 
+    'ميبيلين سينسيشنال ليكويد إنك مات أحمر شفاه سائل درجة 04 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 04) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    144846, 
+    'MAYBELLINE (06) CONCEALER ANTI-AGE', 
+    'ميبيلين إنتي إيج كونسيلر درجة 06', 
+    670.00, 670.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Face', 
+    'concealer', 
+    'Concealer (shade 06) for face makeup outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    103136, 
+    'MAYBELLINE (06) SENSATIONAL LIQUID INK MATTEتستر', 
+    'ميبيلين سينسيشنال ليكويد إنك مات أحمر شفاه سائل درجة 06 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 06) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    103212, 
+    'MAYBELLINE (07) SENSATIONAL LIQUID INK MATTEتستر', 
+    'ميبيلين سينسيشنال ليكويد إنك مات أحمر شفاه سائل درجة 07 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 07) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    105566, 
+    'MAYBELLINE (08) SENSATIONAL LIQUID INK MATTEتستر', 
+    'ميبيلين سينسيشنال ليكويد إنك مات أحمر شفاه سائل درجة 08 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 08) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    105567, 
+    'MAYBELLINE (09) SENSATIONAL LIQUID INK MATTEتستر', 
+    'ميبيلين سينسيشنال ليكويد إنك مات أحمر شفاه سائل درجة 09 تستر', 
+    20.00, 20.00, 'Other Devi', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick_tester', 
+    'Liquid matte lipstick retail tester (shade 09) outside core cosmeceutical skincare scope.', 
+    TRUE
+),
+(
+    120710, 
+    'MAYBELLINE (10) LIPPY SUPERSTAY VINYL INK LIPSTIC', 
+    'ميبيلين سوبر ستاي فاينيل إنك أحمر شفاه سائل ليبي درجة 10', 
+    690.00, 690.00, 'Lip Stick0', 'MAYBELLINE',
+    'Color_Cosmetics_Lips', 
+    'liquid_lipstick', 
+    'Vinyl liquid lipstick (Lippy 10) for lip color outside core cosmeceutical skincare scope.', 
+    TRUE
+);
+INSERT INTO cosmeceutical_product_classification_full (
+    code, name_en, name_ar, price_1, price_2, category, supplier,
+    domain, subcategory, reason, review_required
+) VALUES
+(
+    136155, 
+    'GRANZIA SIMPOFEED MANUAL BREAST PUMP شفاط يدوي', 
+    'جرانزيا سيمبوفيد شفاط حليب يدوي', 
+    550.00, 550.00, 'Other Mate', 'تكنولجي للمستلزمات الطبيه',
+    'Maternal_Lactation_Care', 
+    'manual_breast_pump', 
+    'Manual breast pump for maternal lactation support (medical/maternal device outside skincare scope).', 
+    TRUE
+),
+(
+    35714, 
+    'GRANZIA SOFT FEED MANUAL BREAST PUMPشفاط يدوي', 
+    'جرانزيا سوفت فيد شفاط ثدي يدوي', 
+    1080.00, 1080.00, 'Other Mate', 'تكنولجي للمستلزمات الطبيه',
+    'Maternal_Lactation_Care', 
+    'manual_breast_pump', 
+    'Manual breast pump for maternal milk expression (medical/maternal device outside skincare scope).', 
+    TRUE
+),
+(
+    51166, 
+    'GRANZIA SOLOFEED BREAST PUMPشفاط ثدي كهربائي', 
+    'جرانزيا سولوفيد شفاط ثدي كهربائي', 
+    3200.00, 3200.00, 'Other Mate', 'تكنولجي للمستلزمات الطبيه',
+    'Maternal_Lactation_Care', 
+    'electric_breast_pump', 
+    'Electric breast pump for maternal lactation support (medical/maternal device outside skincare scope).', 
+    TRUE
+),
+(
+    44495, 
+    'GRANZIA SPLASH DIGITAL(200KG)((ميزان', 
+    'جرانزيا سبلاش ديجيتال ميزان إلكتروني 200 كجم', 
+    780.00, 780.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)',
+    'Body_Composition_Measurement', 
+    'digital_body_scale', 
+    'Digital body weight scale up to 200 kg (medical/home measurement device outside skincare scope).', 
+    TRUE
+),
+(
+    146370, 
+    'GRANZIA SUTIA NECK ELECTRICAL BREAST PUMP', 
+    'جرانزيا سوتيا نيك شفاط ثدي كهربائي', 
+    6951.00, 6951.00, 'Other Mate', 'تكنولجي للمستلزمات الطبيه',
+    'Maternal_Lactation_Care', 
+    'electric_breast_pump', 
+    'Neck-worn electric breast pump for maternal milk expression (outside skincare scope).', 
+    TRUE
+),
+(
+    133071, 
+    'GRANZIA SUTIADUO ELECTRIC DOUBLE BREAST PUMP', 
+    'جرانزيا سوتيا ديو شفاط ثدي كهربائي مزدوج', 
+    7000.00, 7000.00, 'Other Mate', 'تكنولجي للمستلزمات الطبيه',
+    'Maternal_Lactation_Care', 
+    'double_electric_breast_pump', 
+    'Double electric breast pump for bilateral maternal milk expression (outside skincare scope).', 
+    TRUE
+),
+(
+    146368, 
+    'GRANZIA SUTIADUO(LX) ELECTRICAL BREAST PUMP', 
+    'جرانزيا سوتيا ديو إل إكس شفاط ثدي كهربائي', 
+    4200.00, 4200.00, 'Other Mate', 'تكنولجي للمستلزمات الطبيه',
+    'Maternal_Lactation_Care', 
+    'electric_breast_pump', 
+    'Electric breast pump model LX for maternal lactation care (outside skincare scope).', 
+    TRUE
+),
+(
+    146369, 
+    'GRANZIA SUTIAEASE ELECTRICAL BREAST PUMP #C#', 
+    'جرانزيا سوتيا إيز شفاط ثدي كهربائي', 
+    2400.00, 2400.00, 'Other Mate', 'تكنولجي للمستلزمات الطبيه',
+    'Maternal_Lactation_Care', 
+    'electric_breast_pump', 
+    'Electric breast pump for maternal lactation care (outside skincare scope).', 
+    TRUE
+),
+(
+    114324, 
+    'GRANZIA SUTIAFEED ELECTRIC BREAST PUMP', 
+    'جرانزيا سوتيا فيد شفاط ثدي كهربائي', 
+    6100.00, 6100.00, 'Other Mate', 'تكنولجي للمستلزمات الطبيه',
+    'Maternal_Lactation_Care', 
+    'electric_breast_pump', 
+    'Electric breast pump for maternal milk expression (outside skincare scope).', 
+    TRUE
+),
+(
+    127078, 
+    'GRANZIA SUTIAFEED PLUS +INSTAFEED شفاط كهربائي +ج', 
+    'جرانزيا سوتيا فيد بلس + إنستافيد شفاط ثدي كهربائي', 
+    5900.00, 5900.00, 'Other Mate', 'تكنولجي للمستلزمات الطبيه',
+    'Maternal_Lactation_Care', 
+    'electric_breast_pump_bundle', 
+    'Electric breast pump bundle with InstaFeed accessory (outside skincare scope).', 
+    TRUE
+),
+(
+    133070, 
+    'GRANZIA SUTIATECH ELECTRIC BREAST PUMP', 
+    'جرانزيا سوتيا تك شفاط ثدي كهربائي', 
+    7000.00, 7000.00, 'Other Mate', 'تكنولجي للمستلزمات الطبيه',
+    'Maternal_Lactation_Care', 
+    'electric_breast_pump', 
+    'Electric breast pump for maternal milk expression (outside skincare scope).', 
+    TRUE
+),
+(
+    119159, 
+    'GRANZIA TRUSTED FOR LIFE(AEROWAVE) مرتبة هوائية اي', 
+    'جرانزيا إيرو ويف مرتبة هوائية طبية', 
+    2000.00, 2000.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)',
+    'Home_Care_Mobility_Support', 
+    'medical_air_mattress', 
+    'Medical alternating/air mattress for pressure relief and patient care (outside skincare scope).', 
+    TRUE
+),
+(
+    103030, 
+    'GRANZIA V -COOKA (VK - 501) ميزان مطبخ', 
+    'جرانزيا في كوكا ميزان مطبخ', 
+    550.00, 550.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)',
+    'Household_Nutrition_Tools', 
+    'kitchen_weighing_scale', 
+    'Digital kitchen scale for food/portion weighing (outside skincare scope).', 
+    TRUE
+),
+(
+    136156, 
+    'GRANZIA VELVETFEED MANUAL BREAST PUMP شفاط يدوي', 
+    'جرانزيا فيلفيت فيد شفاط ثدي يدوي', 
+    1030.00, 1030.00, 'Other Mate', 'تكنولجي للمستلزمات الطبيه',
+    'Maternal_Lactation_Care', 
+    'manual_breast_pump', 
+    'Manual breast pump for maternal lactation support (outside skincare scope).', 
+    TRUE
+),
+(
+    131749, 
+    'GRANZIA VESTO DISPOSABLE BREAST PADS30PADS باد ثـ', 
+    'جرانزيا فيستو ضمادات ثدي للاستخدام الواحد 30 قطعة', 
+    230.00, 230.00, 'Other Mate', 'تكنولجي للمستلزمات الطبيه',
+    'Maternal_Lactation_Care', 
+    'disposable_breast_pads', 
+    'Disposable nursing breast pads (30 pcs) for maternal leakage protection (outside skincare scope).', 
+    TRUE
+),
+(
+    25082, 
+    'GRANZIA X -COOKA (XGK - 501) ميزان مطبخ', 
+    'جرانزيا إكس كوكا ميزان مطبخ', 
+    630.00, 630.00, 'Weight Sce', 'مستلزمات الطبية (مستلزمات)',
+    'Household_Nutrition_Tools', 
+    'kitchen_weighing_scale', 
+    'Digital kitchen scale for food and portion measurement (outside skincare scope).', 
+    TRUE
+),
+(
+    129280, 
+    'GRANZIA XL(22-42)DACRON CUFF (AC2242-05) كف جهاز ض', 
+    'جرانزيا كف جهاز ضغط مقاس XL 22-42 سم', 
+    300.00, 300.00, 'Gloves0', 'مستلزمات الطبية (مستلزمات)',
+    'Cardiovascular_Diagnostics', 
+    'blood_pressure_cuff', 
+    'XL Dacron blood pressure monitor cuff (22-42 cm) diagnostic accessory (outside skincare scope).', 
+    TRUE
+),
+(
+    109431, 
+    'GRANZIA(EXTREMO)COMPRESSOR NEBULIZER جهاز استنشاق ك', 
+    'جرانزيا إكستريمو جهاز استنشاق بخار نيبولايزر', 
+    1315.00, 1315.00, 'Nebulizer', 'مستلزمات الطبية (مستلزمات)',
+    'Respiratory_Therapy', 
+    'compressor_nebulizer', 
+    'Compressor nebulizer device for aerosol respiratory therapy (outside skincare scope).', 
+    TRUE
+),
+(
+    52904, 
+    'GRANZIA NEBULIZER MASK ADULT ماسك نيبولايزر كبار كو', 
+    'جرانزيا ماسك استنشاق نيبولايزر للكبار', 
+    100.00, 100.00, 'dosage', 'مستلزمات الطبية (مستلزمات)',
+    'Respiratory_Therapy', 
+    'nebulizer_mask_accessory', 
+    'Adult nebulizer mask accessory for inhalation therapy (outside skincare scope).', 
+    TRUE
+),
+(
+    52903, 
+    'GRANZIA NEBULIZER MASK CHILD ماسك نيبولايزر اطفال', 
+    'جرانزيا ماسك استنشاق نيبولايزر للأطفال', 
+    100.00, 100.00, 'dosage', 'مستلزمات الطبية (مستلزمات)',
+    'Respiratory_Therapy', 
+    'nebulizer_mask_accessory', 
+    'Pediatric nebulizer mask accessory for inhalation therapy (outside skincare scope).', 
+    TRUE
+),
+(
+    145310, 
+    'GRANZIA NEXO MESH NEBULIZER جهاز نيبولايزر محمول', 
+    'جرانزيا نيكسو جهاز استنشاق نيبولايزر محمول', 
+    1490.00, 1490.00, 'Nebulizer', 'مستلزمات الطبية (مستلزمات)',
+    'Respiratory_Therapy', 
+    'portable_mesh_nebulizer', 
+    'Portable mesh nebulizer device for respiratory inhalation therapy (outside skincare scope).', 
+    TRUE
+),
+(
+    47254, 
+    'GRANZIA PALMOTENS -L- PLUS جهاز ضغط مؤشر مع سماعة', 
+    'جرانزيا بالموتينز إل بلس جهاز قياس ضغط زئبقي/مؤشر مع سماعة', 
+    925.00, 925.00, 'Blood Pres', 'مستلزمات الطبية (مستلزمات)',
+    'Cardiovascular_Diagnostics', 
+    'aneroid_blood_pressure_monitor', 
+    'Aneroid/manual blood pressure monitor with stethoscope for BP measurement (outside skincare scope).', 
+    TRUE
+),
+(
+    140583, 
+    'GRANZIA PAP (L)FULL FACE MASK(YF-01) ماسك سيباب سيلي', 
+    'جرانزيا باب ماسك سيباب سيليكون كامل للوجه مقاس L موديل YF-01', 
+    1800.00, 1800.00, 'NA', 'مستلزمات الطبية (مستلزمات)',
+    'Respiratory_Therapy', 
+    'cpap_mask_accessory', 
+    'Size L silicone full-face CPAP mask (YF-01) for respiratory support (outside skincare scope).', 
+    TRUE
+),
+(
+    142816, 
+    'GRANZIA PAP (L)FULL FACE MASK(YF-02) ماسك سيباب سيلي', 
+    'جرانزيا باب ماسك سيباب سيليكون كامل للوجه مقاس L موديل YF-02', 
+    1800.00, 1800.00, 'NA', 'مستلزمات الطبية (مستلزمات)',
+    'Respiratory_Therapy', 
+    'cpap_mask_accessory', 
+    'Size L silicone full-face CPAP mask (YF-02) for respiratory support (outside skincare scope).', 
+    TRUE
+),
+(
+    82175, 
+    'GRANZIA PERFECTA LANCITA #B# قلم شكاكة سكر', 
+    'جرانزيا بيرفكتا لانسيتا قلم شكاك لقياس السكر', 
+    75.00, 75.00, 'Lancet Nee', 'مستلزمات الطبية (مستلزمات)',
+    'Diabetes_Care_Monitoring', 
+    'lancing_device', 
+    'Blood glucose lancing device for capillary blood sampling (outside skincare scope).', 
+    TRUE
+),
+(
+    102408, 
+    'GRANZIA PERFECTA BIANCA (50) STRIPS شرائط سكر', 
+    'جرانزيا بيرفكتا بيانكا شرائط قياس السكر 50 شريط', 
+    200.00, 400.00, 'BLOOD GL', 'مستلزمات الطبية (مستلزمات)',
+    'Diabetes_Care_Monitoring', 
+    'blood_glucose_strips', 
+    'Blood glucose test strips (50 strips) for glycemic monitoring (outside skincare scope).', 
+    TRUE
+),
+(
+    3124, 
+    'GRANZIA PERFECTA BIANCA MONITOR 25 TEST جهاز سكر +', 
+    'جرانزيا بيرفكتا بيانكا جهاز قياس السكر + 25 شريط', 
+    400.00, 400.00, 'BLOOD GL', 'مستلزمات الطبية (مستلزمات)',
+    'Diabetes_Care_Monitoring', 
+    'blood_glucose_meter', 
+    'Blood glucose monitor meter kit with 25 test strips for diabetes care (outside skincare scope).', 
+    TRUE
+),
+(
+    78461, 
+    'GRANZIA PRESTIGE DIGITAL 180KG 44495 ميزان كود بديل', 
+    'جرانزيا برستيج ديجيتال ميزان إلكتروني 180 كجم', 
+    750.00, 750.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)',
+    'Body_Composition_Measurement', 
+    'digital_body_scale', 
+    'Digital electronic body scale up to 180 kg (outside skincare scope).', 
+    TRUE
+),
+(
+    105992, 
+    'GRANZIA PULSOX-304 PULSE OXIMETER كود بديل 144673 ج', 
+    'جرانزيا بولسوكس 304 جهاز قياس نسبة الأكسجين بالدم', 
+    1250.00, 1250.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)',
+    'Respiratory_Diagnostics', 
+    'pulse_oximeter', 
+    'Pulse oximeter device for blood oxygen saturation (SpO2) and pulse monitoring (outside skincare scope).', 
+    TRUE
+),
+(
+    144673, 
+    'GRANZIA PULSOX-309 PULSE OXIMETER جهاز قياس اكسجين', 
+    'جرانزيا بولسوكس 309 جهاز قياس نسبة الأكسجين بالدم', 
+    1250.00, 1250.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)',
+    'Respiratory_Diagnostics', 
+    'pulse_oximeter', 
+    'Pulse oximeter device for measuring blood oxygen saturation (outside skincare scope).', 
+    TRUE
+),
+(
+    48065, 
+    'GRANZIA RABITA DIGITAL PTDS ميزان 150 كجم', 
+    'جرانزيا رابيتا ديجيتال ميزان إلكتروني 150 كجم', 
+    650.00, 650.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)',
+    'Body_Composition_Measurement', 
+    'digital_body_scale', 
+    'Digital electronic body scale up to 150 kg (outside skincare scope).', 
+    TRUE
+),
+(
+    104016, 
+    'GRANZIA RAPID THERMOMETER (KFT-05) ترمومتر', 
+    'جرانزيا رابيد ترمومتر قياس حرارة رقمي', 
+    190.00, 190.00, 'Temperatur', 'مستلزمات الطبية (مستلزمات)',
+    'Body_Temperature_Monitoring', 
+    'digital_thermometer', 
+    'Digital clinical thermometer (KFT-05) for body temperature measurement (outside skincare scope).', 
+    TRUE
+),
+(
+    85035, 
+    'GRANZIA SAMSONTEMP #C# ترمومتر جبهة', 
+    'جرانزيا سامسون تيمب ترمومتر قياس حرارة الجبهة', 
+    460.00, 460.00, 'Temperatur', 'مستلزمات الطبية (مستلزمات)',
+    'Body_Temperature_Monitoring', 
+    'forehead_thermometer', 
+    'Forehead thermometer for non-invasive body temperature measurement (outside skincare scope).', 
+    TRUE
+),
+(
+    116479, 
+    'GRANZIA SEA &SHOPPING BAG هدية علي كل جهاز ضغط هـ', 
+    'جرانزيا حقيبة تسوق وبحر هدية', 
+    0.50, 0.50, 'Chest Supp', 'تكنولجي للمستلزمات الطبيه',
+    'Promotional_Merchandise', 
+    'promotional_gift_bag', 
+    'Promotional shopping/beach gift bag bundled with blood pressure monitors (outside skincare scope).', 
+    TRUE
+),
+(
+    145993, 
+    'GRANZIA SILICONE CHILD NEBULIZER MASK(MESHTASK-1)', 
+    'جرانزيا ماسك استنشاق نيبولايزر سيليكون للأطفال', 
+    150.00, 150.00, 'Baby Feed', 'مستلزمات الطبية (مستلزمات)',
+    'Respiratory_Therapy', 
+    'nebulizer_mask_accessory', 
+    'Pediatric silicone nebulizer mask for child inhalation therapy (outside skincare scope).', 
+    TRUE
+),
+(
+    105730, 
+    'GRANZIA MEJOZAR (HT721) مقياس طول', 
+    'جرانزيا ميجوزار مقياس طول', 
+    1100.00, 1100.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)',
+    'Body_Composition_Measurement', 
+    'height_stadiometer', 
+    'Height measurement stadiometer (HT721) for anthropometric height assessment (outside skincare scope).', 
+    TRUE
+),
+(
+    130479, 
+    'GRANZIA MINI PULSE OXIMETER (PULSOKI) جهاز قياس ا', 
+    'جرانزيا ميني بولسوكي جهاز قياس نسبة الأكسجين بالدم', 
+    1250.00, 1250.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)',
+    'Respiratory_Diagnostics', 
+    'pulse_oximeter', 
+    'Compact finger pulse oximeter for blood oxygen monitoring (outside skincare scope).', 
+    TRUE
+),
+(
+    123481, 
+    'GRANZIA MONITOR (GRANTITO) (TMB-1585-S) جهاز ضغط ب', 
+    'جرانزيا جرانتيتو جهاز قياس ضغط الدم', 
+    1750.00, 1750.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)',
+    'Cardiovascular_Diagnostics', 
+    'digital_blood_pressure_monitor', 
+    'Digital blood pressure monitor (Grantito TMB-1585-S) for BP monitoring (outside skincare scope).', 
+    TRUE
+),
+(
+    123482, 
+    'GRANZIA MONITOR (TRIPIONI) (TMB-2083) USB جهاز ضغط', 
+    'جرانزيا تريبيوني جهاز قياس ضغط الدم بمنفذ USB', 
+    1490.00, 1490.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)',
+    'Cardiovascular_Diagnostics', 
+    'digital_blood_pressure_monitor', 
+    'USB-powered digital blood pressure monitor (Tripioni TMB-2083) (outside skincare scope).', 
+    TRUE
+),
+(
+    138889, 
+    'GRANZIA MONITOR ALTEZZA(PRO) LD526 جهاز ضغط بشاحن', 
+    'جرانزيا ألتيزا برو جهاز قياس ضغط الدم بشاحن', 
+    1350.00, 1350.00, 'dosage', 'مستلزمات الطبية (مستلزمات)',
+    'Cardiovascular_Diagnostics', 
+    'digital_blood_pressure_monitor', 
+    'Rechargeable digital blood pressure monitor (Altezza Pro LD526) (outside skincare scope).', 
+    TRUE
+),
+(
+    146218, 
+    'GRANZIA MONITOR ASTRO MAX USB جهاز ضغط + بطارية مد', 
+    'جرانزيا أسترو ماكس جهاز قياس ضغط الدم ببطارية مدمجة ومنفذ USB', 
+    1600.00, 1600.00, 'Blood Pres', 'مستلزمات الطبية (مستلزمات)',
+    'Cardiovascular_Diagnostics', 
+    'digital_blood_pressure_monitor', 
+    'Digital blood pressure monitor (Astro Max) with built-in battery and USB port (outside skincare scope).', 
+    TRUE
+),
+(
+    124324, 
+    'GRANZIA MONITOR ASTRO PRO (TMB-1490-CS) جهاز ضغط ب', 
+    'جرانزيا أسترو برو جهاز قياس ضغط الدم', 
+    1600.00, 1600.00, 'Blood Pres', 'مستلزمات الطبية (مستلزمات)',
+    'Cardiovascular_Diagnostics', 
+    'digital_blood_pressure_monitor', 
+    'Digital blood pressure monitor (Astro Pro TMB-1490-CS) for BP measurement (outside skincare scope).', 
+    TRUE
+),
+(
+    128658, 
+    'GRANZIA MONITOR FACILITA(LD-569) USB جهاز ضغط', 
+    'جرانزيا فاسيليتا جهاز قياس ضغط الدم بمنفذ USB', 
+    1290.00, 1290.00, 'Blood Pres', 'مستلزمات الطبية (مستلزمات)',
+    'Cardiovascular_Diagnostics', 
+    'digital_blood_pressure_monitor', 
+    'USB-powered digital blood pressure monitor (Facilita LD-569) (outside skincare scope).', 
+    TRUE
+),
+(
+    4320, 
+    'GRANZIA MONITOR GRAND REST جهاز ضغط معصم #C#', 
+    'جرانزيا جراند ريست جهاز قياس ضغط الدم للمعصم', 
+    890.00, 890.00, 'Blood Mete', 'مستلزمات الطبية (مستلزمات)',
+    'Cardiovascular_Diagnostics', 
+    'wrist_blood_pressure_monitor', 
+    'Wrist blood pressure monitor (Grand Rest) for blood pressure tracking (outside skincare scope).', 
+    TRUE
+),
+(
+    128656, 
+    'GRANZIA MONITOR LEGANZA(LD-528) USB جهاز ضغط', 
+    'جرانزيا ليجانزا جهاز قياس ضغط الدم بمنفذ USB', 
+    1660.00, 1660.00, 'Blood Pres', 'مستلزمات الطبية (مستلزمات)',
+    'Cardiovascular_Diagnostics', 
+    'digital_blood_pressure_monitor', 
+    'USB-powered digital blood pressure monitor (Leganza LD-528) (outside skincare scope).', 
+    TRUE
+),
+(
+    146217, 
+    'GRANZIA MONITOR SMARTA LUXURY USB جهاز ضغط + بطار', 
+    'جرانزيا سمارتا لاكشري جهاز قياس ضغط الدم ببطارية ومنفذ USB', 
+    1650.00, 1650.00, 'Blood Pres', 'مستلزمات الطبية (مستلزمات)',
+    'Cardiovascular_Diagnostics', 
+    'digital_blood_pressure_monitor', 
+    'Digital blood pressure monitor (Smarta Luxury) with battery and USB charging (outside skincare scope).', 
+    TRUE
+),
+(
+    101737, 
+    'GRANZIA MONITOR SMARTA TOP LINE (TMB-995) جهاز ضغط', 
+    'جرانزيا سمارتا توب لاين جهاز قياس ضغط الدم', 
+    1650.00, 1650.00, 'Blood Pres', 'مستلزمات الطبية (مستلزمات)',
+    'Cardiovascular_Diagnostics', 
+    'digital_blood_pressure_monitor', 
+    'Digital blood pressure monitor (Smarta Top Line TMB-995) for BP monitoring (outside skincare scope).', 
+    TRUE
+),
+(
+    134528, 
+    'GRANZIA MONITOR USB (SYNCOTENS) جهاز ضغط بشاحن', 
+    'جرانزيا سينكوتينز جهاز قياس ضغط الدم بشاحن ومنفذ USB', 
+    1750.00, 1750.00, 'dosage', 'مستلزمات الطبية (مستلزمات)',
+    'Cardiovascular_Diagnostics', 
+    'digital_blood_pressure_monitor', 
+    'Rechargeable USB blood pressure monitor (Syncotens) for BP measurement (outside skincare scope).', 
+    TRUE
+),
+(
+    118416, 
+    'GRANZIA NASAL ASPIRATOR INVERSONEB CHILD مخاط اطفال', 
+    'جرانزيا إنفيرسونيب شفاط مخاط للأنف للأطفال', 
+    135.00, 135.00, 'NA', 'تكنولجي للمستلزمات الطبيه',
+    'ENT_Nasal_Care', 
+    'nasal_aspirator', 
+    'Pediatric nasal aspirator for clearing nasal mucus in children (outside skincare scope).', 
+    TRUE
+),
+(
+    127076, 
+    'GRANZIA NASOBELLO NASAL ASPIRATOR شفاط مخاط كهربائي', 
+    'جرانزيا نازوبيلو شفاط مخاط كهربائي للأنف', 
+    1300.00, 1300.00, 'Other Devi', 'تكنولجي للمستلزمات الطبيه',
+    'ENT_Nasal_Care', 
+    'electric_nasal_aspirator', 
+    'Electric nasal aspirator (Nasobello) for nasal congestion and mucus removal (outside skincare scope).', 
+    TRUE
+),
+(
+    146798, 
+    'GRANZIA NASOMIZA NASAL ASPIRATOR شفاط مخاط كهربائي', 
+    'جرانزيا نازوميزا شفاط مخاط كهربائي للأنف', 
+    1800.00, 1800.00, 'Other Devi', 'تكنولجي للمستلزمات الطبيه',
+    'ENT_Nasal_Care', 
+    'electric_nasal_aspirator', 
+    'Electric nasal aspirator (Nasomiza) for nasal clearance (outside skincare scope).', 
+    TRUE
+),
+(
+    136913, 
+    'GRANZIA NEBULIZER COMPATTO (S) جهاز مضاد للصدمات', 
+    'جرانزيا كومباتو إس جهاز استنشاق نيبولايزر مضاد للصدمات', 
+    1300.00, 1300.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)',
+    'Respiratory_Therapy', 
+    'compressor_nebulizer', 
+    'Shock-resistant nebulizer device (Compatto S) for aerosol respiratory therapy (outside skincare scope).', 
+    TRUE
+),
+(
+    46549, 
+    'GRANZIA NEBULIZER COMPATTO جهاز مضاد للصدمات', 
+    'جرانزيا كومباتو جهاز استنشاق نيبولايزر مضاد للصدمات', 
+    1500.00, 1500.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)',
+    'Respiratory_Therapy', 
+    'compressor_nebulizer', 
+    'Shock-resistant nebulizer device (Compatto) for inhalation therapy (outside skincare scope).', 
+    TRUE
+),
+(
+    127117, 
+    'GRANZIA DIGITAL THERMOMETER (TMP-06) ترمومتر كود ب', 
+    'جرانزيا ترمومتر قياس حرارة رقمي TMP-06', 
+    225.00, 225.00, 'NA', 'مستلزمات الطبية (مستلزمات)',
+    'Body_Temperature_Monitoring', 
+    'digital_thermometer', 
+    'Digital body thermometer (TMP-06) for clinical temperature checks (outside skincare scope).', 
+    TRUE
+),
+(
+    136912, 
+    'GRANZIA DIGITAL THERMOMETER( DT-03) ترمومتر', 
+    'جرانزيا ترمومتر قياس حرارة رقمي DT-03', 
+    80.00, 80.00, 'Temperatur', 'مستلزمات الطبية (مستلزمات)',
+    'Body_Temperature_Monitoring', 
+    'digital_thermometer', 
+    'Digital clinical thermometer (DT-03) for temperature measurement (outside skincare scope).', 
+    TRUE
+),
+(
+    141954, 
+    'GRANZIA DISPOSABLE EAR THERMOMETER PROBE COVER', 
+    'جرانزيا أغطية ترمومتر الأذن للاستخدام الواحد', 
+    65.00, 65.00, 'Temperatur', 'مستلزمات الطبية (مستلزمات)',
+    'Body_Temperature_Monitoring', 
+    'thermometer_probe_covers', 
+    'Disposable probe covers for ear thermometers to maintain hygiene (outside skincare scope).', 
+    TRUE
+),
+(
+    3573, 
+    'GRANZIA DISTEMPO INFRARED THERM #C# ترمومتر عن بد', 
+    'جرانزيا ديستيمبو ترمومتر قياس حرارة بالأشعة تحت الحمراء عن بعد', 
+    900.00, 900.00, 'Temperatur', 'مستلزمات الطبية (مستلزمات)',
+    'Body_Temperature_Monitoring', 
+    'infrared_thermometer', 
+    'Non-contact infrared thermometer (Distempo) for distance temperature measurement (outside skincare scope).', 
+    TRUE
+),
+(
+    39469, 
+    'GRANZIA EASY FEED MANUAL BREAST PUMP#C# شفاط يدوى', 
+    'جرانزيا إيزي فيد شفاط ثدي يدوي', 
+    650.00, 650.00, 'Other Mate', 'تكنولجي للمستلزمات الطبيه',
+    'Maternal_Lactation_Care', 
+    'manual_breast_pump', 
+    'Manual breast pump (Easy Feed) for maternal milk expression (outside skincare scope).', 
+    TRUE
+),
+(
+    122035, 
+    'GRANZIA ELECTRIC FEET WARMER(FEETWARM-33) وسادة', 
+    'جرانزيا وسادة تدفئة كهربائية للقدمين', 
+    1300.00, 1300.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)',
+    'Thermal_Pain_Comfort_Care', 
+    'electric_foot_warmer', 
+    'Electric foot warmer (FeetWarm-33) for localized thermal comfort (outside skincare scope).', 
+    TRUE
+),
+(
+    38225, 
+    'GRANZIA FEEDMOM MANUAL BREAST PUMP شفاط لبن سيليكون', 
+    'جرانزيا فيد مام شفاط ثدي سيليكون يدوي', 
+    350.00, 350.00, 'Other Mate', 'تكنولجي للمستلزمات الطبيه',
+    'Maternal_Lactation_Care', 
+    'manual_breast_pump', 
+    'Manual silicone breast pump (FeedMom) for maternal milk expression (outside skincare scope).', 
+    TRUE
+),
+(
+    136911, 
+    'GRANZIA FLEXIBLE DIGITAL THERMOMETER (DT-04) ترموم', 
+    'جرانزيا ترمومتر قياس حرارة رقمي مرن DT-04', 
+    100.00, 100.00, 'Temperatur', 'مستلزمات الطبية (مستلزمات)',
+    'Body_Temperature_Monitoring', 
+    'digital_thermometer', 
+    'Flexible-tip digital thermometer (DT-04) for comfortable temperature checks (outside skincare scope).', 
+    TRUE
+),
+(
+    104015, 
+    'GRANZIA FLEXIBLE THERMOMETER (KFT-04) ترمومتر كود', 
+    'جرانزيا ترمومتر قياس حرارة مرن KFT-04', 
+    160.00, 160.00, 'Temperatur', 'مستلزمات الطبية (مستلزمات)',
+    'Body_Temperature_Monitoring', 
+    'digital_thermometer', 
+    'Flexible thermometer (KFT-04) for body temperature measurement (outside skincare scope).', 
+    TRUE
+),
+(
+    116832, 
+    'GRANZIA FOSTERFEED BREAST PUMP شفاط ثدي كهربائي', 
+    'جرانزيا فوستر فيد شفاط ثدي كهربائي', 
+    6100.00, 6100.00, 'Breast Milk', 'تكنولجي للمستلزمات الطبيه',
+    'Maternal_Lactation_Care', 
+    'electric_breast_pump', 
+    'Electric breast pump (FosterFeed) for maternal lactation care (outside skincare scope).', 
+    TRUE
+),
+(
+    112283, 
+    'GRANZIA FRIGITEMP THERMOMETER ترمومتر حرارة ورطوبة', 
+    'جرانزيا فريجي تيمب ترمومتر قياس الحرارة والرطوبة', 
+    400.00, 400.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)',
+    'Environmental_Monitoring', 
+    'thermo_hygrometer', 
+    'Thermo-hygrometer (FrigiTemp) for ambient temperature and humidity monitoring (outside skincare scope).', 
+    TRUE
+),
+(
+    25727, 
+    'GRANZIA GOLDEN FEED BREAST PUMP شفاط كهربائي', 
+    'جرانزيا جولدن فيد شفاط ثدي كهربائي', 
+    6400.00, 6400.00, 'Breast Milk', 'تكنولجي للمستلزمات الطبيه',
+    'Maternal_Lactation_Care', 
+    'electric_breast_pump', 
+    'Electric breast pump (Golden Feed) for maternal milk expression (outside skincare scope).', 
+    TRUE
+),
+(
+    145148, 
+    'GRANZIA GUN MASSAGER(GRIPIMAX) جهاز مساج', 
+    'جرانزيا جريبي ماكس مسدس مساج', 
+    2290.00, 2290.00, 'Other Body', 'مستلزمات الطبية (مستلزمات)',
+    'Musculoskeletal_Recovery', 
+    'percussion_massage_gun', 
+    'Percussion massage gun (Gripimax) for muscle relaxation and recovery (outside skincare scope).', 
+    TRUE
+),
+(
+    145147, 
+    'GRANZIA GUN MASSAGER(TORQUEFIT) جهاز مساج', 
+    'جرانزيا تورك فيت مسدس مساج', 
+    2150.00, 2150.00, 'Other Body', 'مستلزمات الطبية (مستلزمات)',
+    'Musculoskeletal_Recovery', 
+    'percussion_massage_gun', 
+    'Percussion massage gun (TorqueFit) for muscle relief and recovery (outside skincare scope).', 
+    TRUE
+),
+(
+    137891, 
+    'GRANZIA HANDHELD MASSAGER(ALISTA) جهاز مساج', 
+    'جرانزيا أليستا جهاز مساج يدوي', 
+    1300.00, 1300.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)',
+    'Musculoskeletal_Recovery', 
+    'handheld_massager', 
+    'Handheld massager (Alista) for targeted muscular soothing and relief (outside skincare scope).', 
+    TRUE
+),
+(
+    122034, 
+    'GRANZIA HEATING PAD FOR NECK&BACK-74 وسادة', 
+    'جرانزيا وسادة تدفئة كهربائية للرقبة والظهر', 
+    1300.00, 1300.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)',
+    'Thermal_Pain_Comfort_Care', 
+    'electric_heating_pad', 
+    'Electric heating pad for neck and back thermal comfort and muscle tension relief (outside skincare scope).', 
+    TRUE
+),
+(
+    141953, 
+    'GRANZIA INFRARED THERMOMETER (AURATEMP) ترمومتر اد', 
+    'جرانزيا أورا تيمب ترمومتر أذن بالأشعة تحت الحمراء', 
+    900.00, 900.00, 'Temperatur', 'مستلزمات الطبية (مستلزمات)',
+    'Body_Temperature_Monitoring', 
+    'ear_infrared_thermometer', 
+    'Infrared ear thermometer (AuraTemp) for tympanic body temperature measurement (outside skincare scope).', 
+    TRUE
+),
+(
+    145303, 
+    'GRANZIA INVERSOREG NASAL IRRIGATOR شفاط مخاط', 
+    'جرانزيا إنفيرسوريج جهاز غسيل وشفط الأنف', 
+    290.00, 290.00, 'Other Devi', 'تكنولجي للمستلزمات الطبيه',
+    'ENT_Nasal_Care', 
+    'nasal_irrigator_aspirator', 
+    'Nasal irrigator and aspirator (Inversoreg) for nasal cleansing and mucus clearance (outside skincare scope).', 
+    TRUE
+),
+(
+    53108, 
+    'GRANZIA AERO CHAMPER VENTO-3 ايروشامبر كبار', 
+    'جرانزيا إيرو تشامبر فينتو 3 جهاز استنشاق للكبار', 
+    290.00, 290.00, 'New Entry', 'مستلزمات الطبية (مستلزمات)',
+    'Respiratory_Therapy', 
+    'aerosol_spacer_chamber', 
+    'Adult aerosol spacer chamber (Aero Chamber Vento-3) for metered-dose inhalers (outside skincare scope).', 
+    TRUE
+),
+(
+    131739, 
+    'GRANZIA ARMESTO ARM SWEAT PADS 30PCS #C# وسائد ام', 
+    'جرانزيا أرميستو وسائد امتصاص العرق للإبط 30 قطعة', 
+    280.00, 280.00, 'Other Devi', 'تكنولجي للمستلزمات الطبيه',
+    'Personal_Hygiene_Accessories', 
+    'underarm_sweat_pads', 
+    'Disposable underarm sweat-absorbing pads (30 pcs) for garment protection (outside skincare scope).', 
+    TRUE
+),
+(
+    133670, 
+    'GRANZIA (CILINDRICA) مرتبة هوائية', 
+    'جرانزيا سيليندريكا مرتبة هوائية طبية', 
+    2600.00, 2600.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)',
+    'Home_Care_Mobility_Support', 
+    'medical_air_mattress', 
+    'Cylindrical medical air mattress (Cilindrica) for bedridden patient support (outside skincare scope).', 
+    TRUE
+),
+(
+    146223, 
+    'GRANZIA (GOLD)SOLOFEED BREAST PUMP شفاط ثدي كهربائي', 
+    'جرانزيا جولد سولوفيد شفاط ثدي كهربائي', 
+    3200.00, 3200.00, 'Other Mate', 'تكنولجي للمستلزمات الطبيه',
+    'Maternal_Lactation_Care', 
+    'electric_breast_pump', 
+    'Gold edition electric breast pump (SoloFeed) for maternal lactation support (outside skincare scope).', 
+    TRUE
+),
+(
+    146934, 
+    'GRANZIA (LINKLATTE)BREAST MILK BAG180ML30PCS اكياس', 
+    'جرانزيا لينك لاتيه أكياس حفظ حليب الأم 180 مل 30 كيس', 
+    590.00, 590.00, 'Baby Feed', 'تكنولجي للمستلزمات الطبيه',
+    'Maternal_Lactation_Care', 
+    'breast_milk_storage_bags', 
+    'Breast milk storage bags (180 ml x 30 pcs, LinkLatte) for maternal milk preservation (outside skincare scope).', 
+    TRUE
+),
+(
+    109629, 
+    'GRANZIA (NC-6)INFRARED THERM ترمومتر عن بد', 
+    'جرانزيا ترمومتر قياس حرارة بالأشعة تحت الحمراء عن بعد NC-6', 
+    750.00, 750.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)',
+    'Body_Temperature_Monitoring', 
+    'infrared_thermometer', 
+    'Non-contact infrared thermometer (NC-6) for distance temperature checks (outside skincare scope).', 
+    TRUE
+),
+(
+    46511, 
+    'GRANZIA (PADOTRIX-F) MATTRESS غيار مرتبة', 
+    'جرانزيا بادوتريكس إف غيار مرتبة هوائية', 
+    1050.00, 1050.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)',
+    'Home_Care_Mobility_Support', 
+    'air_mattress_replacement', 
+    'Replacement air mattress pad (Padotrix-F) for medical pressure-relief beds (outside skincare scope).', 
+    TRUE
+),
+(
+    84059, 
+    'GRANZIA AERO CHAMPER VENTO-M-1 ايروشامبر اطفال اقل م', 
+    'جرانزيا إيرو تشامبر فينتو إم 1 جهاز استنشاق للأطفال الرضع', 
+    320.00, 320.00, 'Baby Feed', 'مستلزمات الطبية (مستلزمات)',
+    'Respiratory_Therapy', 
+    'aerosol_spacer_chamber', 
+    'Infant aerosol spacer chamber (Aero Chamber Vento-M-1) for baby inhalation therapy (outside skincare scope).', 
+    TRUE
+),
+(
+    84062, 
+    'GRANZIA AERO CHAMPER VENTO-M-2 ايروشامبر اطفال من', 
+    'جرانزيا إيرو تشامبر فينتو إم 2 جهاز استنشاق للأطفال', 
+    320.00, 320.00, 'Baby Feed', 'مستلزمات الطبية (مستلزمات)',
+    'Respiratory_Therapy', 
+    'aerosol_spacer_chamber', 
+    'Pediatric aerosol spacer chamber (Aero Chamber Vento-M-2) for child inhalation therapy (outside skincare scope).', 
+    TRUE
+),
+(
+    47386, 
+    'GRANZIA AUTOARM MONITOR جهاز ضغط + بطارية مدمجة 3', 
+    'جرانزيا أوتو آرم جهاز قياس ضغط الدم ببطارية مدمجة', 
+    2200.00, 2200.00, 'Temperatur', 'مستلزمات الطبية (مستلزمات)',
+    'Cardiovascular_Diagnostics', 
+    'digital_blood_pressure_monitor', 
+    'Upper-arm digital blood pressure monitor (AutoArm) with built-in battery (outside skincare scope).', 
+    TRUE
+),
+(
+    129490, 
+    'GRANZIA BAMBINO MILK STORAGE BOTTLE150ML4PCS بوات', 
+    'جرانزيا بامبينو عبوات حفظ حليب الأم 150 مل 4 عبوات', 
+    420.00, 420.00, 'Baby Feed', 'تكنولجي للمستلزمات الطبيه',
+    'Maternal_Lactation_Care', 
+    'breast_milk_storage_bottles', 
+    'Breast milk storage bottles (150 ml x 4 pcs, Bambino) for milk expression storage (outside skincare scope).', 
+    TRUE
+),
+(
+    104550, 
+    'GRANZIA BODY ANALYSIS SCALE200KG(BF500) ميزان', 
+    'جرانزيا ميزان تحليل مكونات الجسم 200 كجم BF500', 
+    3300.00, 3300.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)',
+    'Body_Composition_Measurement', 
+    'body_composition_scale', 
+    'Body composition analysis scale up to 200 kg (BF500) for weight and body metrics (outside skincare scope).', 
+    TRUE
+),
+(
+    131958, 
+    'GRANZIA CASALATTE BREAST MILK BAG 200ML30PCS اكياس', 
+    'جرانزيا كازا لاتيه أكياس حفظ حليب الأم 200 مل 30 كيس', 
+    270.00, 270.00, 'Baby Feed', 'تكنولجي للمستلزمات الطبيه',
+    'Maternal_Lactation_Care', 
+    'breast_milk_storage_bags', 
+    'Breast milk storage bags (200 ml x 30 pcs, CasaLatte) for milk preservation (outside skincare scope).', 
+    TRUE
+),
+(
+    145304, 
+    'GRANZIA CLARINOSE ELECTRIC NASAL IRRIGATOR', 
+    'جرانزيا كلارينوز جهاز غسيل الأنف الكهربائي', 
+    1700.00, 1700.00, 'Other Devi', 'تكنولجي للمستلزمات الطبيه',
+    'ENT_Nasal_Care', 
+    'electric_nasal_irrigator', 
+    'Electric nasal irrigator (Clarinose) for nasal irrigation and sinus hygiene (outside skincare scope).', 
+    TRUE
+),
+(
+    104072, 
+    'GRANZIA CLASSICO سماعة ايطالي', 
+    'جرانزيا كلاسيكو سماعة طبيب إيطالي', 
+    210.00, 210.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)',
+    'Clinical_Diagnostic_Tools', 
+    'stethoscope', 
+    'Stethoscope (Classico) for auscultation and clinical examination (outside skincare scope).', 
+    TRUE
+),
+(
+    46490, 
+    'GRANZIA COMPRESSOR NEBULIZER PURE جهاز', 
+    'جرانزيا بيور جهاز استنشاق نيبولايزر', 
+    1670.00, 1670.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)',
+    'Respiratory_Therapy', 
+    'compressor_nebulizer', 
+    'Compressor nebulizer (Pure) for respiratory aerosol therapy (outside skincare scope).', 
+    TRUE
+),
+(
+    116667, 
+    'GRANZIA COMPRESSOR NEBULIZER(TURBO) جهاز #C#', 
+    'جرانزيا توربو جهاز استنشاق نيبولايزر', 
+    1315.00, 1315.00, 'Other Devi', 'مستلزمات الطبية (مستلزمات)',
+    'Respiratory_Therapy', 
+    'compressor_nebulizer', 
+    'Compressor nebulizer (Turbo) for aerosol inhalation therapy (outside skincare scope).', 
+    TRUE
+),
+(
+    104166, 
+    'GRANZIA DIGITAL THERMOMETER (KFT-03) ترمومتر', 
+    'جرانزيا ترمومتر قياس حرارة رقمي KFT-03', 
+    95.00, 95.00, 'Temperatur', 'مستلزمات الطبية (مستلزمات)',
+    'Body_Temperature_Monitoring', 
+    'digital_thermometer', 
+    'Digital thermometer (KFT-03) for body temperature monitoring (outside skincare scope).', 
+    TRUE
+);
+
 
 
 
