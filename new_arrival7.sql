@@ -1,4 +1,4 @@
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (146244, 'SORALONE #ع# ACNE PRONE CREAM GEL60ML', 180.00, 180.00, 'COSMO-MI', 'MAJESTIC BIO PHA'),
 (145900, 'SORALONE #ع# CICA LIP BALM 5ML', 160.00, 160.00, 'COSMO-MI', 'MAJESTIC BIO PHA'),
 (110013, 'SORALONE SKIN CREAM MOISTURIZ 60ML', 200.00, 200.00, 'COSMO-MI', 'MAJESTIC BIO PHA'),
@@ -11,8 +11,8 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (110014, 'SORALONE #ع# HAIR SHAMP ANTI-DAND250ML ضد القشرة', 295.00, 295.00, 'COSMO-MI', 'MAJESTIC BIO PHA'),
 (145929, 'SORALONE #ع# (UREA 5%) HAND CREAM 60ML', 180.00, 180.00, 'COSMO-MI', 'MAJESTIC BIO PHA'),
 (135402, 'SORALONE #ع# HYDRA CREAM GEL 100ML', 275.00, 275.00, 'COSMO-MI', 'MAJESTIC BIO PHA'),
-(134255, 'SORALONE #ع# CICA CREAM GEL 60ML', 295.00, 295.00, 'COSMO-MI', 'MAJESTIC BIO PHA');
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+(134255, 'SORALONE #ع# CICA CREAM GEL 60ML', 295.00, 295.00, 'COSMO-MI', 'MAJESTIC BIO PHA'),
+
 (94702, 'TETRA#ع# GLOW WHITE DAY CREAM SPF30 50GM', 390.00, 390.00, 'COSMO-MI', 'MAQAM'),
 (142974, 'TETRA#ع# GLOW WHITENING BODY LOTION200GM', 340.00, 340.00, 'COSMO-MI', 'MAQAM'),
 (132531, 'TETRA#ع# HYDRO CERAMIDE CREAM CLEANSER250ML للوجه', 285.00, 285.00, 'COSMO-MI', 'MAQAM'),
@@ -31,14 +31,14 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (130655, 'TETRASOL - GEL 50 GM~ ت.ج#B#', 495.00, 495.00, 'TOPICAL', 'شركة عاليا جروب'),
 (131087, 'TETRASOL SPRAY 60 ML~ ت.ج', 495.00, 495.00, 'TOPICAL', 'شركة عاليا جروب'),
 (124053, 'TETRASOL SPRAY 60 ML~ ت.ق', 350.00, 350.00, 'TOPICAL', 'شركة عاليا جروب'),
-(140025, 'TETRATOVAL INTENSIVE FOAM HAIR LOSS150Mفوم مركز لنمو', 200.00, 200.00, 'COSMO-MI', 'شركة سبايرو فارما');
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+(140025, 'TETRATOVAL INTENSIVE FOAM HAIR LOSS150Mفوم مركز لنمو', 200.00, 200.00, 'COSMO-MI', 'شركة سبايرو فارما'),
+
 (142975, 'TETRA #ع#HYDRO UREA (5%) CREAM 75G المناطق الحساسة', 135.00, 135.00, 'COSMO-MI', 'MAQAM'),
 (129614, 'TETRA #ع#HYDRO(PANTHE CREAM)MOIST50G', 85.00, 85.00, 'COSMO-MI', 'MAQAM'),
 (129616, 'TETRA HYDRO (MICELLAR WATER) OIL 150ML #C#', 210.00, 210.00, 'COSMO-MI', 'MAQAM'),
 (129606, 'TETRA #ع# GLOW DEODORANT (UNSCENTED) 50M بدون رائح', 275.00, 275.00, 'COSMO-MI', 'MAQAM'),
-(129605, 'TETRA #ع# GLOW DEODORANT (CRAZY LOVE) 50M', 275.00, 275.00, 'COSMO-MI', 'MAQAM');
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+(129605, 'TETRA #ع# GLOW DEODORANT (CRAZY LOVE) 50M', 275.00, 275.00, 'COSMO-MI', 'MAQAM'),
+
 (132528, 'TETRA #ع# HYDRO (HAND CREAM) INTENSE MOIST 75G', 150.00, 150.00, 'COSMO-MI', 'MAQAM'),
 (129607, 'TETRA #ع# GLOW DEODORANT (ESCAPE) 50M', 275.00, 275.00, 'COSMO-MI', 'MAQAM'),
 (129609, 'TETRA #ع# GLOW DEODORANT (OXYGEN BUB) 50M', 275.00, 275.00, 'COSMO-MI', 'MAQAM'),
@@ -55,8 +55,8 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (97829, 'TETRA #ع#GLOW WHITE NIGHT CREAM 30GM', 375.00, 375.00, 'COSMO-MI', 'MAQAM'),
 (142977, 'TETRA #ع#HYDRO CERAMID(VANILLA)BODY LOTION250ML', 295.00, 295.00, 'COSMO-MI', 'MAQAM'),
 (130384, 'TETRA #ع#HYDRO CERAMIDE CREAM DRY SKIN 50GM', 295.00, 295.00, 'COSMO-MI', 'MAQAM'),
-(130383, 'TETRA #ع#HYDRO CERAMIDE GEL OILY SKIN 50GM', 310.00, 310.00, 'COSMO-MI', 'MAQAM');
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+(130383, 'TETRA #ع#HYDRO CERAMIDE GEL OILY SKIN 50GM', 310.00, 310.00, 'COSMO-MI', 'MAQAM'),
+
 (129723, 'BIOLIQ 25+ (MOIST CREAM MIXED SKIN) 50ML', 550.00, 550.00, 'COSMO-MI', 'X FACTOR BIOLIQ'),
 (129713, 'BIOLIQ DERMO (DAY CREAM) ACNE PRON 50ML', 499.00, 499.00, 'COSMO-MI', 'X FACTOR BIOLIQ'),
 (129714, 'BIOLIQ DERMO (NIGHT CREAM ) ACNE PRON 50ML', 499.00, 499.00, 'COSMO-MI', 'X FACTOR BIOLIQ'),
@@ -70,8 +70,8 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (129720, 'BIOLIQ 25+ (MOIST EYE CREAM) 15ML', 550.00, 550.00, 'COSMO-MI', 'X FACTOR BIOLIQ'),
 (145004, 'BIOLIQ CICA OIL STRETCH MARKS 30ML', 799.00, 799.00, 'COSMO-MI', 'X FACTOR BIOLIQ'),
 (141934, 'BIOLIQ PRO RETINOL NIGHT SERUM20M(REJUVENATING)', 899.00, 899.00, 'COSMO-MI', 'X FACTOR BIOLIQ'),
-(141933, 'BIOLIQ PRO V.C&NIACINAMIDE SERUM20M(PHOTOSTABLE)', 899.00, 899.00, 'COSMO-MI', 'X FACTOR BIOLIQ');
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+(141933, 'BIOLIQ PRO V.C&NIACINAMIDE SERUM20M(PHOTOSTABLE)', 899.00, 899.00, 'COSMO-MI', 'X FACTOR BIOLIQ'),
+
 (110555, 'HAIR #ع# DAILY GO LONG ( ELOGATION SPRAY ) 120ML', 820.00, 820.00, 'COSMO-MI', 'سكن تون'),
 (143333, 'HAIR #ع# DAILY LITT SPRITZ HAIR MIST PERFUME(4PCSX', 499.00, 499.00, 'COSMO-MI', 'سكن تون'),
 (110553, 'HAIR DAILY GO THICK MEN SHAMPOO PROCAPIL 400ML', 384.00, 384.00, 'COSMO-MI', 'سكن تون'),
@@ -86,18 +86,18 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (107894, 'HAIR DAILY GO THICK IRON&VITA D ( 5X12ML)VIALS', 909.00, 909.00, 'COSMO-MI', 'سكن تون'),
 (126511, 'HAIR DAILY#ع#GO THICK ANTI HAIR LOSS120M(SPRAY)', 609.00, 609.00, 'COSMO-MI', 'سكن تون'),
 (143334, 'HAIR DAILY#ع#NIGHT CHARM HAIR MIST PERFUME (4PCSX4', 499.00, 499.00, 'COSMO-MI', 'سكن تون'),
-(133751, 'HAIR DAILY#ع#NIGHT LAST HAIR MIST PERFUME(5PCS 40M', 490.00, 490.00, 'COSMO-MI', 'سكن تون');
+(133751, 'HAIR DAILY#ع#NIGHT LAST HAIR MIST PERFUME(5PCS 40M', 490.00, 490.00, 'COSMO-MI', 'سكن تون'),
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (144575, 'HAIROOTS AMPOULES(4X10ML)HAIR LOSS', 649.00, 649.00, 'COSMO-MI', 'PS HAIROOTS'),
 (136645, 'HAIROOTS ANTI-DANDRUFF SHAMPOO 100ML', 299.00, 299.00, 'COSMO-MI', 'PS HAIROOTS'),
 (51999, 'HAIROOTS CREAM FRIZZ HYDRATING100ML', 299.00, 299.00, 'COSMO-MI', 'PS HAIROOTS'),
 (51997, 'HAIROOTS LOTION HAIR GROWTH 75 ML', 399.00, 399.00, 'COSMO-MI', 'PS HAIROOTS'),
 (111432, 'HAIROOTS MASK FILM FORMING ACTION 150ML', 299.00, 299.00, 'COSMO-MI', 'PS HAIROOTS'),
 (120155, 'HAIROOTS SERUM REPAIRNG 50ML', 349.00, 349.00, 'COSMO-MI', 'PS HAIROOTS'),
-(83145, 'HAIROOTS SHAMP HAIR DEEP TREAT 200ML', 279.00, 279.00, 'COSMO-MI', 'PS HAIROOTS');
+(83145, 'HAIROOTS SHAMP HAIR DEEP TREAT 200ML', 279.00, 279.00, 'COSMO-MI', 'PS HAIROOTS'),
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (130636, 'SANZAL BRINE 200ML محلول مطهر ومنظف ت.ج1', 100.00, 100.00, 'TOPICAL', 'SPENDIX INC'),
 (112320, 'SANZAL HEALING BOOSTER SPRAY 75 ML ت.ع1ج1', 98.00, 98.00, 'TOPICAL', 'SPENDIX INC'),
 (123736, 'SANZAL HEALING BOOSTER SPRAY 75 ML ت.ع2ج1', 120.00, 120.00, 'TOPICAL', 'SPENDIX INC'),
@@ -108,15 +108,15 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (137904, 'SANZAL BRINE 200ML محلول مطهر ومنظف ت.ج2', 150.00, 150.00, 'TOPICAL', 'SPENDIX INC'),
 (145129, 'SANZAL HEALING BOOSTER SPRAY 50 ML ح.ا ت.ج', 281.58, 281.58, 'TOPICAL', 'SPENDIX INC'),
 (141082, 'SANZAL HEALING BOOSTER SPRAY 50 ML ح.ا ت.ق', 247.00, 247.00, 'TOPICAL', 'SPENDIX INC'),
-(146847, 'SANZAL BRINE 200ML محلول مطهر ومنظف ت.ج3', 210.00, 210.00, 'TOPICAL', 'SPENDIX INC');
+(146847, 'SANZAL BRINE 200ML محلول مطهر ومنظف ت.ج3', 210.00, 210.00, 'TOPICAL', 'SPENDIX INC'),
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (113668, 'TRESS FOLLICLE BOOSTER LOTION60ML( MC)', 260.00, 260.00, 'External Us', 'كرو انترناشيونال جروب'),
 (113674, 'TRESS FOLLICLE BOOSTER SHAMPOO150 ML SLSF ( MC)', 195.00, 195.00, 'External Us', 'كرو انترناشيونال جروب'),
 (113146, 'TRESS HAIR OIL 120 ML ح ا( MC)', 160.00, 160.00, 'External Us', 'كرو انترناشيونال جروب'),
-(113092, 'TRESS HAIR OIL 250 ML ح ا( MC)', 220.00, 220.00, 'External Us', 'كرو انترناشيونال جروب');
+(113092, 'TRESS HAIR OIL 250 ML ح ا( MC)', 220.00, 220.00, 'External Us', 'كرو انترناشيونال جروب'),
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (138288, 'RAW #ع# AFRICAN 2 IN1 SHAM&COND300M(JUNIOR)(WATER', 190.00, 190.00, 'Hair Oil0', 'شركة رو افريكان برودكتس'),
 (125128, 'RAW #ع# AFRICAN BODY WASH BLOSSOM 500ML', 125.00, 125.00, 'Skin Care F', 'شركة رو افريكان برودكتس'),
 (125129, 'RAW #ع# AFRICAN BODY WASH VERY BERRY 500M', 125.10, 125.10, 'Skin Care F', 'شركة رو افريكان برودكتس'),
@@ -134,18 +134,15 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (125127, 'RAW AFRICAN BODY WASH PINA COLADA 500ML', 125.00, 125.00, 'Skin Care F', 'شركة رو افريكان برودكتس'),
 (125131, 'RAW AFRICAN BODY WASH WHITE MUSK 500ML', 125.00, 125.00, 'Skin Care F', 'شركة رو افريكان برودكتس'),
 (112244, 'RAW BODY LOTION AFRICAN BLOSSOM 200GM', 200.00, 200.00, 'Body Fac', 'شركة رو افريكان برودكتس'),
-(128311, 'RAW#ع# AFRICAN HYDRA NOURI(MASK)(ARGAN)300GM DE', 399.00, 399.00, 'Facial Supp', 'شركة رو افريكان برودكتس');
-```[span_4](start_span)[span_4](end_span)
+(128311, 'RAW#ع# AFRICAN HYDRA NOURI(MASK)(ARGAN)300GM DE', 399.00, 399.00, 'Facial Supp', 'شركة رو افريكان برودكتس'),
 
-### 2. من الصورة الثانية (`IMG_7730.heic`):
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
 (125126, 'RAW AFRICAN BODY WASH ARABIAN OUD 500ML', 125.00, 125.00, 'Skin Care F', 'شركة رو افريكان برودكتس'),
 (109403, 'RAW #ع# AFRICAN MIRACLE FACE SERUM 30GM', 275.00, 275.00, 'Facial Supp', 'شركة رو افريكان برودكتس'),
 (123426, 'RAW #ع# AFRICAN UREA HEEL CREAM 50GM', 140.00, 140.00, 'Cream: Top', 'شركة رو افريكان برودكتس'),
-(131915, 'RAW #ع# AFRICAN COCONUT OIL 200ML زيت جوز الهند', 220.00, 220.00, 'Hair Cream', 'شركة رو افريكان برودكتس');
+(131915, 'RAW #ع# AFRICAN COCONUT OIL 200ML زيت جوز الهند', 220.00, 220.00, 'Hair Cream', 'شركة رو افريكان برودكتس'),
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (109063, 'LIXORA SK SHAMP HAIR STRONG&LONG250M SLSF تقوية شعر', 299.00, 299.00, 'COSMO-MI', 'LIXORA'),
 (109521, 'LIXORA SK SUNSCREEN GEL SPF50 75M جل واقي للشمس', 455.00, 455.00, 'COSMO-MI', 'LIXORA'),
 (109511, 'LIXORA SK WHITEING SERUM ALLSKIN50M سيرم تفتيح بشر', 800.00, 800.00, 'COSMO-MI', 'LIXORA'),
@@ -159,12 +156,11 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (109510, 'LIXORA SK WHITENING CREAM ALLSKIN50M كريم تفتيح بشر', 455.00, 455.00, 'COSMO-MI', 'LIXORA'),
 (109516, 'LIXORA SK ACNE TREAT GEL50M جل حب الشباب', 200.00, 200.00, 'COSMO-MI', 'LIXORA'),
 (139727, 'LIXORA SK HAIR SHAMP ANTI-DANDRUFF100NL جميع انواع', 350.00, 350.00, 'COSMO-MI', 'LIXORA'),
-(109070, 'LIXORA SK EMOLLIENT GEL SKIN150ML جيل ترطيب للجلد', 350.00, 350.00, 'COSMO-MI', 'LIXORA');
-```[span_4](start_span)[span_4](end_span)
+(109070, 'LIXORA SK EMOLLIENT GEL SKIN150ML جيل ترطيب للجلد', 350.00, 350.00, 'COSMO-MI', 'LIXORA'),
 
-### 2. من الصورة الثانية (`IMG_7728.heic`):
-```sql
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
+
+
 (109522, 'LIXORA SK SUNSCREEN CREAM SPF50 75M كريم واقي للش', 455.00, 455.00, 'COSMO-MI', 'LIXORA'),
 (109519, 'LIXORA SK BODY SCRUB 250ML مقشر الجسم', 299.00, 299.00, 'COSMO-MI', 'LIXORA'),
 (109515, 'LIXORA SK EYE CONTOUR SERUM30M #C# سيرم محيط العين', 455.00, 455.00, 'COSMO-MI', 'LIXORA'),
@@ -178,11 +174,11 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (109506, 'LIXORA SK ANTI-HAIR LOSS MASK ALLTYP250M ماسك تساقط', 350.00, 350.00, 'COSMO-MI', 'LIXORA'),
 (109523, 'LIXORA SK BODY LOTION 200M لوشن ترطيب الجسم', 350.00, 350.00, 'COSMO-MI', 'LIXORA'),
 (109526, 'LIXORA SK BODY MILK RADIANT SKIN200M لترطيب الجسم', 300.00, 300.00, 'COSMO-MI', 'LIXORA'),
-(136001, 'LIXORA SK CLAY MASK DEAD SEA 150M', 260.00, 260.00, 'COSMO-MI', 'LIXORA');
-```[span_5](start_span)[span_5](end_span)
+(136001, 'LIXORA SK CLAY MASK DEAD SEA 150M', 260.00, 260.00, 'COSMO-MI', 'LIXORA'),
 
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
+
 (132021, 'TWIST&GO #ع# (ORGANIC OILS) HAIR GROW 100ML', 650.00, 650.00, 'COSMO-MI', 'LEAP'),
 (147145, 'TWIST&GO #ع# ANT-DANDRUFF SHAMPOO200ML', 550.00, 550.00, 'COSMO-MI', 'LEAP'),
 (115675, 'TWIST&GO #ع# CONDENSED LOTION ANTI HAIR LOSS 100ML', 750.00, 750.00, 'COSMO-MI', 'LEAP'),
@@ -193,12 +189,11 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (144071, 'TWIST&GO #ع# ITENSIVE SCALP ACTIVATOR 30 ML', 800.00, 800.00, 'COSMO-MI', 'LEAP'),
 (111979, 'TWIST&GO #ع# LEAVE IN CREAM DRY DAMAGED 250GM', 450.00, 450.00, 'COSMO-MI', 'LEAP'),
 (116384, 'TWIST&GO #ع# LOTION HAIR LENGTH SPRAY 125ML', 800.00, 800.00, 'COSMO-MI', 'LEAP'),
-(92682, 'TWIST&GO #ع# SPRAY LOTION 250ML لوشن تساقط شعر', 900.00, 900.00, 'COSMO-MI', 'LEAP');
-```[span_2](start_span)[span_2](end_span)
+(92682, 'TWIST&GO #ع# SPRAY LOTION 250ML لوشن تساقط شعر', 900.00, 900.00, 'COSMO-MI', 'LEAP'),
 
-جاهز للدفعة التالية فور إرسالها!
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
+
 (122737, 'HYALO (4) CONTROL CREAM 100 GM 11220 ت.ج2 ع.ا مثيل', 859.00, 859.00, 'TOPICAL', 'FIDIA'),
 (134264, 'HYALO (4) CONTROL CREAM 100 GM 11220 ت.ج3 ع.ا مثيل', 977.00, 977.00, 'TOPICAL', 'FIDIA'),
 (143652, 'HYALO (4) CONTROL CREAM 100 GM~ 1122 ت.ج4 ع.ا مثيل', 999.00, 999.00, 'TOPICAL', 'FIDIA'),
@@ -214,22 +209,22 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (25179, 'HYALO KONEX SKIN SERUM 40ML', 450.00, 450.00, 'COSMO-MI', 'شركة اطلس'),
 (137174, 'HYALO 134844 معي كود صحيح', 895.00, 895.00, 'TOPICAL', 'ابوت مصر ليميتد'),
 (146014, 'HYALONE INTRA ARTICULAR INJECTION جرعة#F# ت.ج4 ا.ت', 3500.00, 3500.00, 'REFRIGATO', 'FIDIA'),
-(132587, 'HYALOPTIC 2MG/ML EYE SOLUTION 10ML125 127644 مثيل', 48.00, 48.00, 'DROPS&SF', 'فاركو 1');
-```[span_0](start_span)[span_0](end_span)
+(132587, 'HYALOPTIC 2MG/ML EYE SOLUTION 10ML125 127644 مثيل', 48.00, 48.00, 'DROPS&SF', 'فاركو 1'),
 
-### 2. مجموعة منتجات ROOT TO END (من الصورة الثانية - المورد: LEAP):
-```sql
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
+
+
+
 (140779, 'ROOT #ع# TO END DRY HAIR SHAMP200ML(OILY&GREASY)', 550.00, 550.00, 'COSMO-MI', 'LEAP'),
 (132860, 'ROOT #ع# TO END HAIR MIST (R - 1) SOLUTION 150 ML', 500.00, 500.00, 'COSMO-MI', 'LEAP'),
 (118099, 'ROOT #ع# TO END HAIR SERUM ANTI FRIZZ REPAIR 120ML', 420.00, 420.00, 'COSMO-MI', 'LEAP'),
 (118100, 'ROOT #ع# TO END LEAVE-IN CONDITIONER400ML DEEP NUT', 500.00, 500.00, 'COSMO-MI', 'LEAP'),
 (118104, 'ROOT #ع# TO END LOTION HAIR REPAIR ANTI LOSS 250ML', 600.00, 600.00, 'COSMO-MI', 'LEAP'),
-(118098, 'ROOT #ع# TO END SHAM V. DRY DAMAG500ML', 400.00, 400.00, 'COSMO-MI', 'LEAP');
-```[span_1](start_span)[span_1](end_span)
+(118098, 'ROOT #ع# TO END SHAM V. DRY DAMAG500ML', 400.00, 400.00, 'COSMO-MI', 'LEAP'),
 
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
+
 (135114, 'BIOTHERM SUN CREM SPF50+TINT LIGHT 50ML', 370.00, 370.00, 'COSMO-MI', 'DERMA NOVA'),
 (144193, 'BIOTHERM SUN GEL CREM 50ML SPF50+ قطعتين عرض سعر', 300.00, 300.00, 'COSMO-MI', 'DERMA NOVA'),
 (125675, 'BIOTHERM SUN GEL CREM(1+1)50ML SPF50+', 380.00, 380.00, 'COSMO-MI', 'DERMA NOVA'),
@@ -241,12 +236,12 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (124929, 'BIOTHERM#ع# SERUM VIT.C ANTIAGING 30ML', 399.00, 399.00, 'COSMO-MI', 'DERMA NOVA'),
 (144192, 'BIOTHERM#ع# SUN LOTION SPF50+ 150ML اسبراي', 325.00, 325.00, 'COSMO-MI', 'DERMA NOVA'),
 (129417, 'BIOTHERM#ع# WHITE CREAM SENSTIVE AREA100GM', 368.00, 368.00, 'COSMO-MI', 'DERMA NOVA'),
-(111073, 'BIOTHERM#ع# WHITENING CREAM SPF50+ 60ML', 316.00, 316.00, 'COSMO-MI', 'DERMA NOVA');
-```[span_4](start_span)[span_4](end_span)
+(111073, 'BIOTHERM#ع# WHITENING CREAM SPF50+ 60ML', 316.00, 316.00, 'COSMO-MI', 'DERMA NOVA'),
 
-### 2. من الصورة الثانية (`IMG_7693.heic`):
-```sql
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
+
+
+
 (137325, 'BIOTHERM (FOAM200M+GEL50ML)ACNE DUO عرض قطعتين', 390.00, 390.00, 'COSMO-MI', 'DERMA NOVA'),
 (125672, 'BIOTHERM #ع#(TONER) ACNE PRONE SKIN200ML', 253.00, 253.00, 'COSMO-MI', 'DERMA NOVA'),
 (129416, 'BIOTHERM #ع#ACNE PRONE SKIN GEL 50ML', 265.00, 265.00, 'COSMO-MI', 'DERMA NOVA'),
@@ -258,12 +253,11 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (133664, 'BIOTHERM ACNE BAG3X1(FOAM200M+TONER200M+GEL50M', 570.00, 570.00, 'COSMO-MI', 'DERMA NOVA'),
 (144694, 'BIOTHERM ROLL CHERRY(2)PCS 50M قطعتين عرض سعر', 285.00, 285.00, 'COSMO-MI', 'DERMA NOVA'),
 (145668, 'BIOTHERM ROLL COCONUT(2)PCS50M قطعتين عرض سعر', 285.00, 285.00, 'COSMO-MI', 'DERMA NOVA'),
-(122481, 'BIOTHERM ROLL ON CHERRY 50ML(1+50%)', 255.00, 255.00, 'COSMO-MI', 'DERMA NOVA');
-```[span_5](start_span)[span_5](end_span)
+(122481, 'BIOTHERM ROLL ON CHERRY 50ML(1+50%)', 255.00, 255.00, 'COSMO-MI', 'DERMA NOVA'),
 
-جاهز للدفعة التالية فور إرسالها!
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
+
 (141035, 'VENTAMOR SERUM 30ML + CREAM 60 GM', 360.00, 360.00, 'TOPICAL', 'برايم انتر ناشونال'),
 (116701, 'VENTAMOR SOAP 60 GM بالفحم ح.ا', 80.00, 80.00, 'External Us', 'برايم انتر ناشونال'),
 (135290, 'VENTAMOR ANTI AGING WHITENING CONTOUR CREAM 30 G', 350.00, 350.00, 'TOPICAL', 'برايم انتر ناشونال'),
@@ -281,9 +275,9 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (135291, 'VENTAMOR WHITENING NIGHT CREAM GEL 60 GM', 275.00, 275.00, 'TOPICAL', 'برايم انتر ناشونال'),
 (140472, 'VENTAMOR FACIAL WASH 200 ML 2 ت.ج', 220.00, 220.00, 'External Us', 'برايم انتر ناشونال'),
 (128628, 'VENTAMOR DOUBLE CLEANSER 120 ML', 180.00, 180.00, 'External Us', 'برايم انتر ناشونال'),
-(143157, 'VENTAMOR SUNSCREEN SPF 50+ GEL 75 GM #C. # ت.ج ح.ا', 395.00, 395.00, 'External Us', 'برايم انتر 
+(143157, 'VENTAMOR SUNSCREEN SPF 50+ GEL 75 GM #C. # ت.ج ح.ا', 395.00, 395.00, 'External Us', 'برايم انتر '),
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (136725, 'NUTRIVILLE A- AMYLASE 2000 U CEIP 120ML SYRUP', 80.00, 80.00, 'SYRUP&SI', 'PARKVILLE PHARM'),
 (139175, 'NUTRIVILLE ASHWAGANDHA 600 MG 30 TAB', 300.00, 300.00, 'ORAL', 'PARKVILLE PHARM'),
 (145931, 'NUTRIVILLE B12 1000 MCG 30 ODF STRIPS', 140.00, 140.00, 'ORAL', 'PARKVILLE PHARM'),
@@ -300,14 +294,14 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (146460, 'NUTRIVILLE VITAMIN C 1000 MG 30 TAB برطمان', 150.00, 150.00, 'ORAL', 'PARKVILLE PHARM'),
 (145252, 'NUTRIVILLE VITAMIN C PLUS 900 MG 30 CAP برطمان', 160.00, 160.00, 'ORAL', 'PARKVILLE PHARM'),
 (137038, 'NUTRIVILLE WOMEN MULTI VITAMIN 30 TAB ت.ق', 230.00, 230.00, 'ORAL', 'PARKVILLE PHARM'),
-(142787, 'NUTRIVILLE WOMEN MULTIVITAMIN 30 TAB ت.ج', 270.00, 270.00, 'ORAL', 'PARKVILLE PHARM');
-```[span_0](start_span)[span_0](end_span)
+(142787, 'NUTRIVILLE WOMEN MULTIVITAMIN 30 TAB ت.ج', 270.00, 270.00, 'ORAL', 'PARKVILLE PHARM'),
 
----
 
-### 2. مجموعة منتجات URIAGE (المورد: اي تو فارما):
-```sql
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
+
+
+
+
 (102034, 'URIAGE #ع# DEOD ROLL PUISSANCE POWER(3)50ML', 799.00, 799.00, 'COSMO-MI', 'اي تو فارما'),
 (95485, 'URIAGE #ع# DEODORANT DOUCEUR 24 H ROLL ON 50ML', 799.00, 799.00, 'COSMO-MI', 'اي تو فارما'),
 (76837, 'URIAGE #ع# DEPIDERM ANTI DARK SPOT 30ML CREAM (SPF', 1950.00, 1950.00, 'COSMO-MI', 'اي تو فارما'),
@@ -326,13 +320,13 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (106734, 'URIAGE #ع# THERMAL MIC.WATAR MIXED OILY SKIN 250ML', 715.00, 715.00, 'COSMO-MI', 'اي تو فارما'),
 (22272, 'URIAGE #ع# THERMAL WATER SLEEPING MASK 50 ML', 799.00, 799.00, 'COSMO-MI', 'اي تو فارما'),
 (89662, 'URIAGE #ع# THERMAL WATER SPRAY 150 ML', 679.00, 679.00, 'COSMO-MI', 'اي تو فارما');
-```[span_1](start_span)[span_1](end_span)
 
----
 
-### 3. مجموعة منتجات ROSTEVO (المورد: LAROSE PHARMA):
-```sql
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
+
+
+
+
 (145052, 'ROSTEVO INTIMATE FEMININE WASH 250ML ت.ج', 100.00, 100.00, 'TOPICAL', 'LAROSE PHARMA'),
 (131626, 'ROSTEVO INTIMATE FEMININE WASH 250ML ت.ق', 75.00, 75.00, 'TOPICAL', 'LAROSE PHARMA'),
 (137497, 'ROSTEVO ANTI FRIZZ HAIR MASK 250ML ت.ج', 160.00, 160.00, 'TOPICAL', 'LAROSE PHARMA'),
@@ -352,7 +346,7 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (146403, 'ROSTEVO MASSAGE GEL 50GM ت.ج', 60.00, 60.00, 'TOPICAL', 'LAROSE PHARMA'),
 (145080, 'ROSTEVO NAIL LOTION 15 ML', 90.00, 90.00, 'TOPICAL', 'LAROSE PHARMA');
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (136475, 'URIAGE #ع# THERMALE MICELLAR WATER SEN SKIN500ML', 1015.00, 1015.00, 'COSMO-MI', 'اي تو فارما'),
 (23768, 'URIAGE #ع# WATER PROOF EYE MAKE UP 100ML', 789.00, 789.00, 'COSMO-MI', 'اي تو فارما'),
 (23315, 'URIAGE #ع# XEMOSE LIP STICK 4 GM', 479.00, 479.00, 'COSMO-MI', 'اي تو فارما'),
@@ -362,7 +356,7 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (31075, 'URIAGE HYSEAC HYDRA MOIST SOOTHE SKIN40ML #C#', 999.00, 999.00, 'COSMO-MI', 'اي تو فارما'),
 (85688, 'URIAGE XEMOSE CLEANSING SYNDET 200ML #C#', 799.00, 799.00, 'COSMO-MI', 'اي تو فارما');
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (106606, 'URIAGE BARIESUN MATIFYINGFLUID SPF50+V.H 50ML #C#', 1025.00, 1025.00, 'COSMO-MI', 'اي تو فارما'),
 (103086, 'URIAGE XEMOSE CREAM LIPID-REPLENISHING.DRYSKIN 20', 1289.00, 1289.00, 'COSMO-MI', 'اي تو فارما'),
 (136769, 'URIAGE #ع# AGE FACE HYDRAT BOOSTER SERUM30ML', 1499.00, 1499.00, 'COSMO-MI', 'اي تو فارما'),
@@ -382,7 +376,7 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (139754, 'URIAGE #ع# CICA DAILY REPAIR GEL-CREAM40ML', 989.00, 989.00, 'COSMO-MI', 'اي تو فارما'),
 (136768, 'URIAGE #ع# CICA DAILY SERUM 30ML', 1559.00, 1559.00, 'COSMO-MI', 'اي تو فارما');
 
-INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+
 (133807, 'HYALONE INTRA ARTICULAR INJECTION جرعة#F# ت.ج2 ا.ت', 2800.00, 2800.00, 'REFRIGATO', 'FIDIA'),
 (131648, 'HYALOTOCO 30 CAP', 60.00, 180.00, 'ORAL', 'LAROSE PHARMA'),
 (126633, 'HYALO - FEM 250ML FEMININE WASH ~ت.ج ع.ا', 120.00, 120.00, 'TOPICAL', 'شركة اورا لاينز'),
