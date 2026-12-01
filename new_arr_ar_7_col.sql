@@ -18142,6 +18142,14 @@ INSERT INTO cosmeceutical_product_classification_full (
     TRUE
 );
 
+ALTER TABLE cosmeceutical_product_classification_full
+ADD COLUMN IF NOT EXISTS brand TEXT,
+ADD COLUMN IF NOT EXISTS product_line TEXT,
+ADD COLUMN IF NOT EXISTS product_variant TEXT,
+ADD COLUMN IF NOT EXISTS is_out_of_scope BOOLEAN NOT NULL DEFAULT FALSE,
+ADD COLUMN IF NOT EXISTS is_tester BOOLEAN NOT NULL DEFAULT FALSE,
+ADD COLUMN IF NOT EXISTS is_promotional BOOLEAN NOT NULL DEFAULT FALSE;
+
 
 
 
