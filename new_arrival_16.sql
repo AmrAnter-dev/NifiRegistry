@@ -127,6 +127,91 @@ INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier)
 (112452, 'BLANKIE #ع# KIDS SPF50 MOIST SUNSCREEN 120ML حجم ا', 200.00, 200.00, 'COSMO-MI', 'BLANKIE'),
 (45952, 'BLANKIE KIDS LEAVE IN COND DETANG150M سبراي', 200.00, 200.00, 'COSMO-MI', 'BLANKIE');
 
+INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+-- GENICA MOIST (IMG_7998.heic)
+(130793, 'GENICA MOIST BODY WASH 200ML', 180.00, 180.00, 'COSMO-MI', 'BIO GENECA PHAR'),
+(130792, 'GENICA MOIST LIP BALM 15GM', 145.00, 145.00, 'COSMO-MI', 'BIO GENECA PHAR'),
+(32858, 'GENICA MOIST MOISTURIZING PLUS LOTION200ML', 250.00, 250.00, 'COSMO-MI', 'BIO GENECA PHAR'),
+(21980, 'GENICA MOIST SKIN MOISTARIZING CREAM100GM', 165.00, 165.00, 'COSMO-MI', 'BIO GENECA PHAR'),
+
+-- CARE&MORE (IMG_7997.heic)
+(127437, 'CARE&MORE LIQUID HAND SOAP MILK&HONEY 350ML', 60.00, 60.00, 'Gel: Topica', 'بيراميدز للتجميل'),
+(127439, 'CARE&MORE LIQUID HAND SOAP OUD350ML', 60.00, 60.00, 'Gel: Topica', 'بيراميدز للتجميل'),
+(130331, 'CARE&MORE LIQUID HAND SOAP OUD520ML', 71.50, 71.50, 'Gel: Topica', 'بيراميدز للتجميل'),
+(122612, 'CARE&MORE LIQUID HAND SOAP VANILLA 350ML #C#', 60.00, 60.00, 'Gel: Topica', 'بيراميدز للتجميل'),
+(136299, 'CARE&MORE NAIL POLISH FRAGR FREE100ML ALOE VERA', 55.00, 55.00, 'Skin Care F', 'بيراميدز للتجميل'),
+(135213, 'CARE&MORE NAIL POLISH REMOVER (APRICOT) 100ML', 50.00, 50.00, 'Skin Care F', 'بيراميدز للتجميل'),
+(113652, 'CARE&MORE NAIL POLISH STRAWBERRY125ML مزيل طلاء', 75.00, 75.00, 'Cream: Top', 'بيراميدز للتجميل'),
+(130832, 'CARE&MORE NAIL POLISH(APRICOT)125ML برتقالي', 75.00, 75.00, 'Skin Care F', 'بيراميدز للتجميل'),
+(125905, 'CARE&MORE NAIL POLISH(FRAGR FREE125ML ALOE VERA', 75.00, 75.00, 'Skin Care F', 'بيراميدز للتجميل'),
+(135412, 'CARE&MORE NAIL POLISH(STRAWBERRY100ML احمر', 55.00, 55.00, 'Skin Care F', 'بيراميدز للتجميل'),
+(121119, 'CARE&MORE PETROLEUM JELLY COCONUT100ML', 65.00, 65.00, 'Cream: Top', 'بيراميدز للتجميل'),
+(121118, 'CARE&MORE PETROLEUM JELLY ORIGINAL 100ML', 65.00, 65.00, 'Cream: Top', 'بيراميدز للتجميل'),
+(123207, 'CARE&MORE PETROLEUM JELLY STRAWBERRY100ML', 65.00, 65.00, 'Cream: Top', 'بيراميدز للتجميل'),
+(137971, 'CARE&MORE ROLL(48H)COOL ESSENTIAL50ML كول اسينشال', 60.00, 60.00, 'Deodorant', 'بيراميدز للتجميل'),
+(137972, 'CARE&MORE ROLL(48H)FLORAL TOUCH50ML فلورال تاتش', 60.00, 60.00, 'Deodorant', 'بيراميدز للتجميل'),
+(137970, 'CARE&MORE ROLL(48H)FRESH LILY50ML فريش ليلي', 60.00, 60.00, 'Deodorant', 'بيراميدز للتجميل'),
+(120811, 'CARE&MORE SHOWER GEL WATERMELON 500ML جم جديد صبا', 90.00, 90.00, 'Skin Care F', 'بيراميدز للتجميل'),
+(137973, 'CARE&MORE STICK(48H)FLORAL TOUCH50ML فلورال تاتش', 90.00, 90.00, 'Deodorant', 'بيراميدز للتجميل');
+
+INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+(127436, 'CARE&MORE LIQUID HAND SOAP COCONUT BREEZE 350ML', 60.00, 60.00, 'Gel: Topica', 'بيراميدز للتجميل'),
+(130333, 'CARE&MORE LIQUID HAND SOAP LEMON&MINT 350ML', 60.00, 60.00, 'Gel: Topica', 'بيراميدز للتجميل');
+
+INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+(125912, 'CARE&MORE FACIAL TONER ROSE WATER 150ML', 90.00, 90.00, 'Skin Care F', 'بيراميدز للتجميل'),
+(127440, 'CARE&MORE FACIAL WASH (ROSE WATER) 150ML للبشره الج', 80.00, 80.00, 'Skin Care F', 'بيراميدز للتجميل'),
+(127441, 'CARE&MORE FACIAL WASH(ALOE VERA) 150ML للبشره الده', 80.00, 80.00, 'Skin Care F', 'بيراميدز للتجميل'),
+(107863, 'CARE&MORE GLYCERIN CREAM DRYSKIN75M كريم جلسرين', 60.00, 60.00, 'Cream: Top', 'بيراميدز للتجميل'),
+(128856, 'CARE&MORE HAND CREAM (FAIRY TALE ) 50ML', 62.00, 62.00, 'Gel: Topica', 'بيراميدز للتجميل'),
+(130829, 'CARE&MORE HAND CREAM (SECRET TOUCH)50ML', 62.00, 62.00, 'Gel: Topica', 'بيراميدز للتجميل'),
+(130830, 'CARE&MORE HAND CREAM (SOUL BEAUTY)50ML', 62.00, 62.00, 'Gel: Topica', 'بيراميدز للتجميل'),
+(120499, 'CARE&MORE LIP BALM COCONUT 4GM مرطب شفاه', 40.00, 40.00, 'Cream: Top', 'بيراميدز للتجميل'),
+(117395, 'CARE&MORE LIP BALM ORIGINAL 4GM مرطب شفاه', 40.00, 40.00, 'Cream: Top', 'بيراميدز للتجميل'),
+(119767, 'CARE&MORE LIP BALM ROSE 4GM مرطب شفاه', 40.00, 40.00, 'Cream: Top', 'بيراميدز للتجميل'),
+(121481, 'CARE&MORE LIP BALM STRAWBERRY 4GM مرطب شفاه', 40.00, 40.00, 'Cream: Top', 'بيراميدز للتجميل'),
+(127495, 'CARE&MORE LIP BUTTER COCONUT 20GM مرطب شفاه', 80.00, 80.00, 'Cream: Top', 'بيراميدز للتجميل'),
+(121855, 'CARE&MORE LIP BUTTER ORIGINAL 20GM مرطب شفاه', 80.00, 80.00, 'Cream: Top', 'بيراميدز للتجميل'),
+(128584, 'CARE&MORE LIP BUTTER ROSE 20GM #C#', 50.00, 50.00, 'Cream: Top', 'بيراميدز للتجميل'),
+(120808, 'CARE&MORE LIP BUTTER STRAWHERRY 20GM مرطب شفاه', 50.00, 50.00, 'Cream: Top', 'بيراميدز للتجميل'),
+(130851, 'CARE&MORE LIQUID HAND SOAP BERRIES 350ML توت', 60.00, 60.00, 'Gel: Topica', 'بيراميدز للتجميل'),
+(130332, 'CARE&MORE LIQUID HAND SOAP BERRIES520ML', 65.00, 65.00, 'Gel: Topica', 'بيراميدز للتجميل'),
+(130334, 'CARE&MORE LIQUID HAND SOAP COCONUT 520ML', 71.50, 71.50, 'Gel: Topica', 'بيراميدز للتجميل');
+
+INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+(125911, 'CARE&MORE BODY LOTION BERRIES 150ML توت', 95.00, 95.00, 'Skin Care F', 'بيراميدز للتجميل'),
+(125906, 'CARE&MORE BODY LOTION COCONUT 150ML', 95.00, 95.00, 'Skin Care F', 'بيراميدز للتجميل'),
+(125908, 'CARE&MORE BODY LOTION STRAWBERRY 150ML', 95.00, 95.00, 'Skin Care F', 'بيراميدز للتجميل'),
+(125910, 'CARE&MORE BODY LOTION TROPICAL 150ML صمغ', 95.00, 95.00, 'Skin Care F', 'بيراميدز للتجميل'),
+(115215, 'CARE&MORE CREAM GLY&COCONUT125M كريم مرطب', 100.00, 100.00, 'Cream: Top', 'بيراميدز للتجميل'),
+(107866, 'CARE&MORE CREAM GLY&COCONUT75M كريم مرطب', 60.00, 60.00, 'Cream: Top', 'بيراميدز للتجميل'),
+(115214, 'CARE&MORE CREAM GLY&STRAWBERRY125M كريم مرطب', 100.00, 100.00, 'Cream: Top', 'بيراميدز للتجميل'),
+(107865, 'CARE&MORE CREAM GLY&STRAWBERRY75M كريم مرطب', 60.00, 60.00, 'Cream: Top', 'بيراميدز للتجميل'),
+(123861, 'CARE&MORE CREAM GLY&VANILLA COOKIES125M كريم مرطب', 100.00, 100.00, 'Cream: Top', 'بيراميدز للتجميل'),
+(107864, 'CARE&MORE CREAM GLY&VANILLA&COOK75M كريم مرطب', 60.00, 60.00, 'Cream: Top', 'بيراميدز للتجميل'),
+(137976, 'CARE&MORE CREAM GLYC&COCONUT250ML جلسرين وجوز هند', 175.00, 175.00, 'Cream: Top', 'بيراميدز للتجميل'),
+(130838, 'CARE&MORE CREAM GLYC(DEEP MIO)DRY250ML جلسرين', 175.00, 175.00, 'Cream: Top', 'بيراميدز للتجميل'),
+(117796, 'CARE&MORE CREAM GLYCERIN BERRIES 75ML توت', 60.00, 60.00, 'Cream: Top', 'بيراميدز للتجميل'),
+(117795, 'CARE&MORE CREAM GLYCERIN TROPICAL 75ML', 60.00, 60.00, 'Cream: Top', 'بيراميدز للتجميل'),
+(121121, 'CARE&MORE DEEP MOIST JELLY COCONUT 50ML', 35.00, 35.00, 'Cream: Top', 'بيراميدز للتجميل'),
+(121120, 'CARE&MORE DEEP MOIST JELLY ORIGINAL 50ML', 35.00, 35.00, 'Cream: Top', 'بيراميدز للتجميل'),
+(143968, 'CARE&MORE DEO STICK FRESH LILY 50ML ( 48H)', 110.00, 110.00, 'Deodorant', 'بيراميدز للتجميل'),
+(125913, 'CARE&MORE FACIAL TONER ALOE VERA 150ML', 90.00, 90.00, 'Skin Care F', 'بيراميدز للتجميل');
+
+INSERT INTO Sales.products (code, name_ar, price_1, price_2, category, supplier) VALUES
+(139766, 'SVR CICAVIT(+)LIP BALM PROTECTIVE10G', 469.00, 469.00, 'COSMO-MI', 'اي تو فارما'),
+(143676, 'SVR CICAVIT+CREME MAINS 75GM(FAST REPAIR)', 699.00, 699.00, 'COSMO-MI', 'اي تو فارما'),
+(139767, 'SVR PALPEBRAL MASCARA PROTECT 9ML', 999.00, 999.00, 'COSMO-MI', 'اي تو فارما'),
+(143677, 'SVR SEBI CLEAR MICRO-PEEL150ML(OIL&COMB)', 799.00, 799.00, 'COSMO-MI', 'اي تو فارما'),
+(143678, 'SVR SEBI CLEAR SPRAY CORPS150ML(ACNE PRONE)', 999.00, 999.00, 'COSMO-MI', 'اي تو فارما'),
+(139769, 'SVR SEBIACLEAR (CREAM) HYDRA 40ML', 729.00, 729.00, 'COSMO-MI', 'اي تو فارما'),
+(143679, 'SVR SUN SURE EASY STICK(SPF50+)10GM', 799.00, 799.00, 'COSMO-MI', 'اي تو فارما'),
+(143680, 'SVR SUN SURE EAU SOLAIRE(SPF50+)100ML', 999.00, 999.00, 'COSMO-MI', 'اي تو فارما'),
+(139776, 'SVR TOPIALYSE MAINS REPAIR CREAM50ML', 399.00, 399.00, 'COSMO-MI', 'اي تو فارما');
+
+
+
+
 
 
 
